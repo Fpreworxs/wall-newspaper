@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-26T12:11:15.328657+00:00",
-  "built_at_local": "2026-12-26T13:11:15.328657+01:00",
+  "built_at": "2026-12-26T13:07:45.493495+00:00",
+  "built_at_local": "2026-12-26T14:07:45.493495+01:00",
   "weather": {
     "ok": true,
-    "temp": 11.0,
+    "temp": 10.8,
     "code": 3,
     "desc": "Bewolkt",
-    "wind": 24.1,
+    "wind": 25.2,
     "days": [
       {
         "date": "2026-12-26",
         "label": "Vandaag",
-        "code": 55,
-        "desc": "Dichte motregen",
+        "code": 53,
+        "desc": "Motregen",
         "max": 11.7,
-        "min": 7.6,
+        "min": 8.0,
         "rain": 100,
         "sunrise": "08:50",
         "sunset": "16:41"
@@ -22,10 +22,10 @@
       {
         "date": "2026-12-27",
         "label": "zo 27",
-        "code": 61,
-        "desc": "Lichte regen",
+        "code": 51,
+        "desc": "Lichte motregen",
         "max": 10.9,
-        "min": 6.6,
+        "min": 6.4,
         "rain": 98,
         "sunrise": "08:50",
         "sunset": "16:42"
@@ -35,8 +35,8 @@
         "label": "ma 28",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 11.0,
-        "min": 8.4,
+        "max": 11.1,
+        "min": 8.5,
         "rain": 8,
         "sunrise": "08:51",
         "sunset": "16:43"
@@ -44,10 +44,10 @@
       {
         "date": "2026-12-29",
         "label": "di 29",
-        "code": 55,
-        "desc": "Dichte motregen",
-        "max": 10.1,
-        "min": 8.7,
+        "code": 51,
+        "desc": "Lichte motregen",
+        "max": 10.6,
+        "min": 8.4,
         "rain": 42,
         "sunrise": "08:51",
         "sunset": "16:43"
@@ -115,11 +115,11 @@
           "published": "2026-12-25T10:00:00+00:00"
         },
         {
-          "title": "'AI-bedrijven en Amerikaanse regering werken aan meldsysteem voor AI-incidenten'",
-          "summary": "AI-bedrijven werken samen met de Amerikaanse overheid aan een gestandaardiseerde manier om incidenten met AI-modellen te melden, meldt The Information. Dat framework moet naar verluidt begin volgend jaar klaar zijn. De partijen stellen ook gedeelde richtlijnen op waar hun AI-modellen zich aan moeten houden, maar daar zijn geen consequenties aan verbonden.",
-          "link": "https://tweakers.net/nieuws/255950/ai-bedrijven-en-amerikaanse-regering-werken-aan-meldsysteem-voor-ai-incidenten.html",
+          "title": ".Geek - Youtuber bouwt kerstbal met rond e-inkscherm vol roulerende foto's",
+          "summary": "Een youtuber heeft een elektronische kerstbal gemaakt met roulerende foto's. Daar was geen kerstwonder voor nodig, maar slechts een e-inkdisplay, een op maat gemaakte printplaat en een hele hoop pogingen.",
+          "link": "https://tweakers.net/geek/255952/youtuber-bouwt-kerstbal-met-rond-e-inkscherm-vol-roulerende-fotos.html",
           "source": "Tweakers",
-          "published": "2026-12-26T11:42:22+00:00"
+          "published": "2026-12-26T12:37:00+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -148,25 +148,11 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Kreeftenschaarste centraal in documentaire: 'Ik denk dat 99% van de kreeften verdwenen is'",
-          "summary": "Kreeftensterfte en staalslakken. Volgens visser Henk Jumelet moet er wel een verband zijn.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033056/kreeftenschaarste-centraal-in-documentaire-ik-denk-dat-99-van-de-kreeften-verdwenen-is",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T10:30:22+00:00"
-        },
-        {
           "title": "Vrouw opgepikt door helikopter in Land van Saeftinghe",
           "summary": "",
           "link": "https://www.omroepzeeland.nl/nieuws/19064592/vrouw-opgepikt-door-helikopter-in-land-van-saeftinghe",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T09:12:05+00:00"
-        },
-        {
-          "title": "Kerstnacht vol brokken: drie auto's van de weg door drank en drugs",
-          "summary": "Eén van de bestuurders raakte zijn rijbewijs kwijt.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064586/kerstnacht-vol-brokken-drie-autos-van-de-weg-door-drank-en-drugs",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T09:11:47+00:00"
         },
         {
           "title": "Bodhi is terug op circuit waar zijn vader Tonny overleed: 'Hij zong altijd in zijn helm, hij genoot'",
@@ -176,25 +162,11 @@
           "published": "2026-12-25T15:11:45+00:00"
         },
         {
-          "title": "Kunstproject koppelt vreemden aan elkaar via tekeningen: 'Even aandacht hebben voor elkaar'",
-          "summary": "Maarten Bel trekt door de gemeente Terneuzen om mensen aan het tekenen te krijgen.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19014750/kunstproject-koppelt-vreemden-aan-elkaar-via-tekeningen-even-aandacht-hebben-voor-elkaar",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-25T13:58:37+00:00"
-        },
-        {
           "title": "Brabanders blij met nummer 1 in Kerst Top 30 van Omroep Zeeland: 'Het is uniek'",
           "summary": "De band Kwartjesvolk uit het dorp Zeeland in Brabant stond dit jaar op nummer 1 in de Kerst Top 30.",
           "link": "https://www.omroepzeeland.nl/nieuws/19063872/brabanders-blij-met-nummer-1-in-kerst-top-30-van-omroep-zeeland-het-is-uniek",
           "source": "Omroep Zeeland",
           "published": "2026-12-25T12:25:52+00:00"
-        },
-        {
-          "title": "Veelbelovende eiwitproducent Enough uit Sas van Gent failliet",
-          "summary": "De fabriek had vanaf de start moeite om de productiedoelen te halen.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19063935/veelbelovende-eiwitproducent-enough-uit-sas-van-gent-failliet",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-25T12:25:42+00:00"
         },
         {
           "title": "Aayush (22) loopt 100 kilometer om mentale problemen onder jongeren bespreekbaar te maken",
@@ -216,6 +188,34 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19063797/geen-klachten-geen-controles-hoe-albert-heijn-op-schouwen-duiveland-jarenlang-ongemerkt-te-lang-open-kon-blijven",
           "source": "Omroep Zeeland",
           "published": "2026-12-25T09:18:25+00:00"
+        },
+        {
+          "title": "Twee gewonden bij ongeluk bij Sint-Philipsland",
+          "summary": "Het busje raakte door onbekende oorzaak in de berm terecht, raakte een boom en kwam vervolgens in een sloot tot stilstand.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19063407/twee-gewonden-bij-ongeluk-bij-sint-philipsland",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-24T19:48:12+00:00"
+        },
+        {
+          "title": "Kerst op een binnenvaartschip: 'Voor ons is het al bijzonder als we als gezin bij elkaar zijn'",
+          "summary": "Leen en Marleen verruilen ieder jaar hun huis voor hun binnenvaartschip om samen met hun kinderen kerst te vieren aan de Loskade in Middelburg.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19059438/kerst-op-een-binnenvaartschip-voor-ons-is-het-al-bijzonder-als-we-als-gezin-bij-elkaar-zijn",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-24T18:02:01+00:00"
+        },
+        {
+          "title": "Is het gourmetstel al uit de kast? Zo maak je de traditie sexy",
+          "summary": "Steeds meer klanten willen een gemarineerd stukje ribeye op de hete plaat.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19057464/is-het-gourmetstel-al-uit-de-kast-zo-maak-je-de-traditie-sexy",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-24T15:23:29+00:00"
+        },
+        {
+          "title": "Brabantse groep stunt met koppositie in Kerst Top 30 van Omroep Zeeland",
+          "summary": "Wat zijn de dertig mooiste kerstnummers ooit gemaakt? Je hoort het vanmiddag tot 16.00 uur in de Kerst Top 30.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19056303/brabantse-groep-stunt-met-koppositie-in-kerst-top-30-van-omroep-zeeland",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-24T14:53:09+00:00"
         }
       ]
     }
@@ -290,8 +290,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 19,
-      "filtered": 21
+      "kept": 20,
+      "filtered": 20
     },
     {
       "section": "local",
