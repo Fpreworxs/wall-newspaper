@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-26T16:08:46.498687+00:00",
-  "built_at_local": "2026-12-26T17:08:46.498687+01:00",
+  "built_at": "2026-12-26T17:07:31.234976+00:00",
+  "built_at_local": "2026-12-26T18:07:31.234976+01:00",
   "weather": {
     "ok": true,
-    "temp": 10.1,
+    "temp": 10.2,
     "code": 3,
     "desc": "Bewolkt",
-    "wind": 27.0,
+    "wind": 29.9,
     "days": [
       {
         "date": "2026-12-26",
         "label": "Vandaag",
-        "code": 53,
-        "desc": "Motregen",
+        "code": 61,
+        "desc": "Lichte regen",
         "max": 11.7,
-        "min": 8.3,
+        "min": 8.6,
         "rain": 100,
         "sunrise": "08:50",
         "sunset": "16:41"
@@ -24,8 +24,8 @@
         "label": "zo 27",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 10.9,
-        "min": 6.3,
+        "max": 11.0,
+        "min": 6.4,
         "rain": 96,
         "sunrise": "08:50",
         "sunset": "16:42"
@@ -35,7 +35,7 @@
         "label": "ma 28",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 11.0,
+        "max": 11.1,
         "min": 8.0,
         "rain": 12,
         "sunrise": "08:51",
@@ -47,7 +47,7 @@
         "code": 51,
         "desc": "Lichte motregen",
         "max": 10.6,
-        "min": 8.4,
+        "min": 8.2,
         "rain": 30,
         "sunrise": "08:51",
         "sunset": "16:43"
@@ -148,9 +148,16 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Kerstloop Dishoek 2026: een traditie met familie en daarna lekker aan het kerstdiner",
+          "title": "Brandweer wil overbelasting 112 voorkomen en start campagne voor niet-spoednummer: 'Ik hoop dat we de jaarwisseling rustig houden'",
+          "summary": "Om opnieuw zo'n NL Alert te voorkomen is de brandweer een nieuwe campagne gestart om aandacht te vragen voor het brandweernummer 0900-0904.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19048074/brandweer-wil-overbelasting-112-voorkomen-en-start-campagne-voor-niet-spoednummer-ik-hoop-dat-we-de-jaarwisseling-rustig-houden",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T16:12:51+00:00"
+        },
+        {
+          "title": "Kerstloop Dishoek: een traditie met familie en daarna lekker aan het kerstdiner",
           "summary": "De Kerstloop wordt al jaren in Dishoek georganiseerd door atletiekvereniging Dynamica.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064700/kerstloop-dishoek-2026-een-traditie-met-familie-en-daarna-lekker-aan-het-kerstdiner",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064700/kerstloop-dishoek-een-traditie-met-familie-en-daarna-lekker-aan-het-kerstdiner",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T15:47:03+00:00"
         },
@@ -209,13 +216,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19064586/kerstnacht-vol-brokken-drie-autos-van-de-weg-door-drank-en-drugs",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T09:11:47+00:00"
-        },
-        {
-          "title": "Bodhi is terug op circuit waar zijn vader Tonny overleed: 'Hij zong altijd in zijn helm, hij genoot'",
-          "summary": "Eerbetoon aan de voormalige eigenaar van Sportschool Geelhoed.",
-          "link": "https://www.omroepzeeland.nl/nieuws/18988161/bodhi-is-terug-op-circuit-waar-zijn-vader-tonny-overleed-hij-zong-altijd-in-zijn-helm-hij-genoot",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-25T15:11:45+00:00"
         }
       ]
     }
