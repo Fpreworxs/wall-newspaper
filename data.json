@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-26T14:07:39.056590+00:00",
-  "built_at_local": "2026-12-26T15:07:39.056590+01:00",
+  "built_at": "2026-12-26T15:07:27.733388+00:00",
+  "built_at_local": "2026-12-26T16:07:27.733388+01:00",
   "weather": {
     "ok": true,
-    "temp": 10.6,
+    "temp": 10.3,
     "code": 3,
     "desc": "Bewolkt",
-    "wind": 25.2,
+    "wind": 27.7,
     "days": [
       {
         "date": "2026-12-26",
@@ -14,7 +14,7 @@
         "code": 61,
         "desc": "Lichte regen",
         "max": 11.7,
-        "min": 8.3,
+        "min": 8.2,
         "rain": 100,
         "sunrise": "08:50",
         "sunset": "16:41"
@@ -24,9 +24,9 @@
         "label": "zo 27",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 10.8,
-        "min": 6.4,
-        "rain": 98,
+        "max": 10.9,
+        "min": 6.8,
+        "rain": 96,
         "sunrise": "08:50",
         "sunset": "16:42"
       },
@@ -36,8 +36,8 @@
         "code": 51,
         "desc": "Lichte motregen",
         "max": 11.0,
-        "min": 8.4,
-        "rain": 8,
+        "min": 7.9,
+        "rain": 12,
         "sunrise": "08:51",
         "sunset": "16:43"
       },
@@ -48,7 +48,7 @@
         "desc": "Lichte motregen",
         "max": 10.6,
         "min": 8.4,
-        "rain": 42,
+        "rain": 30,
         "sunrise": "08:51",
         "sunset": "16:43"
       }
@@ -148,6 +148,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Eenzijdig ongeval op A58 leidt tot korte file, kapot bord en gewonde; hond ongedeerd uit auto",
+          "summary": "Het bruine bord met 'Walcheren' erop brak in tweeën.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064916/eenzijdig-ongeval-op-a58-leidt-tot-korte-file-kapot-bord-en-gewonde-hond-ongedeerd-uit-auto",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T14:33:32+00:00"
+        },
+        {
           "title": "Sport Kort: Van Anrooij vijfde in Gavere",
           "summary": "Korte berichten over de Zeeuwse sport. Voor de echte liefhebber",
           "link": "https://www.omroepzeeland.nl/sport/19005486/sport-kort-van-anrooij-vijfde-in-gavere",
@@ -162,6 +169,13 @@
           "published": "2026-12-26T12:44:06+00:00"
         },
         {
+          "title": "Sportschool Geelhoed één jaar na overlijden Tonny Mulder: 'Hij kijkt altijd mee'",
+          "summary": "Judoschool pakte de draad weer snel op.",
+          "link": "https://www.omroepzeeland.nl/nieuws/18988170/sportschool-geelhoed-een-jaar-na-overlijden-tonny-mulder-hij-kijkt-altijd-mee",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T11:07:44+00:00"
+        },
+        {
           "title": "Kreeftenschaarste centraal in documentaire: 'Ik denk dat 99% van de kreeften verdwenen is'",
           "summary": "Kreeftensterfte en staalslakken. Volgens visser Henk Jumelet moet er wel een verband zijn.",
           "link": "https://www.omroepzeeland.nl/nieuws/19033056/kreeftenschaarste-centraal-in-documentaire-ik-denk-dat-99-van-de-kreeften-verdwenen-is",
@@ -169,11 +183,11 @@
           "published": "2026-12-26T10:30:22+00:00"
         },
         {
-          "title": "Vrouw opgepikt door helikopter in Land van Saeftinghe",
-          "summary": "",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064592/vrouw-opgepikt-door-helikopter-in-land-van-saeftinghe",
+          "title": "Slachtoffer schietpartij Vlissingen niet in levensgevaar, politie zoekt nog naar dader",
+          "summary": "Het slachtoffer is een 23-jarige man uit Vlissingen, de politie doet nog onderzoek.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064661/slachtoffer-schietpartij-vlissingen-niet-in-levensgevaar-politie-zoekt-nog-naar-dader",
           "source": "Omroep Zeeland",
-          "published": "2026-12-26T09:12:05+00:00"
+          "published": "2026-12-26T09:44:04+00:00"
         },
         {
           "title": "Kerstnacht vol brokken: drie auto's van de weg door drank en drugs",
@@ -202,20 +216,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19014750/kunstproject-koppelt-vreemden-aan-elkaar-via-tekeningen-even-aandacht-hebben-voor-elkaar",
           "source": "Omroep Zeeland",
           "published": "2026-12-25T13:58:37+00:00"
-        },
-        {
-          "title": "'Ons kent ons, dat vind ik fijn. Ze staan altijd voor je klaar'",
-          "summary": "In de documentaire Wasschappel maak je kennis met het bijzondere dorp Westkapelle",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053120/ons-kent-ons-dat-vind-ik-fijn-ze-staan-altijd-voor-je-klaar",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-25T12:58:39+00:00"
-        },
-        {
-          "title": "Brabanders blij met nummer 1 in Kerst Top 30 van Omroep Zeeland: 'Het is uniek'",
-          "summary": "De band Kwartjesvolk uit het dorp Zeeland in Brabant stond dit jaar op nummer 1 in de Kerst Top 30.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19063872/brabanders-blij-met-nummer-1-in-kerst-top-30-van-omroep-zeeland-het-is-uniek",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-25T12:25:52+00:00"
         }
       ]
     }
