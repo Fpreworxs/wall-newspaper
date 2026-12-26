@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T17:07:31.234976+00:00",
-  "built_at_local": "2026-12-26T18:07:31.234976+01:00",
+  "built_at": "2026-12-26T18:09:34.237902+00:00",
+  "built_at_local": "2026-12-26T19:09:34.237902+01:00",
   "weather": {
     "ok": true,
     "temp": 10.2,
@@ -11,10 +11,10 @@
       {
         "date": "2026-12-26",
         "label": "Vandaag",
-        "code": 61,
-        "desc": "Lichte regen",
+        "code": 53,
+        "desc": "Motregen",
         "max": 11.7,
-        "min": 8.6,
+        "min": 8.2,
         "rain": 100,
         "sunrise": "08:50",
         "sunset": "16:41"
@@ -24,8 +24,8 @@
         "label": "zo 27",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 11.0,
-        "min": 6.4,
+        "max": 10.8,
+        "min": 6.5,
         "rain": 96,
         "sunrise": "08:50",
         "sunset": "16:42"
@@ -35,7 +35,7 @@
         "label": "ma 28",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 11.1,
+        "max": 11.0,
         "min": 8.0,
         "rain": 12,
         "sunrise": "08:51",
@@ -47,7 +47,7 @@
         "code": 51,
         "desc": "Lichte motregen",
         "max": 10.6,
-        "min": 8.2,
+        "min": 7.8,
         "rain": 30,
         "sunrise": "08:51",
         "sunset": "16:43"
@@ -148,13 +148,6 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Brandweer wil overbelasting 112 voorkomen en start campagne voor niet-spoednummer: 'Ik hoop dat we de jaarwisseling rustig houden'",
-          "summary": "Om opnieuw zo'n NL Alert te voorkomen is de brandweer een nieuwe campagne gestart om aandacht te vragen voor het brandweernummer 0900-0904.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19048074/brandweer-wil-overbelasting-112-voorkomen-en-start-campagne-voor-niet-spoednummer-ik-hoop-dat-we-de-jaarwisseling-rustig-houden",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T16:12:51+00:00"
-        },
-        {
           "title": "Kerstloop Dishoek: een traditie met familie en daarna lekker aan het kerstdiner",
           "summary": "De Kerstloop wordt al jaren in Dishoek georganiseerd door atletiekvereniging Dynamica.",
           "link": "https://www.omroepzeeland.nl/nieuws/19064700/kerstloop-dishoek-een-traditie-met-familie-en-daarna-lekker-aan-het-kerstdiner",
@@ -183,27 +176,6 @@
           "published": "2026-12-26T14:33:32+00:00"
         },
         {
-          "title": "Sport Kort: Van Anrooij vijfde in Gavere",
-          "summary": "Korte berichten over de Zeeuwse sport. Voor de echte liefhebber",
-          "link": "https://www.omroepzeeland.nl/sport/19005486/sport-kort-van-anrooij-vijfde-in-gavere",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T13:43:40+00:00"
-        },
-        {
-          "title": "Man betrapt inbreker in eigen huis",
-          "summary": "",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064805/man-betrapt-inbreker-in-eigen-huis",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T12:44:06+00:00"
-        },
-        {
-          "title": "Kreeftenschaarste centraal in documentaire: 'Ik denk dat 99% van de kreeften verdwenen is'",
-          "summary": "Kreeftensterfte en staalslakken. Volgens visser Henk Jumelet moet er wel een verband zijn.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033056/kreeftenschaarste-centraal-in-documentaire-ik-denk-dat-99-van-de-kreeften-verdwenen-is",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T10:30:22+00:00"
-        },
-        {
           "title": "Vrouw opgepikt door helikopter in Land van Saeftinghe",
           "summary": "",
           "link": "https://www.omroepzeeland.nl/nieuws/19064592/vrouw-opgepikt-door-helikopter-in-land-van-saeftinghe",
@@ -211,11 +183,39 @@
           "published": "2026-12-26T09:12:05+00:00"
         },
         {
-          "title": "Kerstnacht vol brokken: drie auto's van de weg door drank en drugs",
-          "summary": "Eén van de bestuurders raakte zijn rijbewijs kwijt.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064586/kerstnacht-vol-brokken-drie-autos-van-de-weg-door-drank-en-drugs",
+          "title": "Nog even de supermarkt in voor het kerstdiner: 'Gisteren pas besloten om te gourmetten'",
+          "summary": "Een vergeten ingrediënt of toch een ander kerstmenu. Ook op eerste kerstdag worden nog volop boodschappen gedaan.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19063905/nog-even-de-supermarkt-in-voor-het-kerstdiner-gisteren-pas-besloten-om-te-gourmetten",
           "source": "Omroep Zeeland",
-          "published": "2026-12-26T09:11:47+00:00"
+          "published": "2026-12-25T15:59:39+00:00"
+        },
+        {
+          "title": "Bodhi is terug op circuit waar zijn vader Tonny overleed: 'Hij zong altijd in zijn helm, hij genoot'",
+          "summary": "Eerbetoon aan de voormalige eigenaar van Sportschool Geelhoed.",
+          "link": "https://www.omroepzeeland.nl/nieuws/18988161/bodhi-is-terug-op-circuit-waar-zijn-vader-tonny-overleed-hij-zong-altijd-in-zijn-helm-hij-genoot",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T15:11:45+00:00"
+        },
+        {
+          "title": "'Ons kent ons, dat vind ik fijn. Ze staan altijd voor je klaar'",
+          "summary": "In de documentaire Wasschappel maak je kennis met het bijzondere dorp Westkapelle",
+          "link": "https://www.omroepzeeland.nl/nieuws/19053120/ons-kent-ons-dat-vind-ik-fijn-ze-staan-altijd-voor-je-klaar",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T12:58:39+00:00"
+        },
+        {
+          "title": "Brabanders blij met nummer 1 in Kerst Top 30 van Omroep Zeeland: 'Het is uniek'",
+          "summary": "De band Kwartjesvolk uit het dorp Zeeland in Brabant stond dit jaar op nummer 1 in de Kerst Top 30.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19063872/brabanders-blij-met-nummer-1-in-kerst-top-30-van-omroep-zeeland-het-is-uniek",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T12:25:52+00:00"
+        },
+        {
+          "title": "Aayush (22) loopt 100 kilometer om mentale problemen onder jongeren bespreekbaar te maken",
+          "summary": "Aayush loopt honderd kilometer om mentale problemen onder jongeren bespreekbaar te maken.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19044669/aayush-22-loopt-100-kilometer-om-mentale-problemen-onder-jongeren-bespreekbaar-te-maken",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T11:59:55+00:00"
         }
       ]
     }
