@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T10:38:44.864887+00:00",
-  "built_at_local": "2026-12-26T11:38:44.864887+01:00",
+  "built_at": "2026-12-26T10:40:15.023970+00:00",
+  "built_at_local": "2026-12-26T11:40:15.023970+01:00",
   "weather": {
     "ok": true,
     "temp": 10.6,
@@ -115,6 +115,13 @@
           "published": "2026-12-25T10:00:00+00:00"
         },
         {
+          "title": "Microsoft wil NVMe-ssd's officieel ondersteunen in Windows 11",
+          "summary": "Microsoft wil NVMe-ssd's officieel ondersteunen in Windows 11. Dat moet de latency van lees- en schrijfopdrachten flink verlagen. Vorig jaar kreeg Windows Server 2025 al native NVMe-ondersteuning.",
+          "link": "https://tweakers.net/nieuws/255948/microsoft-wil-nvme-ssds-officieel-ondersteunen-in-windows-11.html",
+          "source": "Tweakers",
+          "published": "2026-12-26T10:25:23+00:00"
+        },
+        {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
           "summary": "We’re in a much better place now.",
           "link": "https://substack.fixthenews.com/p/364-measles-river-chief-kiwi-digital",
@@ -134,19 +141,19 @@
           "link": "https://www.construction-physics.com/p/the-structure-of-technological-search",
           "source": "Construction Physics",
           "published": "2026-12-10T13:01:59+00:00"
-        },
-        {
-          "title": "The Traveling Museum of Palestinian Nature",
-          "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching along the 40-kilometer (25-mile) route from Bethlehem City (or Bayt Laḩm) to the Jordan Valley. It’s a tense journey,...",
-          "link": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-          "source": "Reasons to be Cheerful",
-          "published": "2026-12-18T08:00:27+00:00"
         }
       ]
     },
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "Kreeftensterfte centraal in documentaire: 'Ik denk dat 99% van de kreeften verdwenen is'",
+          "summary": "Kreeftensterfte en staalslakken. Volgens visser Henk Jumelet moet er wel een verband zijn.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033056/kreeftensterfte-centraal-in-documentaire-ik-denk-dat-99-van-de-kreeften-verdwenen-is",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T10:30:22+00:00"
+        },
         {
           "title": "Vrouw opgepikt door helikopter in Land van Saeftinghe",
           "summary": "",
@@ -209,13 +216,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19044669/aayush-22-loopt-100-kilometer-om-mentale-problemen-onder-jongeren-bespreekbaar-te-maken",
           "source": "Omroep Zeeland",
           "published": "2026-12-25T11:59:55+00:00"
-        },
-        {
-          "title": "Documentaire volgt drie vrienden op weg naar Zeeuws Kampioenschap ringrijden",
-          "summary": "Documentaire In de Ban van de Ring biedt een gezellig inkijkje in het ringrijden.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033050/documentaire-volgt-drie-vrienden-op-weg-naar-zeeuws-kampioenschap-ringrijden",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-25T10:40:09+00:00"
         }
       ]
     }
@@ -289,9 +289,9 @@
       "section": "tech",
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
-      "status": "FAILED: HTTP Error 403: Forbidden",
-      "kept": 0,
-      "filtered": 0
+      "status": "ok (40 items)",
+      "kept": 19,
+      "filtered": 21
     },
     {
       "section": "local",
