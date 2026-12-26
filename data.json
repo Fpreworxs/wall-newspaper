@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-26T20:08:03.836297+00:00",
-  "built_at_local": "2026-12-26T21:08:03.836297+01:00",
+  "built_at": "2026-12-26T21:07:23.777731+00:00",
+  "built_at_local": "2026-12-26T22:07:23.777731+01:00",
   "weather": {
     "ok": true,
-    "temp": 10.2,
-    "code": 55,
-    "desc": "Dichte motregen",
-    "wind": 35.3,
+    "temp": 8.8,
+    "code": 51,
+    "desc": "Lichte motregen",
+    "wind": 33.5,
     "days": [
       {
         "date": "2026-12-26",
         "label": "Vandaag",
-        "code": 55,
-        "desc": "Dichte motregen",
+        "code": 51,
+        "desc": "Lichte motregen",
         "max": 11.7,
-        "min": 8.3,
+        "min": 8.7,
         "rain": 100,
         "sunrise": "08:50",
         "sunset": "16:41"
@@ -22,10 +22,10 @@
       {
         "date": "2026-12-27",
         "label": "zo 27",
-        "code": 61,
-        "desc": "Lichte regen",
-        "max": 10.9,
-        "min": 6.4,
+        "code": 51,
+        "desc": "Lichte motregen",
+        "max": 10.6,
+        "min": 6.1,
         "rain": 96,
         "sunrise": "08:50",
         "sunset": "16:42"
@@ -35,8 +35,8 @@
         "label": "ma 28",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 11.1,
-        "min": 8.0,
+        "max": 11.0,
+        "min": 8.2,
         "rain": 12,
         "sunrise": "08:51",
         "sunset": "16:43"
