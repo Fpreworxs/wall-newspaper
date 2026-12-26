@@ -1,2 +1,5 @@
+*.ics
+*.ics.url
+*key*.txt
+boox-start-url.txt
 __pycache__/
-*.pyc

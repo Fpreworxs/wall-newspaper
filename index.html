@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="1800">
+<meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex">
 <title>De Muurkrant · Middelburg</title>
@@ -11,278 +12,341 @@
 :root { --ink: #000; --paper: #fff; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { width: 100%; height: 100%; background: var(--paper); color: var(--ink); overflow: hidden; }
-body {
-  font-family: "Noto Serif", "Liberation Serif", "Times New Roman", Times, Georgia, serif;
-  line-height: 1.25;
+body { font-family: "Noto Serif", "Liberation Serif", "Times New Roman", Times, Georgia, serif; line-height: 1.22; }
+.page { height: 100vh; width: 100vw; display: flex; flex-direction: column; padding: 1vh 1.8vw 0.6vh; }
+.sans { font-family: "Noto Sans", "Liberation Sans", Arial, Helvetica, sans-serif; }
+
+/* 1. Slim masthead */
+.masthead {
+  flex: 0 0 auto; display: flex; justify-content: space-between; align-items: baseline;
+  border-bottom: 0.3vh solid #000; padding-bottom: 0.4vh;
 }
-.page {
-  height: 100vh; width: 100vw;
-  display: flex; flex-direction: column;
-  padding: 1.4vh 2vw 0.8vh;
-}
-/* Masthead */
-.masthead { text-align: center; border-bottom: 0.35vh solid #000; padding-bottom: 0.6vh; flex: 0 0 auto; }
-.masthead h1 {
-  font-weight: 900;
-  font-size: clamp(44px, 7vmin, 150px);
-  line-height: 1; letter-spacing: 0.005em;
-}
-.mast-line {
-  display: flex; justify-content: space-between; align-items: baseline;
-  border-top: 0.12vh solid #000; margin-top: 0.6vh; padding-top: 0.4vh;
-  font-size: clamp(14px, 1.7vmin, 36px);
-  font-variant: small-caps; letter-spacing: 0.04em;
-}
-.mast-line .place { font-weight: 700; }
-/* Weather */
+.masthead h1 { font-size: clamp(26px, 3.6vmin, 76px); font-weight: 900; line-height: 1; }
+.mast-line { display: flex; gap: 2.2vw; align-items: baseline; font-size: clamp(14px, 1.8vmin, 38px); font-variant: small-caps; letter-spacing: 0.04em; }
+.mast-line .date { font-weight: 700; }
+
+/* 2. Small weather strip */
 .weather {
-  display: grid; grid-template-columns: 1.1fr 1.3fr 3fr;
-  gap: 0 2vw; align-items: stretch;
-  border-bottom: 0.25vh solid #000;
-  padding: 0.8vh 0 0.9vh; flex: 0 0 auto;
+  flex: 0 0 auto; display: grid; grid-template-columns: 1.5fr 1.6fr repeat(3, 1.2fr);
+  border-bottom: 0.2vh solid #000; padding: 0.5vh 0 0.5vh; align-items: center;
 }
-.section-title {
-  font-size: clamp(13px, 1.55vmin, 32px); text-transform: uppercase; letter-spacing: 0.12em;
-  font-weight: 700; margin-bottom: 0.3vh;
-}
-.now { border-right: 0.1vh solid #000; padding-right: 1.5vw; }
-.now-temp { font-size: clamp(40px, 6.6vmin, 140px); font-weight: 700; line-height: 1; }
-.now-desc { font-size: clamp(16px, 2.2vmin, 44px); font-weight: 600; }
-.now-wind, .sun, .rain { font-size: clamp(13px, 1.6vmin, 32px); }
-.today { border-right: 0.1vh solid #000; padding-right: 1.5vw; }
-.day-label { font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: clamp(13px, 1.6vmin, 32px); }
-.today-desc, .fdesc { font-size: clamp(15px, 1.9vmin, 38px); }
-.hilo { font-size: clamp(20px, 3vmin, 60px); line-height: 1.15; }
-.hilo .hi { font-weight: 700; }
-.hilo .lo { font-weight: 400; }
-.hilo .lo::before { content: "/ "; font-weight: 400; }
-.forecast { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 1.5vw; }
-.fday + .fday { border-left: 0.08vh solid #000; padding-left: 1.5vw; }
-/* Content */
-.content { flex: 1 1 auto; min-height: 0; display: grid; gap: 0 2vw; padding-top: 0.9vh; overflow: hidden; }
-.tech, .local { min-height: 0; overflow: hidden; display: flex; flex-direction: column; }
+.weather > div { padding: 0 1.2vw; min-width: 0; }
+.weather > div + div { border-left: 0.08vh solid #000; }
+.weather > div:first-child { padding-left: 0; }
+.w-label { font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: clamp(11px, 1.35vmin, 28px); }
+.w-now { display: flex; align-items: baseline; gap: 0.8vw; }
+.w-now .t { font-size: clamp(26px, 3.6vmin, 76px); font-weight: 700; line-height: 1; }
+.w-now .d { font-size: clamp(14px, 1.8vmin, 38px); }
+.w-day { display: flex; align-items: baseline; gap: 0.7vw; flex-wrap: wrap; }
+.w-day .hl { font-size: clamp(17px, 2.3vmin, 48px); font-weight: 700; }
+.w-day .hl .lo { font-weight: 400; }
+.w-day .hl .lo::before { content: "/"; }
+.w-sub { font-size: clamp(12px, 1.45vmin, 30px); }
+.muted { font-style: italic; }
+
+/* Headings */
 .col-title {
-  flex: 0 0 auto;
-  font-size: clamp(15px, 2vmin, 40px); text-transform: uppercase; letter-spacing: 0.14em;
-  border-bottom: 0.18vh solid #000; padding-bottom: 0.3vh; margin-bottom: 0.8vh;
+  flex: 0 0 auto; font-size: clamp(15px, 2vmin, 42px); text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700;
+  border-bottom: 0.18vh solid #000; padding-bottom: 0.25vh; margin-bottom: 0.6vh;
 }
-.stories { flex: 1 1 auto; min-height: 0; overflow: hidden; }
-.story { break-inside: avoid; margin-bottom: 1.1vh; padding-bottom: 0.8vh; border-bottom: 0.06vh solid #000; min-height: min-content; }
-.story h3 {
-  font-size: clamp(17px, 2.2vmin, 46px); line-height: 1.1; font-weight: 700; margin-bottom: 0.25vh;
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
-}
-.story p {
-  font-size: clamp(14px, 1.65vmin, 34px); line-height: 1.24;
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
-}
-.story .meta {
-  display: block;
-  font-family: "Noto Sans", "Liberation Sans", Arial, Helvetica, sans-serif;
-  font-size: clamp(11px, 1.25vmin, 26px); text-transform: uppercase; letter-spacing: 0.06em;
-  margin-top: 0.35vh;
-}
-.story.lead { flex: 0 0 auto; border-bottom: 0.2vh solid #000; padding-bottom: 0.9vh; margin-bottom: 1vh; }
-.story.lead h3 { font-size: clamp(28px, 4.2vmin, 88px); line-height: 1.03; margin-bottom: 0.4vh; -webkit-line-clamp: 3; }
-.story.lead p { font-size: clamp(16px, 2vmin, 42px); -webkit-line-clamp: 2; }
-.tech-stories .story:nth-child(even), .local-stories .story:nth-child(even) { border-left: 0.08vh solid #000; padding-left: 1.6vw; margin-left: -0.8vw; }
-.tech-stories .story:nth-child(odd), .local-stories .story:nth-child(odd) { padding-right: 0.8vw; }
+.col-title .range { float: right; letter-spacing: 0.04em; font-weight: 400; text-transform: none; font-variant: small-caps; }
+
+/* 3 + 4. Private part */
+.private { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; padding-top: 0.6vh; overflow: hidden; }
+.locked-msg { display: none; font-size: clamp(18px, 2.6vmin, 54px); font-style: italic; padding: 2vh 0; text-align: center; }
+body.locked .private-inner { display: none; }
+body.locked .locked-msg { display: block; }
+.private-inner { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+.week { flex: 1.15 1 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.days { flex: 1 1 auto; min-height: 0; display: grid; overflow: hidden; }
+.day { min-height: 0; min-width: 0; overflow: hidden; display: flex; }
+.day-head { font-weight: 700; }
+.day-head .dw { text-transform: uppercase; letter-spacing: 0.06em; }
+.ev { min-width: 0; }
+.ev .et { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ev.allday .et { font-weight: 700; font-style: italic; }
+.ev .en { overflow-wrap: anywhere; }
+.ev .el { font-style: italic; }
+.none { font-style: italic; }
+.more { font-style: italic; }
+
+.todo { flex: 0.85 1 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; border-top: 0.25vh solid #000; padding-top: 0.5vh; margin-top: 0.4vh; }
+.todo-list { flex: 1 1 auto; min-height: 0; overflow: hidden; list-style: none; counter-reset: todo; }
+.todo-list li { display: grid; grid-template-columns: auto auto 1fr; column-gap: 1.2vw; align-items: baseline; border-bottom: 0.06vh solid #000; padding: 0.35vh 0; min-width: 0; }
+.todo-list li::before { counter-increment: todo; content: counter(todo) "."; font-weight: 700; }
+.todo-list .tt { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.todo-list .tn { min-width: 0; overflow-wrap: anywhere; }
+.todo-list .tr { font-style: italic; white-space: nowrap; }
+.todo-list .tl { font-style: italic; }
+
+/* 5. News strip */
+.news { flex: 0 0 auto; border-top: 0.25vh solid #000; padding-top: 0.4vh; margin-top: 0.4vh; overflow: hidden; }
+.news .col-title { margin-bottom: 0.3vh; }
+.news-list { display: grid; overflow: hidden; }
+.news-item { min-width: 0; overflow: hidden; }
+.news-item h3 { font-weight: 700; line-height: 1.12; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.news-item .meta { display: block; font-family: "Noto Sans", "Liberation Sans", Arial, Helvetica, sans-serif; text-transform: uppercase; letter-spacing: 0.05em; }
 footer.foot {
-  flex: 0 0 auto;
-  border-top: 0.12vh solid #000; padding-top: 0.3vh; margin-top: 0.3vh;
+  flex: 0 0 auto; padding-top: 0.25vh; margin-top: 0.25vh;
   display: flex; justify-content: space-between;
   font-family: "Noto Sans", "Liberation Sans", Arial, Helvetica, sans-serif;
-  font-size: clamp(10px, 1.1vmin, 24px); letter-spacing: 0.03em;
+  font-size: clamp(9px, 1vmin, 22px); letter-spacing: 0.03em;
 }
 
-/* Portrait (default): lead across the top, tech in 2 columns, Zeeland below in 2 columns */
+/* Portrait: 7 day rows */
 @media (orientation: portrait) {
-  .content { grid-template-columns: 1fr; grid-template-rows: 1.75fr 1fr; row-gap: 0.8vh; }
-  .tech-stories { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row; grid-auto-rows: max-content; align-content: start; gap: 0 2.2vw; }
-  .local { border-top: 0.25vh solid #000; padding-top: 0.8vh; }
-  .local-stories { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row; grid-auto-rows: max-content; align-content: start; gap: 0 2.2vw; }
-  .tech-stories .story:nth-child(n+7) { display: none; }
-  .local-stories .story:nth-child(n+5) { display: none; }
+  .days { grid-template-columns: 1fr; grid-template-rows: repeat(7, minmax(min-content, 1fr)); align-content: stretch; }
+  .day { border-bottom: 0.06vh solid #000; padding: 0.45vh 0; align-items: flex-start; }
+  .day-items { padding-top: 0.15vh; }
+  .day-head { flex: 0 0 19vw; padding-right: 1vw; font-size: clamp(16px, 2.1vmin, 44px); line-height: 1.1; }
+  .day-head .dd { display: block; font-weight: 400; font-size: clamp(13px, 1.6vmin, 34px); }
+  .day-items { flex: 1 1 auto; min-width: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.6vw; align-content: start; }
+  .ev { display: flex; gap: 0.8vw; font-size: clamp(15px, 1.9vmin, 40px); line-height: 1.18; padding: 0.1vh 0; }
+  .ev .et { flex: 0 0 auto; min-width: 4.2em; }
+  .day.today { background: #000; color: #fff; padding-left: 0.8vw; padding-right: 0.8vw; }
+  .day .none { font-size: clamp(14px, 1.7vmin, 36px); }
+  .todo-list { display: grid; grid-template-columns: 1fr; align-content: start; grid-auto-rows: max-content; }
+  .todo-list li { font-size: clamp(17px, 2.25vmin, 48px); grid-template-columns: 1.6em 11em 1fr auto; }
+  .todo-list .tr { font-size: clamp(14px, 1.8vmin, 38px); }
+  .news-list { grid-template-columns: 1fr 1fr; gap: 0.3vh 2vw; }
+  .news-item h3 { font-size: clamp(14px, 1.75vmin, 36px); }
+  .news-item .meta { font-size: clamp(10px, 1.15vmin, 24px); }
+  .news-item:nth-child(n+5) { display: none; }
 }
 
-/* Landscape: lead + tech in 2 columns on the left, Zeeland in a right rail */
+/* Landscape: 7 day columns */
 @media (orientation: landscape) {
-  .content { grid-template-columns: 2.6fr 1fr; grid-template-rows: 1fr; }
-  .tech-stories { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row; grid-auto-rows: max-content; align-content: start; gap: 0 2vw; }
-  .local { border-left: 0.2vh solid #000; padding-left: 1.6vw; }
-  .local-stories { display: grid; grid-template-columns: 1fr; grid-auto-rows: max-content; align-content: start; }
-  .local-stories .story:nth-child(even) { border-left: none; padding-left: 0; margin-left: 0; }
-  .local-stories .story:nth-child(odd) { padding-right: 0; }
-  .local-stories .story h3 { -webkit-line-clamp: 4; }
-  .tech-stories .story:nth-child(n+7) { display: none; }
-  .local-stories .story:nth-child(n+5) { display: none; }
-  .weather { grid-template-columns: 0.9fr 1.1fr 3.2fr; }
+  .days { grid-template-columns: repeat(7, 1fr); grid-template-rows: 1fr; }
+  .day { flex-direction: column; padding: 0 0.7vw; border-left: 0.06vh solid #000; }
+  .day:first-child { border-left: none; padding-left: 0; }
+  .day-head { flex: 0 0 auto; border-bottom: 0.12vh solid #000; padding-bottom: 0.2vh; margin-bottom: 0.4vh; font-size: clamp(15px, 2vmin, 42px); }
+  .day-head .dd { font-weight: 400; margin-left: 0.4vw; font-size: clamp(12px, 1.6vmin, 34px); }
+  .day.today .day-head { background: #000; color: #fff; padding: 0.2vh 0.5vw; }
+  .day-items { flex: 1 1 auto; min-height: 0; overflow: hidden; }
+  .ev { font-size: clamp(13px, 1.75vmin, 36px); line-height: 1.16; margin-bottom: 0.5vh; padding-bottom: 0.3vh; border-bottom: 0.05vh solid #000; }
+  .ev .et { display: block; }
+  .day .none { font-size: clamp(12px, 1.5vmin, 32px); }
+  .private-inner { display: grid; grid-template-columns: 1fr; }
+  .todo-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.4vw; align-content: start; grid-auto-rows: max-content; }
+  .todo-list li { font-size: clamp(15px, 2vmin, 42px); grid-template-columns: 1.5em 10em 1fr auto; }
+  .todo-list .tr { font-size: clamp(12px, 1.6vmin, 34px); }
+  .todo { flex: 0.8 1 0; }
+  .week { flex: 1.2 1 0; }
+  .news-list { grid-template-columns: repeat(4, 1fr); gap: 0 1.6vw; }
+  .news-item h3 { font-size: clamp(13px, 1.7vmin, 36px); }
+  .news-item .meta { font-size: clamp(9px, 1.1vmin, 24px); }
+  .news-item + .news-item { border-left: 0.06vh solid #000; padding-left: 1.2vw; }
+  .weather { grid-template-columns: 1.4fr 1.6fr repeat(3, 1.3fr); }
 }
 </style>
 </head>
-<body>
+<body class="locked">
 <div class="page">
 <header class="masthead">
   <h1>De Muurkrant</h1>
-  <div class="mast-line"><span class="date">zaterdag 26 december 2026</span><span class="place">Middelburg</span><span class="updated">Bijgewerkt 11:06</span></div>
+  <div class="mast-line"><span class="date">zaterdag 26 december 2026</span><span class="place">Middelburg</span><span class="updated">Bijgewerkt 11:38</span></div>
 </header>
 <section class="weather">
-<div class="now">
-<h2 class="section-title">Weer Middelburg</h2>
-<div class="now-temp">11°</div>
-<div class="now-desc">Bewolkt</div>
-<div class="now-wind">Wind 20 km/u</div>
-</div>
-<div class="today">
-<div class="day-label">Vandaag</div>
-<div class="today-desc">Motregen</div>
-<div class="hilo"><span class="hi">12°</span> <span class="lo">8°</span></div>
-<div class="rain">Neerslagkans 100%</div>
-<div class="sun">Zon op 08:50 · onder 16:41</div>
-</div>
-<div class="forecast">
-<div class="fday">
-<div class="day-label">zo 27</div>
-<div class="fdesc">Bewolkt</div>
-<div class="hilo"><span class="hi">11°</span> <span class="lo">6°</span></div>
-<div class="rain">96% neerslag</div>
-</div>
-<div class="fday">
-<div class="day-label">ma 28</div>
-<div class="fdesc">Lichte motregen</div>
-<div class="hilo"><span class="hi">11°</span> <span class="lo">9°</span></div>
-<div class="rain">9% neerslag</div>
-</div>
-<div class="fday">
-<div class="day-label">di 29</div>
-<div class="fdesc">Dichte motregen</div>
-<div class="hilo"><span class="hi">10°</span> <span class="lo">9°</span></div>
-<div class="rain">50% neerslag</div>
-</div>
-</div>
+<div class="w-now"><span class="t">11°</span><span class="d">Bewolkt</span></div>
+<div><div class="w-label">Vandaag Middelburg</div><div class="w-day"><span class="hl"><span class="hi">12°</span><span class="lo">8°</span></span><span class="w-sub">Regen · 100% neerslag</span></div></div>
+<div><div class="w-label">zo 27</div><div class="w-day"><span class="hl"><span class="hi">11°</span><span class="lo">7°</span></span><span class="w-sub">Lichte motregen · 96%</span></div></div>
+<div><div class="w-label">ma 28</div><div class="w-day"><span class="hl"><span class="hi">11°</span><span class="lo">9°</span></span><span class="w-sub">Lichte motregen · 9%</span></div></div>
+<div><div class="w-label">di 29</div><div class="w-day"><span class="hl"><span class="hi">10°</span><span class="lo">9°</span></span><span class="w-sub">Dichte motregen · 50%</span></div></div>
 </section>
-<main class="content">
-  <section class="tech">
-    <h2 class="col-title">Vooruitgang &amp; techniek</h2>
-    <article class="story lead">
-<h3>My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</h3>
-<p>This holiday season, give the gift of repairability.</p>
-<p class="meta">Ars Technica · 23 uur geleden</p>
-</article>
-    <div class="stories tech-stories">
-<article class="story">
-<h3>Our top 20 stories of the year</h3>
-<p>As voted by our subscribers.</p>
-<p class="meta">Fix The News · 12 dagen geleden</p>
-</article>
-<article class="story">
-<h3>Why does England have green belts?</h3>
-<p>Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.</p>
-<p class="meta">Works in Progress · 2 dagen geleden</p>
-</article>
-<article class="story">
-<h3>Is Technological Stagnation Behind Construction’s Poor Productivity?</h3>
-<p>A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have…</p>
-<p class="meta">Construction Physics · 2 dagen geleden</p>
-</article>
-<article class="story">
-<h3>How Bogotá Took Back Its Streets With Paint and Plants</h3>
-<p>The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed…</p>
-<p class="meta">Reasons to be Cheerful · 5 dagen geleden</p>
-</article>
-<article class="story">
-<h3>Top of the Charts: our most popular work in 2026</h3>
-<p>A look back at our most popular charts, articles, data insights, and more this year.</p>
-<p class="meta">Our World in Data · 8 dagen geleden</p>
-</article>
-<article class="story">
-<h3>The Year Mathematics Changed Forever</h3>
-<p>This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.</p>
-<p class="meta">Quanta Magazine · 2 dagen geleden</p>
-</article>
-<article class="story">
-<h3>Tiny trackers are unlocking the lives of insects</h3>
-<p>In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee…</p>
-<p class="meta">MIT Technology Review · gisteren</p>
-</article>
-<article class="story">
-<h3>Audi mag zelfrijdende auto&#x27;s met Level 4-autonomie testen op Duitse snelweg</h3>
-<p>Audi mag volledig zelfrijdende auto&#x27;s gaan testen op de Duitse autobahn. Dat bepaalt de Duitse voertuigautoriteit KBA. Het gaat om auto&#x27;s met Level 4-autonomie, wat betekent dat ze binnen het…</p>
-<p class="meta">Tweakers · 23 uur geleden</p>
-</article>
-<article class="story">
-<h3>364. Measles. River chief. Kiwi. Digital twin.</h3>
-<p>We’re in a much better place now.</p>
-<p class="meta">Fix The News · 3 weken geleden</p>
-</article>
-<article class="story">
-<h3>Bring back the boarding house</h3>
-<p>Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.</p>
-<p class="meta">Works in Progress · 3 dagen geleden</p>
-</article>
-<article class="story">
-<h3>The Structure of Technological Search</h3>
-<p>In several recent essays, as well as my Progress Conference talk, we’ve considered various angles on what I call “technological search” — looking at the process of creating some new technology as a…</p>
-<p class="meta">Construction Physics · 2 weken geleden</p>
-</article>
-    </div>
-  </section>
-  <section class="local">
-    <h2 class="col-title">Zeeland</h2>
-    <div class="stories local-stories">
-<article class="story">
-<h3>Vrouw opgepikt door helikopter in Land van Saeftinghe</h3>
-<p class="meta">Omroep Zeeland · 54 min geleden</p>
-</article>
-<article class="story">
-<h3>Kerstnacht vol brokken: drie auto&#x27;s van de weg door drank en drugs</h3>
-<p>Eén van de bestuurders raakte zijn rijbewijs kwijt.</p>
-<p class="meta">Omroep Zeeland · 54 min geleden</p>
-</article>
-<article class="story">
-<h3>Nog even de supermarkt in voor het kerstdiner: &#x27;Gisteren pas besloten om te gourmetten&#x27;</h3>
-<p>Een vergeten ingrediënt of toch een ander kerstmenu. Ook op eerste kerstdag worden nog volop boodschappen gedaan.</p>
-<p class="meta">Omroep Zeeland · 18 uur geleden</p>
-</article>
-<article class="story">
-<h3>Bodhi is terug op circuit waar zijn vader Tonny overleed: &#x27;Hij zong altijd in zijn helm, hij genoot&#x27;</h3>
-<p>Eerbetoon aan de voormalige eigenaar van Sportschool Geelhoed.</p>
-<p class="meta">Omroep Zeeland · 18 uur geleden</p>
-</article>
-<article class="story">
-<h3>Kunstproject koppelt vreemden aan elkaar via tekeningen: &#x27;Even aandacht hebben voor elkaar&#x27;</h3>
-<p>Maarten Bel trekt door de gemeente Terneuzen om mensen aan het tekenen te krijgen.</p>
-<p class="meta">Omroep Zeeland · 20 uur geleden</p>
-</article>
-<article class="story">
-<h3>&#x27;Ons kent ons, dat vind ik fijn. Ze staan altijd voor je klaar&#x27;</h3>
-<p>In de documentaire Wasschappel maak je kennis met het bijzondere dorp Westkapelle</p>
-<p class="meta">Omroep Zeeland · 21 uur geleden</p>
-</article>
-<article class="story">
-<h3>Brabanders blij met nummer 1 in Kerst Top 30 van Omroep Zeeland: &#x27;Het is uniek&#x27;</h3>
-<p>De band Kwartjesvolk uit het dorp Zeeland in Brabant stond dit jaar op nummer 1 in de Kerst Top 30.</p>
-<p class="meta">Omroep Zeeland · 21 uur geleden</p>
-</article>
-<article class="story">
-<h3>Veelbelovende eiwitproducent Enough uit Sas van Gent failliet</h3>
-<p>De fabriek had vanaf de start moeite om de productiedoelen te halen.</p>
-<p class="meta">Omroep Zeeland · 21 uur geleden</p>
-</article>
-<article class="story">
-<h3>Aayush (22) loopt 100 kilometer om mentale problemen onder jongeren bespreekbaar te maken</h3>
-<p>Aayush loopt honderd kilometer om mentale problemen onder jongeren bespreekbaar te maken.</p>
-<p class="meta">Omroep Zeeland · 22 uur geleden</p>
-</article>
-<article class="story">
-<h3>Documentaire volgt drie vrienden op weg naar Zeeuws Kampioenschap ringrijden</h3>
-<p>Documentaire In de Ban van de Ring biedt een gezellig inkijkje in het ringrijden.</p>
-<p class="meta">Omroep Zeeland · 23 uur geleden</p>
-</article>
-    </div>
-  </section>
+<main class="private">
+  <p class="locked-msg">Agenda vergrendeld</p>
+  <div class="private-inner">
+    <section class="week">
+      <h2 class="col-title">Deze week <span class="range" id="week-range"></span></h2>
+      <div class="days" id="days"></div>
+    </section>
+    <section class="todo">
+      <h2 class="col-title">Te doen</h2>
+      <ol class="todo-list" id="todo-list"></ol>
+    </section>
+  </div>
 </main>
-<footer class="foot"><span>Bronnen: weer Open-Meteo · nieuws via RSS van de genoemde bronnen</span><span>Koppen en samenvattingen zoals gepubliceerd door de bronnen</span></footer>
+<section class="news">
+  <h2 class="col-title">Nieuws</h2>
+  <div class="news-list">
+<article class="news-item"><h3>My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</h3><span class="meta">Ars Technica · 23 uur geleden</span></article>
+<article class="news-item"><h3>Tiny trackers are unlocking the lives of insects</h3><span class="meta">MIT Technology Review · gisteren</span></article>
+<article class="news-item"><h3>The Year Mathematics Changed Forever</h3><span class="meta">Quanta Magazine · 2 dagen geleden</span></article>
+<article class="news-item"><h3>Vrouw opgepikt door helikopter in Land van Saeftinghe</h3><span class="meta">Omroep Zeeland · 1 uur geleden</span></article>
+  </div>
+</section>
+<footer class="foot"><span>Weer: Open-Meteo · Nieuws via RSS van de genoemde bronnen</span><span>Agenda alleen zichtbaar met de persoonlijke link</span></footer>
 </div>
+<script type="application/json" id="agenda-enc">{"v":1,"alg":"A256GCM","iv":"z6EKDhRDxz_GvxiQ","ct":"_gd8AwLou41ZVForsX4DId_nF0acTEdnOeUy9XigAUUVVfavPG3JvFIC_jFh79L8jYepjXZpDZDBXvBkzCEBI7XBsKlocvO_URPsEdnD4fc2jw6L7vzM72U7j1Jq6_FlMVVLcNSw8K5hADbSqod8Tdhf35SY3C-UH4jBbvM6alEOkJXBybh0JWUjFLUBF_1bsPnPvFEOFQa5fd3nB8JgAEZgn45DbL6QC43sKsYP3zwoQHBR8SxQLx2fQe9_rKh8jfzYuycGy9iCVoI34KXPvgnv3hIubBMqPjlV8yodzNMQ-nOgVlLSi3341GVs40Ct6ONI-yAS17fTI0NmWF2VcclIs1UY5VF5klil_ubC-yAR5S1H0y2gSZ9IwCd-C-WVN4yxVIYuPMf3ykqnySgcSuMdz4oZ9uOz5k5a0k8_7ZyPepkT_ZDPYO5vUNOzl9gaTV1YsZSUEuJGSLlkUFuyDeqNt34KyH46xznILfK5PEyqOcx4W3vv6JggKcIicAMfz5EgPAPAhw8S4i73DHgfsa7TfsgKQrbbRyglOgpZgyFVHyRLplli_ij6bqMADUB0k4kGwlJ0sR2qQnP3OQqXYYKqjmg5GbS0I7xxIitudDSX3yvnr2ogVYMlL59Af7azdTWSlRCsEC-Lo92PYUwCGXbrmS2hT1ihAw_iEvkUhGcpqbQvYPfCP-b8m2LqwuOzvct6jA-j0P2q4-Tnpnepnj5EzLd3Pudc17EU56Eea2DJ_-YnuJjUXq2ZT2cpT1iYCQ3S71fs469-5k59aL5cl4AkBOzkbDS_eZm_e2UblCzLDmA7uCRPTEvQxyBYaDpRQUY5rylHWiT_DisLvofNlmd6IRakkoBqrnUnh9la8lHpMgYYk43vYxQqoJpHiK6JJk0oLEEgriW-e1KCNqztnzQNbDHSwdNBg4J8aBOCyMXsVFZjiM9vnUyqvJJvUXW3gtUrmj_mAce0FBywjnbXhS0DERxQZbJvSMoN5zeGmYSM_4RCwgXe9QB3dzFRWBtjxnaD1gtZLIup4gY8XQpUoioVA4H0_G7xe029o_QDyFtSAPEtvhhF0WHstdg6vpsFQqoGylFDHNqSflPh3mq6HZrekI-DxGXkLBlIK5YhZfrkkg8KtQ8_0XIq0cY5k7pNRbqhYjd8eo2GOm_vDt-LBaNNNwUmOZBpElLeU4TlRISo_RyABK7gCOkj6Jsy66uImn9fKdDGdj3pCfHLzKP7NNL6LMQCfj-PACPcQIV9kqC2KqKOKCFu7gZyubRn8zr7XC-4XW1EXRcxa3lPoGOPMXwarpZdQDs__PwXzzy1Iy1B8uEF3OBjwXrXd6lOgHixmZbWAavCQ_1zNaOkoStXi1nvpMr-RelLXkXYmpXDa23ZIQbIiRFiTzII5EL_-Fqz9J1iiZHIV2uDbGZndsefAUmEPMaueOgIF7Fp8Q6jlWcwVQ"}</script>
+<script>
+(function () {
+  "use strict";
+  var body = document.body;
+  var DAYS = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
+  var DAYSSHORT = ["zo", "ma", "di", "wo", "do", "vr", "za"];
+
+  function lock() { body.className = (body.className.replace(/\blocked\b/g, "") + " locked").trim(); }
+  function unlock() { body.className = body.className.replace(/\blocked\b/g, "").trim(); }
+
+  function b64uToBytes(s) {
+    s = String(s).replace(/-/g, "+").replace(/_/g, "/");
+    while (s.length % 4) s += "=";
+    var bin = atob(s), out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function readKey() {
+    var h = location.hash || "";
+    var m = /(?:^#|[#&])k=([A-Za-z0-9_-]{43})(?:&|$)/.exec(h);
+    if (m) {
+      try { sessionStorage.setItem("mk", m[1]); } catch (e) {}
+      return m[1];
+    }
+    try { return sessionStorage.getItem("mk"); } catch (e) { return null; }
+  }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined && text !== null) e.textContent = text;
+    return e;
+  }
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function ymd(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+  function parseLocal(iso) { return new Date(iso); }
+  function dayDiff(a, b) {
+    var da = new Date(a.getFullYear(), a.getMonth(), a.getDate());
+    var db = new Date(b.getFullYear(), b.getMonth(), b.getDate());
+    return Math.round((db - da) / 86400000);
+  }
+
+  function relative(todo, now) {
+    var start = parseLocal(todo.start), end = parseLocal(todo.end);
+    var dd = dayDiff(now, start);
+    var hm = pad(start.getHours()) + ":" + pad(start.getMinutes());
+    if (todo.allDay) {
+      if (end <= now && dd < 0) return "vandaag";
+      if (dd <= 0) return "vandaag";
+      if (dd === 1) return "morgen";
+      return "over " + dd + " dagen";
+    }
+    if (start <= now && end > now) return "nu bezig";
+    if (dd <= 0) {
+      var mins = Math.round((start - now) / 60000);
+      if (mins < 1) return "nu";
+      if (mins < 60) return "over " + mins + " min";
+      var hrs = Math.round(mins / 60);
+      if (mins < 360) return "over " + hrs + " uur";
+      return "vandaag " + hm;
+    }
+    if (dd === 1) return "morgen " + hm;
+    return "over " + dd + " dagen";
+  }
+
+  function renderWeek(data, now) {
+    var wrap = document.getElementById("days");
+    wrap.textContent = "";
+    var todayStr = ymd(now);
+    var portrait = window.innerHeight >= window.innerWidth;
+    var maxItems = portrait ? 4 : 7;
+    data.days.forEach(function (d) {
+      var day = el("div", "day" + (d.date === todayStr ? " today" : ""));
+      var head = el("div", "day-head");
+      var dateObj = new Date(d.date + "T12:00:00");
+      var name = d.date === todayStr ? "Vandaag" : DAYS[dateObj.getDay()];
+      head.appendChild(el("span", "dw", name));
+      head.appendChild(el("span", "dd", d.num + " " + d.month));
+      day.appendChild(head);
+      var items = el("div", "day-items");
+      if (!d.items.length) {
+        items.appendChild(el("div", "none", "–"));
+      }
+      d.items.slice(0, maxItems).forEach(function (it) {
+        var ev = el("div", "ev" + (it.allDay ? " allday" : ""));
+        ev.appendChild(el("span", "et", it.t));
+        var n = el("span", "en", it.title);
+        if (it.loc) { n.appendChild(el("span", "el", " · " + it.loc)); }
+        ev.appendChild(n);
+        items.appendChild(ev);
+      });
+      if (d.items.length > maxItems) items.appendChild(el("div", "more", "+ " + (d.items.length - maxItems) + " meer"));
+      day.appendChild(items);
+      wrap.appendChild(day);
+    });
+    var r = document.getElementById("week-range");
+    if (r && data.days.length) {
+      var a = data.days[0], b = data.days[data.days.length - 1];
+      r.textContent = a.num + " " + a.month + " – " + b.num + " " + b.month;
+    }
+  }
+
+  function renderTodos(data, now) {
+    var list = document.getElementById("todo-list");
+    list.textContent = "";
+    var todos = data.todos.filter(function (t) {
+      var end = parseLocal(t.end), start = parseLocal(t.start);
+      if (t.allDay) return end > now;
+      return end > now || (end.getTime() === start.getTime() && start >= now);
+    });
+    if (!todos.length) {
+      var li = el("li", "none");
+      li.appendChild(el("span", "tt", ""));
+      li.appendChild(el("span", "tn", "Niets gepland voor de komende dagen."));
+      list.appendChild(li);
+      return;
+    }
+    todos.forEach(function (t) {
+      var li = el("li");
+      var start = parseLocal(t.start);
+      var prefix;
+      if (t.allDay) prefix = "hele dag";
+      else prefix = pad(start.getHours()) + ":" + pad(start.getMinutes());
+      var dd = dayDiff(now, start);
+      if (dd >= 1 && !t.allDay) prefix = (dd === 1 ? "morgen" : DAYSSHORT[start.getDay()]) + " " + prefix;
+      if (dd >= 1 && t.allDay) prefix = (dd === 1 ? "morgen" : DAYSSHORT[start.getDay()]) + " · hele dag";
+      li.appendChild(el("span", "tt", prefix));
+      var n = el("span", "tn", t.title);
+      if (t.loc) n.appendChild(el("span", "tl", " · " + t.loc));
+      li.appendChild(n);
+      li.appendChild(el("span", "tr", relative(t, now)));
+      list.appendChild(li);
+    });
+  }
+
+  var current = null;
+  function renderAll() {
+    if (!current) return;
+    var now = new Date();
+    renderWeek(current, now);
+    renderTodos(current, now);
+  }
+
+  function start() {
+    var blobEl = document.getElementById("agenda-enc");
+    var keyStr = readKey();
+    if (!blobEl || !keyStr || !(window.crypto && crypto.subtle)) { lock(); schedule(); return; }
+    var blob;
+    try { blob = JSON.parse(blobEl.textContent); } catch (e) { lock(); schedule(); return; }
+    if (!blob || !blob.iv || !blob.ct) { lock(); schedule(); return; }
+    crypto.subtle.importKey("raw", b64uToBytes(keyStr), { name: "AES-GCM" }, false, ["decrypt"])
+      .then(function (key) {
+        return crypto.subtle.decrypt({ name: "AES-GCM", iv: b64uToBytes(blob.iv) }, key, b64uToBytes(blob.ct));
+      })
+      .then(function (plain) {
+        current = JSON.parse(new TextDecoder().decode(plain));
+        unlock();
+        renderAll();
+        schedule();
+      })
+      .catch(function () { lock(); schedule(); });
+  }
+
+  // Reload every 30 minutes while keeping the #k= fragment (location.reload keeps the URL intact).
+  function schedule() {
+    setTimeout(function () { location.reload(); }, 30 * 60 * 1000);
+  }
+  window.addEventListener("resize", renderAll);
+  start();
+})();
+</script>
 </body>
 </html>

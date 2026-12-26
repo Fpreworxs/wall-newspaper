@@ -2,19 +2,20 @@ name: Build wall newspaper
 
 on:
   schedule:
-    # Target times: 06:00, 12:00 and 17:00 Europe/Amsterdam.
-    # GitHub cron is UTC only and does not follow daylight saving time, so both
-    # offsets are scheduled and a guard step keeps only the runs that land on a
-    # target hour in Amsterdam:
-    #   winter (CET, UTC+1): 05:00, 11:00, 16:00 UTC
-    #   summer (CEST, UTC+2): 04:00, 10:00, 15:00 UTC
-    - cron: "0 4,5,10,11,15,16 * * *"
+    # Target times in Europe/Amsterdam:
+    #   06:00, 12:00, 17:00 (fixed editions)
+    #   plus every 2 hours in daytime: 08, 10, 14, 16, 18, 20, 22 (agenda changes)
+    # GitHub cron is UTC only and ignores daylight saving time, so every hour from
+    # 04 to 21 UTC is scheduled and a guard step keeps only runs that land on a
+    # target hour in Amsterdam (or the hour after, if GitHub started late).
+    - cron: "0 4-21 * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "feeds.json"
       - "build.py"
+      - "agenda.py"
       - ".github/workflows/build.yml"
 
 permissions:
@@ -34,7 +35,7 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ]; then
             h=$(TZ=Europe/Amsterdam date +%-H)
             case "$h" in
-              6|7|12|13|17|18) echo "run=true" >> "$GITHUB_OUTPUT" ;;
+              6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23) echo "run=true" >> "$GITHUB_OUTPUT" ;;
               *) echo "run=false" >> "$GITHUB_OUTPUT"; echo "Local hour $h is not a target hour; skipping." ;;
             esac
           else
@@ -49,8 +50,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install calendar and crypto libraries
+        if: steps.guard.outputs.run == 'true'
+        run: pip install --quiet icalendar recurring-ical-events tzdata cryptography
+
       - name: Build page
         if: steps.guard.outputs.run == 'true'
+        env:
+          OUTLOOK_ICS_URL: ${{ secrets.OUTLOOK_ICS_URL }}
+          MUURKRANT_KEY: ${{ secrets.MUURKRANT_KEY }}
         run: python3 build.py
 
       - name: Commit updated page

@@ -1,46 +1,66 @@
-# De Muurkrant: wall newspaper for an e-ink display
+# De Muurkrant: wall display for an e-ink screen
 
-A static, black-and-white newspaper page for an Onyx Boox Note Max (13.3", 3200x2400)
+A static, black-and-white page for an Onyx Boox Note Max (13.3", 3200x2400)
 mounted on the wall and shown full-screen in Fully Kiosk Browser.
 
 Live: https://fpreworxs.github.io/wall-newspaper/
 
-- Masthead with the Dutch date and the time of the last update
-- Weather for Middelburg from [Open-Meteo](https://open-meteo.com/): now, today high/low,
-  rain chance, sunrise/sunset, next 3 days
-- **Vooruitgang & techniek**: positive tech and progress news from RSS feeds
-- **Zeeland**: local news from Omroep Zeeland
+Top to bottom:
 
-No JavaScript, no images, no cookies, no analytics. The page reloads itself every 30 minutes
-(`<meta http-equiv="refresh" content="1800">`). Portrait and landscape are both supported
-through CSS; portrait is the default design.
+1. Slim masthead with the Dutch date and the time of the last update
+2. Small weather strip for Middelburg from [Open-Meteo](https://open-meteo.com/)
+3. **Deze week**: today plus the next 6 days, with agenda items and times (all-day items marked "hele dag")
+4. **Te doen**: upcoming agenda items in the next few days, numbered and sorted by time, with a
+   relative label such as "over 2 uur", "morgen 10:15" or "over 3 dagen"
+5. **Nieuws**: a small strip of 4 headlines (positive tech/progress news and Omroep Zeeland)
+
+Portrait and landscape are both supported through CSS; portrait is the default design.
+The page loads no external fonts, scripts, images or analytics.
+
+## Privacy of the agenda
+
+The repo and the page are public, so the agenda is never stored in plaintext.
+`agenda.py` reads the Outlook calendar from the secret `OUTLOOK_ICS_URL`, builds the week and
+to-do list, and encrypts it with AES-256-GCM (random 12-byte IV) using the secret `MUURKRANT_KEY`.
+Only the ciphertext and IV are embedded in `index.html`. `data.json` contains only weather and news.
+
+The browser decrypts it with the Web Crypto API when the URL has `#k=<base64url key>`.
+The fragment is never sent to the server. Without the key, or with a wrong key, the page shows
+"Agenda vergrendeld". The build logs only counts, never event titles or the calendar URL.
+
+The private start link is kept outside the repo. Don't commit it.
+
+Recurring events, exceptions, all-day events and time zones (including Outlook's
+"W. Europe Standard Time") are handled with `icalendar` and `recurring-ical-events`;
+times are shown in Europe/Amsterdam.
 
 ## How it updates
 
-`.github/workflows/build.yml` runs `build.py` at 06:00, 12:00 and 17:00 Europe/Amsterdam
-and on demand (Actions > Build wall newspaper > Run workflow). It commits the new
-`index.html` and `data.json` to `main`, and GitHub Pages publishes them.
+`.github/workflows/build.yml` runs `build.py` at 06:00, 12:00 and 17:00 Europe/Amsterdam, and
+about every 2 hours in daytime (08, 10, 14, 16, 18, 20, 22), plus on demand
+(Actions > Build wall newspaper > Run workflow). It commits the new `index.html` and `data.json`
+to `main`, and GitHub Pages publishes them.
 
-GitHub cron is in UTC and ignores daylight saving time, so the workflow schedules both
-UTC offsets (04, 05, 10, 11, 15 and 16 UTC) and skips the runs that do not land on a target
-hour in Amsterdam. GitHub can start scheduled runs late; the guard allows up to about an hour.
+GitHub cron is in UTC and ignores daylight saving time, so the workflow runs hourly from 04 to
+21 UTC and a guard step keeps the runs that land on a target hour in Amsterdam, or the hour after
+if GitHub started late.
+
+If the calendar can't be fetched, the previous encrypted agenda stays on the page.
 
 ## Editing the feeds
 
 Edit [`feeds.json`](feeds.json):
 
-- `sections[].feeds`: name, RSS/Atom URL and language. Add or remove feeds here.
-- `sections[].max_per_feed`: how many stories one feed may contribute.
-- `negative_keywords`: headlines containing these words are dropped from sections with
-  `"filter_negative": true` (the tech section). Words of 6+ letters also match the end of
-  Dutch compounds, e.g. "nachtmerrie" matches "securitynachtmerrie".
-- `skip_title_patterns`: headlines containing these are dropped everywhere in that check
-  (job ads, software-update posts, reading lists).
+- `sections[].feeds`: name, RSS/Atom URL and language.
+- `negative_keywords`: headlines dropped from the tech feeds.
+- `skip_title_patterns`: headlines dropped, such as job ads and software-update posts.
 - `max_age_days`: ignore older items.
 
-A push that changes `feeds.json` or `build.py` rebuilds the page.
+Build locally (needs `icalendar`, `recurring-ical-events`, `cryptography`):
 
-Build locally: `python3 build.py` (Python 3.9+, standard library only).
+```
+OUTLOOK_ICS_FILE=/path/to/calendar.ics MUURKRANT_KEY=... python3 build.py
+```
 
 ## Boox setup
 

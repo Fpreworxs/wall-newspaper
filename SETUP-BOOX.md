@@ -1,7 +1,14 @@
 # Boox Note Max setup: wall newspaper
 
-Goal: the Onyx Boox Note Max hangs on the wall and always shows
-https://fpreworxs.github.io/wall-newspaper/ full-screen in Fully Kiosk Browser.
+Goal: the Onyx Boox Note Max hangs on the wall and always shows the Muurkrant
+full-screen in Fully Kiosk Browser.
+
+The page address without a key shows weather and news, plus "Agenda vergrendeld".
+The agenda and to-do list only appear when the page is opened with the private
+start link, which ends in `#k=...`. That link is saved on the build computer in
+`/workspace/muurkrant-private/boox-start-url.txt`. Keep it private: anyone who has
+the link can read the agenda. Don't put it in the repo, in a shared document, or
+in a chat with other people.
 
 Menu names below come from the BOOX Help Center and the Fully Kiosk documentation
 (checked December 2026). Firmware versions differ, so if a menu is somewhere else on
@@ -12,6 +19,7 @@ your device, the note says so.
 1. Charge the Note Max and turn it on. Pick language and region.
 2. Connect to your home Wi-Fi when the setup asks for it. Later you can change it in the
    system settings under Wi-Fi (the exact menu name can differ per firmware).
+   Optional: use the router's guest network, see "Privacy lockdown" below.
 
 ## 2. Install Fully Kiosk Browser
 
@@ -43,7 +51,7 @@ is not described in the docs pages I checked, so try swiping in from the left ed
 
 | Where (Fully settings) | Setting | Value |
 | --- | --- | --- |
-| Web Content Settings | **Start URL** | `https://fpreworxs.github.io/wall-newspaper/` |
+| Web Content Settings | **Start URL** | the private link from `boox-start-url.txt` (starts with `https://fpreworxs.github.io/wall-newspaper/#k=`) |
 | Device Management | **Keep Screen On** | on |
 | Device Management | **Launch on Boot** | on |
 | Device Management | **Force Screen Orientation** | Portrait, or Landscape if you hang it sideways |
@@ -54,8 +62,11 @@ is not described in the docs pages I checked, so try swiping in from the left ed
 
 Notes:
 
-- The page itself also reloads every 30 minutes (`<meta http-equiv="refresh" content="1800">`),
-  so even without Fully's auto reload it picks up new editions.
+- Type or paste the whole private link, including `#k=` and everything after it.
+  If the part after `#k=` is missing or wrong, the page shows "Agenda vergrendeld".
+- The page itself reloads every 30 minutes (`<meta http-equiv="refresh" content="1800">`,
+  plus a JavaScript `location.reload()` timer). The key stays in the address after a reload,
+  and the page also remembers it for the current browser session.
 - The layout switches between portrait and landscape automatically based on the screen shape.
   Portrait is the default design.
 - Optional, paid: **Kiosk Mode** (PLUS) locks the device to Fully and also starts it on boot.
@@ -90,7 +101,7 @@ I could not verify whether the Note Max has one.
   button (also via the Navigation Ball, if enabled).
 - **Settings > Display > Full Refresh Frequency** sets how often a full refresh happens.
 - I did not find a documented Fully Kiosk setting that forces a Boox full refresh on every page
-  reload. With three updates a day and a reload every 30 minutes, ghosting should stay small in
+  reload. With several updates a day and a reload every 30 minutes, ghosting should stay small in
   HD Mode. If you see faint leftovers, lower the Full Refresh Frequency or tap Full Refresh.
 
 ## 6. Orientation on the wall
@@ -98,16 +109,69 @@ I could not verify whether the Note Max has one.
 - Boox: **Control Center > Rotate**, then pick the orientation under **Manual rotation**.
 - Also set Fully's **Force Screen Orientation** to the same orientation so it doesn't flip.
 
-## 7. Optional: privacy and fewer distractions
+## 7. Privacy lockdown
 
-- Don't sign in to a BOOX account if you don't need cloud sync.
-- In Android app settings you can deny Fully permissions it doesn't need (camera, microphone,
-  location). The newspaper page doesn't use any of them.
-- Turn off notifications for other apps so nothing pops up over the page.
+The agenda is encrypted on the public page, but the tablet itself should also share as little
+as possible.
+
+**BOOX account and cloud**
+
+- Don't sign in to an ONYX account. BOOX help: the account is under **Settings > ONYX Account**.
+  Without an account, notes and reading data are not synced to the BOOX cloud.
+- If you already signed in, sign out. BOOX documents account deletion
+  (**Settings > tap your Profile > Account Security > Delete account**), but I could not find
+  the sign-out menu name in the docs, so look for it on the same account page.
+- Turn off cloud sync: in the Notes app, **Notes > hamburger menu > Sync Settings**, and turn off
+  **Sync all notes to ONYX Account**. Don't use BooxDrop or Send2Boox (push.boox.com /
+  eur.boox.com) on this device. I could not verify a single switch that turns off every BOOX
+  cloud service.
+
+**Network access per app**
+
+- Leave network access on for Fully Kiosk Browser only. For every other app, block background
+  data or network access.
+- Android's per-app screen is usually **Settings > Apps > [app] > Mobile data & Wi-Fi**, with
+  **Background data**. On BOOX this screen may be named differently or be missing; I could not
+  verify the BOOX name.
+- BOOX alternative: **Apps > hamburger menu > App Management > App Freeze**. BOOX says freezing
+  "will prevent the app from any operation in the background". Freeze apps you don't use.
+  Also check **Auto Start Settings** there and turn off auto-start for other apps.
+- Don't freeze Fully Kiosk Browser, and don't freeze Android System WebView, which Fully uses
+  to show pages.
+
+**Analytics and usage statistics**
+
+- BOOX says it does not collect personal information proactively; logs are only sent if you tick
+  **Send Logs** when submitting feedback. Leave **Send Logs** unticked.
+- I could not find a BOOX setting named "user experience improvement" or analytics in the docs.
+  If you see one under Settings, turn it off.
+- Fully Kiosk says it does not track users. Its **Daily Usage Statistics** (PLUS) are stored only
+  on the device. Leave them off if you have PLUS.
+- Fully sends an anonymous crash report if the app crashes; I found no setting to turn that off.
+
+**Fully remote access**
+
+- In Fully's **Remote Administration** settings, keep **Enable Remote Administration** off,
+  and keep **Remote Admin from Fully Cloud** off. Don't add the device to Fully Cloud.
+  Remote Administration is a PLUS feature, so in the free version it is off anyway.
+
+**Network**
+
+- Optional: connect the tablet to the router's guest network, so it can't reach other devices
+  at home. It only needs internet access to fpreworxs.github.io.
+
+**The page itself**
+
+- The page makes no third-party requests: no external fonts, CDNs, analytics or images.
+  It only loads its own HTML from GitHub Pages. Weather and news are fetched by GitHub when the
+  page is built, not by the tablet.
+- The key is only in the part of the link after `#`, which browsers never send to the server.
+- GitHub Pages still sees normal web requests (IP address, time) for the page itself.
 
 ## 8. Mount and check
 
-1. Start Fully, check the newspaper fills the screen with no bars.
-2. Restart the Note Max once and check that Fully opens the newspaper by itself.
+1. Start Fully, check the page fills the screen with no bars and shows "Deze week".
+   If it says "Agenda vergrendeld", the Start URL is missing the `#k=` part or has a typo.
+2. Restart the Note Max once and check that Fully opens the page by itself, still with the agenda.
 3. Leave it for a day and check that it doesn't sleep and that "Bijgewerkt" changes after
-   06:00, 12:00 and 17:00.
+   the scheduled updates.
