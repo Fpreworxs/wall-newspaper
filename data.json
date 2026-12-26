@@ -1,9 +1,9 @@
 {
-  "built_at": "2026-12-26T13:07:45.493495+00:00",
-  "built_at_local": "2026-12-26T14:07:45.493495+01:00",
+  "built_at": "2026-12-26T14:07:39.056590+00:00",
+  "built_at_local": "2026-12-26T15:07:39.056590+01:00",
   "weather": {
     "ok": true,
-    "temp": 10.8,
+    "temp": 10.6,
     "code": 3,
     "desc": "Bewolkt",
     "wind": 25.2,
@@ -11,10 +11,10 @@
       {
         "date": "2026-12-26",
         "label": "Vandaag",
-        "code": 53,
-        "desc": "Motregen",
+        "code": 61,
+        "desc": "Lichte regen",
         "max": 11.7,
-        "min": 8.0,
+        "min": 8.3,
         "rain": 100,
         "sunrise": "08:50",
         "sunset": "16:41"
@@ -24,7 +24,7 @@
         "label": "zo 27",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 10.9,
+        "max": 10.8,
         "min": 6.4,
         "rain": 98,
         "sunrise": "08:50",
@@ -35,8 +35,8 @@
         "label": "ma 28",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 11.1,
-        "min": 8.5,
+        "max": 11.0,
+        "min": 8.4,
         "rain": 8,
         "sunrise": "08:51",
         "sunset": "16:43"
@@ -73,11 +73,11 @@
           "published": "2026-12-23T10:17:35+00:00"
         },
         {
-          "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
-          "summary": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
-          "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+          "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+          "summary": "Construction Physics is taking a brief holiday break from the normal reading list this week.",
+          "link": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
           "source": "Construction Physics",
-          "published": "2026-12-23T14:03:49+00:00"
+          "published": "2026-12-26T13:37:13+00:00"
         },
         {
           "title": "How Bogotá Took Back Its Streets With Paint and Plants",
@@ -136,11 +136,11 @@
           "published": "2026-12-22T11:16:08+00:00"
         },
         {
-          "title": "The Structure of Technological Search",
-          "summary": "In several recent essays, as well as my Progress Conference talk, we’ve considered various angles on what I call “technological search” — looking at the process of creating some new technology as a search problem, a problem that’s efficiently solved by gathering information to narrow down the space of possible options.",
-          "link": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+          "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+          "summary": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
+          "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
           "source": "Construction Physics",
-          "published": "2026-12-10T13:01:59+00:00"
+          "published": "2026-12-23T14:03:49+00:00"
         }
       ]
     },
@@ -148,11 +148,46 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Sport Kort: Van Anrooij vijfde in Gavere",
+          "summary": "Korte berichten over de Zeeuwse sport. Voor de echte liefhebber",
+          "link": "https://www.omroepzeeland.nl/sport/19005486/sport-kort-van-anrooij-vijfde-in-gavere",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T13:43:40+00:00"
+        },
+        {
+          "title": "Man betrapt inbreker in eigen huis",
+          "summary": "",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064805/man-betrapt-inbreker-in-eigen-huis",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T12:44:06+00:00"
+        },
+        {
+          "title": "Kreeftenschaarste centraal in documentaire: 'Ik denk dat 99% van de kreeften verdwenen is'",
+          "summary": "Kreeftensterfte en staalslakken. Volgens visser Henk Jumelet moet er wel een verband zijn.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033056/kreeftenschaarste-centraal-in-documentaire-ik-denk-dat-99-van-de-kreeften-verdwenen-is",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T10:30:22+00:00"
+        },
+        {
           "title": "Vrouw opgepikt door helikopter in Land van Saeftinghe",
           "summary": "",
           "link": "https://www.omroepzeeland.nl/nieuws/19064592/vrouw-opgepikt-door-helikopter-in-land-van-saeftinghe",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T09:12:05+00:00"
+        },
+        {
+          "title": "Kerstnacht vol brokken: drie auto's van de weg door drank en drugs",
+          "summary": "Eén van de bestuurders raakte zijn rijbewijs kwijt.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064586/kerstnacht-vol-brokken-drie-autos-van-de-weg-door-drank-en-drugs",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T09:11:47+00:00"
+        },
+        {
+          "title": "Nog even de supermarkt in voor het kerstdiner: 'Gisteren pas besloten om te gourmetten'",
+          "summary": "Een vergeten ingrediënt of toch een ander kerstmenu. Ook op eerste kerstdag worden nog volop boodschappen gedaan.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19063905/nog-even-de-supermarkt-in-voor-het-kerstdiner-gisteren-pas-besloten-om-te-gourmetten",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T15:59:39+00:00"
         },
         {
           "title": "Bodhi is terug op circuit waar zijn vader Tonny overleed: 'Hij zong altijd in zijn helm, hij genoot'",
@@ -162,60 +197,25 @@
           "published": "2026-12-25T15:11:45+00:00"
         },
         {
+          "title": "Kunstproject koppelt vreemden aan elkaar via tekeningen: 'Even aandacht hebben voor elkaar'",
+          "summary": "Maarten Bel trekt door de gemeente Terneuzen om mensen aan het tekenen te krijgen.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19014750/kunstproject-koppelt-vreemden-aan-elkaar-via-tekeningen-even-aandacht-hebben-voor-elkaar",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T13:58:37+00:00"
+        },
+        {
+          "title": "'Ons kent ons, dat vind ik fijn. Ze staan altijd voor je klaar'",
+          "summary": "In de documentaire Wasschappel maak je kennis met het bijzondere dorp Westkapelle",
+          "link": "https://www.omroepzeeland.nl/nieuws/19053120/ons-kent-ons-dat-vind-ik-fijn-ze-staan-altijd-voor-je-klaar",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T12:58:39+00:00"
+        },
+        {
           "title": "Brabanders blij met nummer 1 in Kerst Top 30 van Omroep Zeeland: 'Het is uniek'",
           "summary": "De band Kwartjesvolk uit het dorp Zeeland in Brabant stond dit jaar op nummer 1 in de Kerst Top 30.",
           "link": "https://www.omroepzeeland.nl/nieuws/19063872/brabanders-blij-met-nummer-1-in-kerst-top-30-van-omroep-zeeland-het-is-uniek",
           "source": "Omroep Zeeland",
           "published": "2026-12-25T12:25:52+00:00"
-        },
-        {
-          "title": "Aayush (22) loopt 100 kilometer om mentale problemen onder jongeren bespreekbaar te maken",
-          "summary": "Aayush loopt honderd kilometer om mentale problemen onder jongeren bespreekbaar te maken.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19044669/aayush-22-loopt-100-kilometer-om-mentale-problemen-onder-jongeren-bespreekbaar-te-maken",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-25T11:59:55+00:00"
-        },
-        {
-          "title": "Documentaire volgt drie vrienden op weg naar Zeeuws Kampioenschap ringrijden",
-          "summary": "Documentaire In de Ban van de Ring biedt een gezellig inkijkje in het ringrijden.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033050/documentaire-volgt-drie-vrienden-op-weg-naar-zeeuws-kampioenschap-ringrijden",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-25T10:40:09+00:00"
-        },
-        {
-          "title": "Geen klachten, geen controles: hoe Albert Heijn op Schouwen-Duiveland jarenlang ongemerkt te lang open kon blijven",
-          "summary": "Dit is een bericht in samenwerking met Radio Schouwen-Duiveland.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19063797/geen-klachten-geen-controles-hoe-albert-heijn-op-schouwen-duiveland-jarenlang-ongemerkt-te-lang-open-kon-blijven",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-25T09:18:25+00:00"
-        },
-        {
-          "title": "Twee gewonden bij ongeluk bij Sint-Philipsland",
-          "summary": "Het busje raakte door onbekende oorzaak in de berm terecht, raakte een boom en kwam vervolgens in een sloot tot stilstand.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19063407/twee-gewonden-bij-ongeluk-bij-sint-philipsland",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-24T19:48:12+00:00"
-        },
-        {
-          "title": "Kerst op een binnenvaartschip: 'Voor ons is het al bijzonder als we als gezin bij elkaar zijn'",
-          "summary": "Leen en Marleen verruilen ieder jaar hun huis voor hun binnenvaartschip om samen met hun kinderen kerst te vieren aan de Loskade in Middelburg.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19059438/kerst-op-een-binnenvaartschip-voor-ons-is-het-al-bijzonder-als-we-als-gezin-bij-elkaar-zijn",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-24T18:02:01+00:00"
-        },
-        {
-          "title": "Is het gourmetstel al uit de kast? Zo maak je de traditie sexy",
-          "summary": "Steeds meer klanten willen een gemarineerd stukje ribeye op de hete plaat.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19057464/is-het-gourmetstel-al-uit-de-kast-zo-maak-je-de-traditie-sexy",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-24T15:23:29+00:00"
-        },
-        {
-          "title": "Brabantse groep stunt met koppositie in Kerst Top 30 van Omroep Zeeland",
-          "summary": "Wat zijn de dertig mooiste kerstnummers ooit gemaakt? Je hoort het vanmiddag tot 16.00 uur in de Kerst Top 30.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19056303/brabantse-groep-stunt-met-koppositie-in-kerst-top-30-van-omroep-zeeland",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-24T14:53:09+00:00"
         }
       ]
     }
@@ -242,7 +242,7 @@
       "name": "Construction Physics",
       "url": "https://www.construction-physics.com/feed",
       "status": "ok (20 items)",
-      "kept": 5,
+      "kept": 6,
       "filtered": 11
     },
     {
