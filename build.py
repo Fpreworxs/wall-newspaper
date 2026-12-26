@@ -497,7 +497,6 @@ def render_html(cfg, weather, sections, now_local, built_iso):
 <meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex">
 <title>{esc(title)} · {esc(loc)}</title>
-<link rel="manifest" href="manifest.webmanifest">
 <style>{CSS}</style>
 </head>
 <body>

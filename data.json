@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-26T10:04:23.402175+00:00",
-  "built_at_local": "2026-12-26T11:04:23.402175+01:00",
+  "built_at": "2026-12-26T10:05:53.484056+00:00",
+  "built_at_local": "2026-12-26T11:05:53.484056+01:00",
   "weather": {
     "ok": true,
     "temp": 10.8,
@@ -155,13 +155,6 @@
           "published": "2026-12-26T09:12:05+00:00"
         },
         {
-          "title": "Kerstnacht vol brokken: drie auto's van de weg door drank en drugs",
-          "summary": "Eén van de bestuurders raakte zijn rijbewijs kwijt.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064586/kerstnacht-vol-brokken-drie-autos-van-de-weg-door-drank-en-drugs",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T09:11:47+00:00"
-        },
-        {
           "title": "Nog even de supermarkt in voor het kerstdiner: 'Gisteren pas besloten om te gourmetten'",
           "summary": "Een vergeten ingrediënt of toch een ander kerstmenu. Ook op eerste kerstdag worden nog volop boodschappen gedaan.",
           "link": "https://www.omroepzeeland.nl/nieuws/19063905/nog-even-de-supermarkt-in-voor-het-kerstdiner-gisteren-pas-besloten-om-te-gourmetten",
@@ -216,6 +209,13 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19033050/documentaire-volgt-drie-vrienden-op-weg-naar-zeeuws-kampioenschap-ringrijden",
           "source": "Omroep Zeeland",
           "published": "2026-12-25T10:40:09+00:00"
+        },
+        {
+          "title": "Geen klachten, geen controles: hoe Albert Heijn op Schouwen-Duiveland jarenlang ongemerkt te lang open kon blijven",
+          "summary": "Dit is een bericht in samenwerking met Radio Schouwen-Duiveland.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19063797/geen-klachten-geen-controles-hoe-albert-heijn-op-schouwen-duiveland-jarenlang-ongemerkt-te-lang-open-kon-blijven",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T09:18:25+00:00"
         }
       ]
     }
