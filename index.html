@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="1800">
+<meta name="color-scheme" content="light only">
+<meta name="robots" content="noindex">
+<title>De Muurkrant · Middelburg</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root { --ink: #000; --paper: #fff; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; background: var(--paper); color: var(--ink); overflow: hidden; }
+body {
+  font-family: "Noto Serif", "Liberation Serif", "Times New Roman", Times, Georgia, serif;
+  line-height: 1.25;
+}
+.page {
+  height: 100vh; width: 100vw;
+  display: flex; flex-direction: column;
+  padding: 1.4vh 2vw 0.8vh;
+}
+/* Masthead */
+.masthead { text-align: center; border-bottom: 0.35vh solid #000; padding-bottom: 0.6vh; flex: 0 0 auto; }
+.masthead h1 {
+  font-weight: 900;
+  font-size: clamp(44px, 7vmin, 150px);
+  line-height: 1; letter-spacing: 0.005em;
+}
+.mast-line {
+  display: flex; justify-content: space-between; align-items: baseline;
+  border-top: 0.12vh solid #000; margin-top: 0.6vh; padding-top: 0.4vh;
+  font-size: clamp(14px, 1.7vmin, 36px);
+  font-variant: small-caps; letter-spacing: 0.04em;
+}
+.mast-line .place { font-weight: 700; }
+/* Weather */
+.weather {
+  display: grid; grid-template-columns: 1.1fr 1.3fr 3fr;
+  gap: 0 2vw; align-items: stretch;
+  border-bottom: 0.25vh solid #000;
+  padding: 0.8vh 0 0.9vh; flex: 0 0 auto;
+}
+.section-title {
+  font-size: clamp(13px, 1.55vmin, 32px); text-transform: uppercase; letter-spacing: 0.12em;
+  font-weight: 700; margin-bottom: 0.3vh;
+}
+.now { border-right: 0.1vh solid #000; padding-right: 1.5vw; }
+.now-temp { font-size: clamp(40px, 6.6vmin, 140px); font-weight: 700; line-height: 1; }
+.now-desc { font-size: clamp(16px, 2.2vmin, 44px); font-weight: 600; }
+.now-wind, .sun, .rain { font-size: clamp(13px, 1.6vmin, 32px); }
+.today { border-right: 0.1vh solid #000; padding-right: 1.5vw; }
+.day-label { font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: clamp(13px, 1.6vmin, 32px); }
+.today-desc, .fdesc { font-size: clamp(15px, 1.9vmin, 38px); }
+.hilo { font-size: clamp(20px, 3vmin, 60px); line-height: 1.15; }
+.hilo .hi { font-weight: 700; }
+.hilo .lo { font-weight: 400; }
+.hilo .lo::before { content: "/ "; font-weight: 400; }
+.forecast { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 1.5vw; }
+.fday + .fday { border-left: 0.08vh solid #000; padding-left: 1.5vw; }
+/* Content */
+.content { flex: 1 1 auto; min-height: 0; display: grid; gap: 0 2vw; padding-top: 0.9vh; overflow: hidden; }
+.tech, .local { min-height: 0; overflow: hidden; display: flex; flex-direction: column; }
+.col-title {
+  flex: 0 0 auto;
+  font-size: clamp(15px, 2vmin, 40px); text-transform: uppercase; letter-spacing: 0.14em;
+  border-bottom: 0.18vh solid #000; padding-bottom: 0.3vh; margin-bottom: 0.8vh;
+}
+.stories { flex: 1 1 auto; min-height: 0; overflow: hidden; }
+.story { break-inside: avoid; margin-bottom: 1.1vh; padding-bottom: 0.8vh; border-bottom: 0.06vh solid #000; min-height: min-content; }
+.story h3 {
+  font-size: clamp(17px, 2.2vmin, 46px); line-height: 1.1; font-weight: 700; margin-bottom: 0.25vh;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
+}
+.story p {
+  font-size: clamp(14px, 1.65vmin, 34px); line-height: 1.24;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+}
+.story .meta {
+  display: block;
+  font-family: "Noto Sans", "Liberation Sans", Arial, Helvetica, sans-serif;
+  font-size: clamp(11px, 1.25vmin, 26px); text-transform: uppercase; letter-spacing: 0.06em;
+  margin-top: 0.35vh;
+}
+.story.lead { flex: 0 0 auto; border-bottom: 0.2vh solid #000; padding-bottom: 0.9vh; margin-bottom: 1vh; }
+.story.lead h3 { font-size: clamp(28px, 4.2vmin, 88px); line-height: 1.03; margin-bottom: 0.4vh; -webkit-line-clamp: 3; }
+.story.lead p { font-size: clamp(16px, 2vmin, 42px); -webkit-line-clamp: 2; }
+.tech-stories .story:nth-child(even), .local-stories .story:nth-child(even) { border-left: 0.08vh solid #000; padding-left: 1.6vw; margin-left: -0.8vw; }
+.tech-stories .story:nth-child(odd), .local-stories .story:nth-child(odd) { padding-right: 0.8vw; }
+footer.foot {
+  flex: 0 0 auto;
+  border-top: 0.12vh solid #000; padding-top: 0.3vh; margin-top: 0.3vh;
+  display: flex; justify-content: space-between;
+  font-family: "Noto Sans", "Liberation Sans", Arial, Helvetica, sans-serif;
+  font-size: clamp(10px, 1.1vmin, 24px); letter-spacing: 0.03em;
+}
+
+/* Portrait (default): lead across the top, tech in 2 columns, Zeeland below in 2 columns */
+@media (orientation: portrait) {
+  .content { grid-template-columns: 1fr; grid-template-rows: 1.75fr 1fr; row-gap: 0.8vh; }
+  .tech-stories { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row; grid-auto-rows: max-content; align-content: start; gap: 0 2.2vw; }
+  .local { border-top: 0.25vh solid #000; padding-top: 0.8vh; }
+  .local-stories { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row; grid-auto-rows: max-content; align-content: start; gap: 0 2.2vw; }
+  .tech-stories .story:nth-child(n+7) { display: none; }
+  .local-stories .story:nth-child(n+5) { display: none; }
+}
+
+/* Landscape: lead + tech in 2 columns on the left, Zeeland in a right rail */
+@media (orientation: landscape) {
+  .content { grid-template-columns: 2.6fr 1fr; grid-template-rows: 1fr; }
+  .tech-stories { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row; grid-auto-rows: max-content; align-content: start; gap: 0 2vw; }
+  .local { border-left: 0.2vh solid #000; padding-left: 1.6vw; }
+  .local-stories { display: grid; grid-template-columns: 1fr; grid-auto-rows: max-content; align-content: start; }
+  .local-stories .story:nth-child(even) { border-left: none; padding-left: 0; margin-left: 0; }
+  .local-stories .story:nth-child(odd) { padding-right: 0; }
+  .local-stories .story h3 { -webkit-line-clamp: 4; }
+  .tech-stories .story:nth-child(n+7) { display: none; }
+  .local-stories .story:nth-child(n+5) { display: none; }
+  .weather { grid-template-columns: 0.9fr 1.1fr 3.2fr; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <h1>De Muurkrant</h1>
+  <div class="mast-line"><span class="date">zaterdag 26 december 2026</span><span class="place">Middelburg</span><span class="updated">Bijgewerkt 11:02</span></div>
+</header>
+<section class="weather">
+<div class="now">
+<h2 class="section-title">Weer Middelburg</h2>
+<div class="now-temp">11°</div>
+<div class="now-desc">Bewolkt</div>
+<div class="now-wind">Wind 20 km/u</div>
+</div>
+<div class="today">
+<div class="day-label">Vandaag</div>
+<div class="today-desc">Motregen</div>
+<div class="hilo"><span class="hi">12°</span> <span class="lo">8°</span></div>
+<div class="rain">Neerslagkans 100%</div>
+<div class="sun">Zon op 08:50 · onder 16:41</div>
+</div>
+<div class="forecast">
+<div class="fday">
+<div class="day-label">zo 27</div>
+<div class="fdesc">Bewolkt</div>
+<div class="hilo"><span class="hi">11°</span> <span class="lo">6°</span></div>
+<div class="rain">96% neerslag</div>
+</div>
+<div class="fday">
+<div class="day-label">ma 28</div>
+<div class="fdesc">Lichte motregen</div>
+<div class="hilo"><span class="hi">11°</span> <span class="lo">9°</span></div>
+<div class="rain">9% neerslag</div>
+</div>
+<div class="fday">
+<div class="day-label">di 29</div>
+<div class="fdesc">Dichte motregen</div>
+<div class="hilo"><span class="hi">10°</span> <span class="lo">9°</span></div>
+<div class="rain">50% neerslag</div>
+</div>
+</div>
+</section>
+<main class="content">
+  <section class="tech">
+    <h2 class="col-title">Vooruitgang &amp; techniek</h2>
+    <article class="story lead">
+<h3>My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</h3>
+<p>This holiday season, give the gift of repairability.</p>
+<p class="meta">Ars Technica · 23 uur geleden</p>
+</article>
+    <div class="stories tech-stories">
+<article class="story">
+<h3>Our top 20 stories of the year</h3>
+<p>As voted by our subscribers.</p>
+<p class="meta">Fix The News · 12 dagen geleden</p>
+</article>
+<article class="story">
+<h3>Why does England have green belts?</h3>
+<p>Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.</p>
+<p class="meta">Works in Progress · 2 dagen geleden</p>
+</article>
+<article class="story">
+<h3>Is Technological Stagnation Behind Construction’s Poor Productivity?</h3>
+<p>A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have…</p>
+<p class="meta">Construction Physics · 2 dagen geleden</p>
+</article>
+<article class="story">
+<h3>How Bogotá Took Back Its Streets With Paint and Plants</h3>
+<p>The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed…</p>
+<p class="meta">Reasons to be Cheerful · 5 dagen geleden</p>
+</article>
+<article class="story">
+<h3>Top of the Charts: our most popular work in 2026</h3>
+<p>A look back at our most popular charts, articles, data insights, and more this year.</p>
+<p class="meta">Our World in Data · 8 dagen geleden</p>
+</article>
+<article class="story">
+<h3>The Year Mathematics Changed Forever</h3>
+<p>This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.</p>
+<p class="meta">Quanta Magazine · 2 dagen geleden</p>
+</article>
+<article class="story">
+<h3>Tiny trackers are unlocking the lives of insects</h3>
+<p>In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee…</p>
+<p class="meta">MIT Technology Review · gisteren</p>
+</article>
+<article class="story">
+<h3>Audi mag zelfrijdende auto&#x27;s met Level 4-autonomie testen op Duitse snelweg</h3>
+<p>Audi mag volledig zelfrijdende auto&#x27;s gaan testen op de Duitse autobahn. Dat bepaalt de Duitse voertuigautoriteit KBA. Het gaat om auto&#x27;s met Level 4-autonomie, wat betekent dat ze binnen het…</p>
+<p class="meta">Tweakers · 23 uur geleden</p>
+</article>
+<article class="story">
+<h3>364. Measles. River chief. Kiwi. Digital twin.</h3>
+<p>We’re in a much better place now.</p>
+<p class="meta">Fix The News · 3 weken geleden</p>
+</article>
+<article class="story">
+<h3>Bring back the boarding house</h3>
+<p>Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.</p>
+<p class="meta">Works in Progress · 3 dagen geleden</p>
+</article>
+<article class="story">
+<h3>The Structure of Technological Search</h3>
+<p>In several recent essays, as well as my Progress Conference talk, we’ve considered various angles on what I call “technological search” — looking at the process of creating some new technology as a…</p>
+<p class="meta">Construction Physics · 2 weken geleden</p>
+</article>
+    </div>
+  </section>
+  <section class="local">
+    <h2 class="col-title">Zeeland</h2>
+    <div class="stories local-stories">
+<article class="story">
+<h3>Vrouw opgepikt door helikopter in Land van Saeftinghe</h3>
+<p class="meta">Omroep Zeeland · 50 min geleden</p>
+</article>
+<article class="story">
+<h3>Kerstnacht vol brokken: drie auto&#x27;s van de weg door drank en drugs</h3>
+<p>Eén van de bestuurders raakte zijn rijbewijs kwijt.</p>
+<p class="meta">Omroep Zeeland · 50 min geleden</p>
+</article>
+<article class="story">
+<h3>Nog even de supermarkt in voor het kerstdiner: &#x27;Gisteren pas besloten om te gourmetten&#x27;</h3>
+<p>Een vergeten ingrediënt of toch een ander kerstmenu. Ook op eerste kerstdag worden nog volop boodschappen gedaan.</p>
+<p class="meta">Omroep Zeeland · 18 uur geleden</p>
+</article>
+<article class="story">
+<h3>Bodhi is terug op circuit waar zijn vader Tonny overleed: &#x27;Hij zong altijd in zijn helm, hij genoot&#x27;</h3>
+<p>Eerbetoon aan de voormalige eigenaar van Sportschool Geelhoed.</p>
+<p class="meta">Omroep Zeeland · 18 uur geleden</p>
+</article>
+<article class="story">
+<h3>Kunstproject koppelt vreemden aan elkaar via tekeningen: &#x27;Even aandacht hebben voor elkaar&#x27;</h3>
+<p>Maarten Bel trekt door de gemeente Terneuzen om mensen aan het tekenen te krijgen.</p>
+<p class="meta">Omroep Zeeland · 20 uur geleden</p>
+</article>
+<article class="story">
+<h3>&#x27;Ons kent ons, dat vind ik fijn. Ze staan altijd voor je klaar&#x27;</h3>
+<p>In de documentaire Wasschappel maak je kennis met het bijzondere dorp Westkapelle</p>
+<p class="meta">Omroep Zeeland · 21 uur geleden</p>
+</article>
+<article class="story">
+<h3>Brabanders blij met nummer 1 in Kerst Top 30 van Omroep Zeeland: &#x27;Het is uniek&#x27;</h3>
+<p>De band Kwartjesvolk uit het dorp Zeeland in Brabant stond dit jaar op nummer 1 in de Kerst Top 30.</p>
+<p class="meta">Omroep Zeeland · 21 uur geleden</p>
+</article>
+<article class="story">
+<h3>Veelbelovende eiwitproducent Enough uit Sas van Gent failliet</h3>
+<p>De fabriek had vanaf de start moeite om de productiedoelen te halen.</p>
+<p class="meta">Omroep Zeeland · 21 uur geleden</p>
+</article>
+<article class="story">
+<h3>Aayush (22) loopt 100 kilometer om mentale problemen onder jongeren bespreekbaar te maken</h3>
+<p>Aayush loopt honderd kilometer om mentale problemen onder jongeren bespreekbaar te maken.</p>
+<p class="meta">Omroep Zeeland · 22 uur geleden</p>
+</article>
+<article class="story">
+<h3>Documentaire volgt drie vrienden op weg naar Zeeuws Kampioenschap ringrijden</h3>
+<p>Documentaire In de Ban van de Ring biedt een gezellig inkijkje in het ringrijden.</p>
+<p class="meta">Omroep Zeeland · 23 uur geleden</p>
+</article>
+    </div>
+  </section>
+</main>
+<footer class="foot"><span>Bronnen: weer Open-Meteo · nieuws via RSS van de genoemde bronnen</span><span>Koppen en samenvattingen zoals gepubliceerd door de bronnen</span></footer>
+</div>
+</body>
+</html>

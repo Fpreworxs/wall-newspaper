@@ -1,0 +1,305 @@
+{
+  "built_at": "2026-12-26T10:02:26.847256+00:00",
+  "built_at_local": "2026-12-26T11:02:26.847256+01:00",
+  "weather": {
+    "ok": true,
+    "temp": 10.8,
+    "code": 3,
+    "desc": "Bewolkt",
+    "wind": 19.8,
+    "days": [
+      {
+        "date": "2026-12-26",
+        "label": "Vandaag",
+        "code": 53,
+        "desc": "Motregen",
+        "max": 11.7,
+        "min": 8.1,
+        "rain": 100,
+        "sunrise": "08:50",
+        "sunset": "16:41"
+      },
+      {
+        "date": "2026-12-27",
+        "label": "zo 27",
+        "code": 3,
+        "desc": "Bewolkt",
+        "max": 10.8,
+        "min": 6.5,
+        "rain": 96,
+        "sunrise": "08:50",
+        "sunset": "16:42"
+      },
+      {
+        "date": "2026-12-28",
+        "label": "ma 28",
+        "code": 51,
+        "desc": "Lichte motregen",
+        "max": 11.0,
+        "min": 8.9,
+        "rain": 9,
+        "sunrise": "08:51",
+        "sunset": "16:43"
+      },
+      {
+        "date": "2026-12-29",
+        "label": "di 29",
+        "code": 55,
+        "desc": "Dichte motregen",
+        "max": 10.1,
+        "min": 8.7,
+        "rain": 50,
+        "sunrise": "08:51",
+        "sunset": "16:43"
+      }
+    ]
+  },
+  "sections": {
+    "tech": {
+      "title": "Vooruitgang & techniek",
+      "items": [
+        {
+          "title": "Our top 20 stories of the year",
+          "summary": "As voted by our subscribers.",
+          "link": "https://substack.fixthenews.com/p/our-top-20-stories-of-the-year",
+          "source": "Fix The News",
+          "published": "2026-12-13T10:27:30+00:00"
+        },
+        {
+          "title": "Why does England have green belts?",
+          "summary": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
+          "link": "https://www.worksinprogress.news/p/why-does-england-have-green-belts",
+          "source": "Works in Progress",
+          "published": "2026-12-23T10:17:35+00:00"
+        },
+        {
+          "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+          "summary": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
+          "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+          "source": "Construction Physics",
+          "published": "2026-12-23T14:03:49+00:00"
+        },
+        {
+          "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+          "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, though. “Today, traffic feels more considerate, and drivers seem to have...",
+          "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+          "source": "Reasons to be Cheerful",
+          "published": "2026-12-21T08:00:20+00:00"
+        },
+        {
+          "title": "Top of the Charts: our most popular work in 2026",
+          "summary": "A look back at our most popular charts, articles, data insights, and more this year.",
+          "link": "https://ourworldindata.org/top-of-the-charts-2026",
+          "source": "Our World in Data",
+          "published": "2026-12-18T00:00:00+00:00"
+        },
+        {
+          "title": "The Year Mathematics Changed Forever",
+          "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
+          "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+          "source": "Quanta Magazine",
+          "published": "2026-12-23T15:18:59+00:00"
+        },
+        {
+          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "summary": "This holiday season, give the gift of repairability.",
+          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "source": "Ars Technica",
+          "published": "2026-12-25T11:00:28+00:00"
+        },
+        {
+          "title": "Tiny trackers are unlocking the lives of insects",
+          "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+          "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "source": "MIT Technology Review",
+          "published": "2026-12-25T10:00:00+00:00"
+        },
+        {
+          "title": "Audi mag zelfrijdende auto's met Level 4-autonomie testen op Duitse snelweg",
+          "summary": "Audi mag volledig zelfrijdende auto's gaan testen op de Duitse autobahn. Dat bepaalt de Duitse voertuigautoriteit KBA. Het gaat om auto's met Level 4-autonomie, wat betekent dat ze binnen het afgesproken gebied helemaal zelf kunnen rijden, al zitten daar tijdens de tests beperkingen aan.",
+          "link": "https://tweakers.net/nieuws/255940/audi-mag-zelfrijdende-autos-met-level-4-autonomie-testen-op-duitse-snelweg.html",
+          "source": "Tweakers",
+          "published": "2026-12-25T10:57:25+00:00"
+        },
+        {
+          "title": "364. Measles. River chief. Kiwi. Digital twin.",
+          "summary": "We’re in a much better place now.",
+          "link": "https://substack.fixthenews.com/p/364-measles-river-chief-kiwi-digital",
+          "source": "Fix The News",
+          "published": "2026-12-03T04:12:15+00:00"
+        },
+        {
+          "title": "Bring back the boarding house",
+          "summary": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
+          "link": "https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american",
+          "source": "Works in Progress",
+          "published": "2026-12-22T11:16:08+00:00"
+        },
+        {
+          "title": "The Structure of Technological Search",
+          "summary": "In several recent essays, as well as my Progress Conference talk, we’ve considered various angles on what I call “technological search” — looking at the process of creating some new technology as a search problem, a problem that’s efficiently solved by gathering information to narrow down the space of possible options.",
+          "link": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+          "source": "Construction Physics",
+          "published": "2026-12-10T13:01:59+00:00"
+        }
+      ]
+    },
+    "local": {
+      "title": "Zeeland",
+      "items": [
+        {
+          "title": "Vrouw opgepikt door helikopter in Land van Saeftinghe",
+          "summary": "",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064592/vrouw-opgepikt-door-helikopter-in-land-van-saeftinghe",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T09:12:05+00:00"
+        },
+        {
+          "title": "Kerstnacht vol brokken: drie auto's van de weg door drank en drugs",
+          "summary": "Eén van de bestuurders raakte zijn rijbewijs kwijt.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064586/kerstnacht-vol-brokken-drie-autos-van-de-weg-door-drank-en-drugs",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T09:11:47+00:00"
+        },
+        {
+          "title": "Nog even de supermarkt in voor het kerstdiner: 'Gisteren pas besloten om te gourmetten'",
+          "summary": "Een vergeten ingrediënt of toch een ander kerstmenu. Ook op eerste kerstdag worden nog volop boodschappen gedaan.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19063905/nog-even-de-supermarkt-in-voor-het-kerstdiner-gisteren-pas-besloten-om-te-gourmetten",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T15:59:39+00:00"
+        },
+        {
+          "title": "Bodhi is terug op circuit waar zijn vader Tonny overleed: 'Hij zong altijd in zijn helm, hij genoot'",
+          "summary": "Eerbetoon aan de voormalige eigenaar van Sportschool Geelhoed.",
+          "link": "https://www.omroepzeeland.nl/nieuws/18988161/bodhi-is-terug-op-circuit-waar-zijn-vader-tonny-overleed-hij-zong-altijd-in-zijn-helm-hij-genoot",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T15:11:45+00:00"
+        },
+        {
+          "title": "Kunstproject koppelt vreemden aan elkaar via tekeningen: 'Even aandacht hebben voor elkaar'",
+          "summary": "Maarten Bel trekt door de gemeente Terneuzen om mensen aan het tekenen te krijgen.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19014750/kunstproject-koppelt-vreemden-aan-elkaar-via-tekeningen-even-aandacht-hebben-voor-elkaar",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T13:58:37+00:00"
+        },
+        {
+          "title": "'Ons kent ons, dat vind ik fijn. Ze staan altijd voor je klaar'",
+          "summary": "In de documentaire Wasschappel maak je kennis met het bijzondere dorp Westkapelle",
+          "link": "https://www.omroepzeeland.nl/nieuws/19053120/ons-kent-ons-dat-vind-ik-fijn-ze-staan-altijd-voor-je-klaar",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T12:58:39+00:00"
+        },
+        {
+          "title": "Brabanders blij met nummer 1 in Kerst Top 30 van Omroep Zeeland: 'Het is uniek'",
+          "summary": "De band Kwartjesvolk uit het dorp Zeeland in Brabant stond dit jaar op nummer 1 in de Kerst Top 30.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19063872/brabanders-blij-met-nummer-1-in-kerst-top-30-van-omroep-zeeland-het-is-uniek",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T12:25:52+00:00"
+        },
+        {
+          "title": "Veelbelovende eiwitproducent Enough uit Sas van Gent failliet",
+          "summary": "De fabriek had vanaf de start moeite om de productiedoelen te halen.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19063935/veelbelovende-eiwitproducent-enough-uit-sas-van-gent-failliet",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T12:25:42+00:00"
+        },
+        {
+          "title": "Aayush (22) loopt 100 kilometer om mentale problemen onder jongeren bespreekbaar te maken",
+          "summary": "Aayush loopt honderd kilometer om mentale problemen onder jongeren bespreekbaar te maken.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19044669/aayush-22-loopt-100-kilometer-om-mentale-problemen-onder-jongeren-bespreekbaar-te-maken",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T11:59:55+00:00"
+        },
+        {
+          "title": "Documentaire volgt drie vrienden op weg naar Zeeuws Kampioenschap ringrijden",
+          "summary": "Documentaire In de Ban van de Ring biedt een gezellig inkijkje in het ringrijden.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033050/documentaire-volgt-drie-vrienden-op-weg-naar-zeeuws-kampioenschap-ringrijden",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T10:40:09+00:00"
+        }
+      ]
+    }
+  },
+  "feeds": [
+    {
+      "section": "tech",
+      "name": "Fix The News",
+      "url": "https://www.fixthenews.com/feed",
+      "status": "ok (20 items)",
+      "kept": 6,
+      "filtered": 2
+    },
+    {
+      "section": "tech",
+      "name": "Works in Progress",
+      "url": "https://www.worksinprogress.news/feed",
+      "status": "ok (20 items)",
+      "kept": 17,
+      "filtered": 1
+    },
+    {
+      "section": "tech",
+      "name": "Construction Physics",
+      "url": "https://www.construction-physics.com/feed",
+      "status": "ok (20 items)",
+      "kept": 5,
+      "filtered": 11
+    },
+    {
+      "section": "tech",
+      "name": "Reasons to be Cheerful",
+      "url": "https://reasonstobecheerful.world/feed/",
+      "status": "ok (10 items)",
+      "kept": 7,
+      "filtered": 3
+    },
+    {
+      "section": "tech",
+      "name": "Our World in Data",
+      "url": "https://ourworldindata.org/atom.xml",
+      "status": "ok (10 items)",
+      "kept": 5,
+      "filtered": 2
+    },
+    {
+      "section": "tech",
+      "name": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/feed/",
+      "status": "ok (5 items)",
+      "kept": 5,
+      "filtered": 0
+    },
+    {
+      "section": "tech",
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": "ok (20 items)",
+      "kept": 18,
+      "filtered": 2
+    },
+    {
+      "section": "tech",
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed/",
+      "status": "ok (10 items)",
+      "kept": 7,
+      "filtered": 3
+    },
+    {
+      "section": "tech",
+      "name": "Tweakers",
+      "url": "https://tweakers.net/feeds/mixed.xml",
+      "status": "ok (40 items)",
+      "kept": 18,
+      "filtered": 22
+    },
+    {
+      "section": "local",
+      "name": "Omroep Zeeland",
+      "url": "https://www.omroepzeeland.nl/rss/nieuws",
+      "status": "ok (50 items)",
+      "kept": 50,
+      "filtered": 0
+    }
+  ]
+}
