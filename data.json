@@ -1,32 +1,21 @@
 {
-  "built_at": "2026-12-26T21:07:23.777731+00:00",
-  "built_at_local": "2026-12-26T22:07:23.777731+01:00",
+  "built_at": "2026-12-27T05:08:57.032994+00:00",
+  "built_at_local": "2026-12-27T06:08:57.032994+01:00",
   "weather": {
     "ok": true,
-    "temp": 8.8,
-    "code": 51,
-    "desc": "Lichte motregen",
-    "wind": 33.5,
+    "temp": 7.9,
+    "code": 3,
+    "desc": "Bewolkt",
+    "wind": 22.0,
     "days": [
       {
-        "date": "2026-12-26",
-        "label": "Vandaag",
-        "code": 51,
-        "desc": "Lichte motregen",
-        "max": 11.7,
-        "min": 8.7,
-        "rain": 100,
-        "sunrise": "08:50",
-        "sunset": "16:41"
-      },
-      {
         "date": "2026-12-27",
-        "label": "zo 27",
-        "code": 51,
-        "desc": "Lichte motregen",
-        "max": 10.6,
-        "min": 6.1,
-        "rain": 96,
+        "label": "Vandaag",
+        "code": 61,
+        "desc": "Lichte regen",
+        "max": 9.8,
+        "min": 6.8,
+        "rain": 90,
         "sunrise": "08:50",
         "sunset": "16:42"
       },
@@ -35,7 +24,7 @@
         "label": "ma 28",
         "code": 51,
         "desc": "Lichte motregen",
-        "max": 11.0,
+        "max": 10.9,
         "min": 8.2,
         "rain": 12,
         "sunrise": "08:51",
@@ -44,13 +33,24 @@
       {
         "date": "2026-12-29",
         "label": "di 29",
-        "code": 51,
-        "desc": "Lichte motregen",
-        "max": 10.8,
-        "min": 7.8,
-        "rain": 30,
+        "code": 53,
+        "desc": "Motregen",
+        "max": 10.5,
+        "min": 7.6,
+        "rain": 19,
         "sunrise": "08:51",
         "sunset": "16:43"
+      },
+      {
+        "date": "2026-12-30",
+        "label": "wo 30",
+        "code": 80,
+        "desc": "Lichte buien",
+        "max": 10.0,
+        "min": 6.0,
+        "rain": 90,
+        "sunrise": "08:51",
+        "sunset": "16:44"
       }
     ]
   },
@@ -115,11 +115,11 @@
           "published": "2026-12-25T10:00:00+00:00"
         },
         {
-          "title": ".Geek - Youtuber bouwt kerstbal met rond e-inkscherm vol roulerende foto's",
-          "summary": "Een youtuber heeft een elektronische kerstbal gemaakt met roulerende foto's. Daar was geen kerstwonder voor nodig, maar slechts een e-inkdisplay, een op maat gemaakte printplaat en een hele hoop pogingen.",
-          "link": "https://tweakers.net/geek/255952/youtuber-bouwt-kerstbal-met-rond-e-inkscherm-vol-roulerende-fotos.html",
+          "title": ".Community - Recordjaar voor lezerstips: 58 procent van ons nieuws kwam in 2026 van jullie",
+          "summary": "In 2026 ontvingen we meer tips, tipten meer lezers ons, en stegen alle andere cijfers rondom nieuwstips.",
+          "link": "https://tweakers.net/reviews/15764/recordjaar-voor-lezerstips-58-procent-van-ons-nieuws-kwam-in-2026-van-jullie.html",
           "source": "Tweakers",
-          "published": "2026-12-26T12:37:00+00:00"
+          "published": "2026-12-27T05:00:00+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -162,20 +162,6 @@
           "published": "2026-12-26T15:47:03+00:00"
         },
         {
-          "title": "Maarten Hazelaar maakt met magistrale lob het mooiste Zeeuwse doelpunt van 2026",
-          "summary": "De voetballer van SVOD'22 kreeg met zijn schitterende lob tegen DVV'09 de meeste stemmen bij de verkiezing van Omroep Zeeland Sport op Instagram.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053558/maarten-hazelaar-maakt-met-magistrale-lob-het-mooiste-zeeuwse-doelpunt-van-2026",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T15:00:02+00:00"
-        },
-        {
-          "title": "Inloophuis Goes biedt eten maar vooral gezelligheid tijdens kerst",
-          "summary": "Zo hoeft niemand alleen te zijn in Goes met kerst.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064421/inloophuis-goes-biedt-eten-maar-vooral-gezelligheid-tijdens-kerst",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T14:44:00+00:00"
-        },
-        {
           "title": "Eenzijdig ongeval op A58 leidt tot korte file, kapot bord en gewonde; hond ongedeerd uit auto",
           "summary": "Het bruine bord met 'Walcheren' erop brak in tweeën.",
           "link": "https://www.omroepzeeland.nl/nieuws/19064916/eenzijdig-ongeval-op-a58-leidt-tot-korte-file-kapot-bord-en-gewonde-hond-ongedeerd-uit-auto",
@@ -216,6 +202,20 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19064661/slachtoffer-schietpartij-vlissingen-niet-in-levensgevaar-politie-zoekt-nog-naar-dader",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T09:44:04+00:00"
+        },
+        {
+          "title": "Vrouw opgepikt door helikopter in Land van Saeftinghe",
+          "summary": "",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064592/vrouw-opgepikt-door-helikopter-in-land-van-saeftinghe",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T09:12:05+00:00"
+        },
+        {
+          "title": "Kerstnacht vol brokken: drie auto's van de weg door drank en drugs",
+          "summary": "Eén van de bestuurders raakte zijn rijbewijs kwijt.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064586/kerstnacht-vol-brokken-drie-autos-van-de-weg-door-drank-en-drugs",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T09:11:47+00:00"
         }
       ]
     }
@@ -226,7 +226,7 @@
       "name": "Fix The News",
       "url": "https://www.fixthenews.com/feed",
       "status": "ok (20 items)",
-      "kept": 6,
+      "kept": 5,
       "filtered": 2
     },
     {
@@ -290,8 +290,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 19,
-      "filtered": 21
+      "kept": 20,
+      "filtered": 20
     },
     {
       "section": "local",
