@@ -1,4 +1,4 @@
-"""Agenda + to-do payload from an ICS calendar, encrypted with AES-256-GCM.
+"""Agenda payload from an ICS calendar, encrypted with AES-256-GCM.
 
 Privacy: nothing in this module prints event data. Callers must only log counts.
 The ICS URL comes from OUTLOOK_ICS_URL (or OUTLOOK_ICS_FILE for local tests),
@@ -150,7 +150,7 @@ def _day_label(d, today):
     return f"{DAYS_NL[d.weekday()]} {d.day} {MONTHS_NL_SHORT[d.month - 1]}"
 
 
-def build_payload(events, now_local, days=7, todo_days=4, max_todos=9):
+def build_payload(events, now_local, days=7):
     today = now_local.date()
     day_list = []
     for i in range(days):
@@ -185,34 +185,11 @@ def build_payload(events, now_local, days=7, todo_days=4, max_todos=9):
             "items": items,
         })
 
-    horizon = dt.datetime.combine(today + dt.timedelta(days=todo_days), dt.time(0), tzinfo=AMS)
-    todos = []
-    for e in events:
-        if e["all_day"]:
-            # all-day items count until the end of their last day
-            if e["end"] <= now_local.replace(hour=0, minute=0, second=0, microsecond=0):
-                continue
-        elif e["end"] <= now_local and e["end"] > e["start"]:
-            continue
-        elif e["end"] == e["start"] and e["start"] < now_local:
-            continue
-        if e["start"] >= horizon:
-            continue
-        todos.append({
-            "start": e["start"].isoformat(),
-            "end": e["end"].isoformat(),
-            "allDay": e["all_day"],
-            "title": e["title"],
-            "loc": e["location"],
-        })
-    todos.sort(key=lambda x: (x["start"][:10], not x["allDay"], x["start"]))
     return {
         "v": 1,
         "built": now_local.isoformat(),
         "today": today.isoformat(),
         "days": day_list,
-        "todos": todos[:max_todos],
-        "todoTotal": len(todos),
     }
 
 
@@ -280,4 +257,4 @@ def make_blob(now_local, previous_index_path):
         prev = extract_previous_blob(previous_index_path)
         return prev, f"agenda: parse/encrypt failed ({type(e).__name__}); " + ("kept previous encrypted agenda" if prev else "no agenda embedded")
     n_items = sum(len(d["items"]) for d in payload["days"])
-    return blob, f"agenda: encrypted ok ({len(events)} occurrences in window, {n_items} day entries, {len(payload['todos'])} to-dos)"
+    return blob, f"agenda: encrypted ok ({len(events)} occurrences in window, {n_items} day entries)"

@@ -4,7 +4,7 @@ Goal: the Onyx Boox Note Max hangs on the wall and always shows the Muurkrant
 full-screen in Fully Kiosk Browser.
 
 The page address without a key shows news, plus "Agenda vergrendeld".
-The agenda and to-do list only appear when the page is opened with the private
+The agenda only appears when the page is opened with the private
 start link, which ends in `#k=...`. That link is saved on the build computer in
 `/workspace/muurkrant-private/boox-start-url.txt`. Keep it private: anyone who has
 the link can read the agenda. Don't put it in the repo, in a shared document, or

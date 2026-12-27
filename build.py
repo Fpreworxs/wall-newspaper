@@ -276,7 +276,7 @@ body { font-family: "Noto Serif", "Liberation Serif", "Times New Roman", Times, 
 }
 .col-title .range { letter-spacing: 0.04em; font-weight: 400; text-transform: none; font-variant: small-caps; }
 
-/* 2 + 3. Private part */
+/* 2. Private part (Deze week) */
 .private { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; padding-top: 1vh; overflow: hidden; }
 .locked-msg { display: none; font-size: clamp(18px, 2.6vmin, 54px); font-style: italic; padding: 2vh 0; text-align: center; }
 body.locked .private-inner { display: none; }
@@ -290,18 +290,10 @@ body.locked .locked-msg { display: block; }
 .ev { min-width: 0; }
 .ev .et { flex-shrink: 0; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .ev.allday .et { font-weight: 700; font-style: italic; }
-.ev .en, .todo-list .tn { flex: 1 1 0; min-width: 0; word-break: normal; overflow-wrap: break-word; hyphens: manual; }
+.ev .en { flex: 1 1 0; min-width: 0; word-break: normal; overflow-wrap: break-word; hyphens: manual; }
 .ev .el { font-style: italic; }
 .none { font-style: italic; }
 .more { font-style: italic; }
-
-.todo { flex: 0.75 1 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; border-top: 0.25vh solid #000; padding-top: 0.8vh; margin-top: 0.6vh; }
-.todo-list { flex: 1 1 auto; min-height: 0; overflow: hidden; list-style: none; counter-reset: todo; }
-.todo-list li { display: flex; flex-wrap: nowrap; gap: 0.8em; align-items: baseline; border-bottom: 0.06vh solid #000; padding: 0.45vh 0; min-width: 0; }
-.todo-list li::before { counter-increment: todo; content: counter(todo) "."; font-weight: 700; flex: 0 0 1.4em; }
-.todo-list .tt { flex-shrink: 0; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.todo-list .tr { flex-shrink: 0; font-style: italic; white-space: nowrap; text-align: right; margin-left: auto; }
-.todo-list .tl { font-style: italic; }
 
 /* 4. News strip */
 .news { display: block; visibility: visible; flex: 0 0 auto; min-height: min-content; border-top: 0.25vh solid #000; padding-top: 0.6vh; margin-top: 0.6vh; overflow: hidden; }
@@ -321,18 +313,14 @@ footer.foot {
 @media (orientation: portrait) {
   .days { grid-template-columns: 1fr; grid-template-rows: repeat(7, minmax(min-content, 1fr)); align-content: stretch; }
   .day { border-bottom: 0.06vh solid #000; padding: 0.6vh 0; align-items: center; }
-  .day-head { flex: 0 0 19vw; padding-right: 1vw; font-size: clamp(16px, 2.2vmin, 46px); line-height: 1.1; }
-  .day-head .dd { display: block; font-weight: 400; font-size: clamp(13px, 1.6vmin, 34px); }
+  .day-head { flex: 0 0 19vw; padding-right: 1vw; font-size: clamp(16px, 2.7vmin, 58px); line-height: 1.1; }
+  .day-head .dd { display: block; font-weight: 400; font-size: clamp(13px, 2vmin, 44px); }
   .day-items { flex: 1 1 auto; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 2vw; align-content: start; }
   .day-items .ev:only-child { grid-column: 1 / -1; }
-  .ev { display: flex; gap: 0.6em; font-size: clamp(15px, 2vmin, 42px); line-height: 1.18; padding: 0.15vh 0; align-items: baseline; }
+  .ev { display: flex; gap: 0.6em; font-size: clamp(15px, 2.6vmin, 56px); line-height: 1.18; padding: 0.15vh 0; align-items: baseline; }
   .ev .et { min-width: 3em; }
   .day.today { background: #000; color: #fff; padding-left: 0.8vw; padding-right: 0.8vw; }
   .day .none { font-size: clamp(14px, 1.7vmin, 36px); }
-  .todo-list { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; grid-auto-rows: max-content; }
-  .todo-list li { font-size: clamp(17px, 2.25vmin, 48px); }
-  .todo-list .tt { width: auto; min-width: 7.6em; }
-  .todo-list .tr { font-size: clamp(14px, 1.8vmin, 38px); }
   .news-list { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.5vh 2vw; }
   .news-item h3 { font-size: clamp(14px, 1.75vmin, 36px); }
   .news-item .meta { font-size: clamp(10px, 1.15vmin, 24px); }
@@ -344,20 +332,13 @@ footer.foot {
   .days { grid-template-columns: repeat(7, minmax(0, 1fr)); grid-template-rows: 1fr; }
   .day { flex-direction: column; padding: 0 0.7vw; border-left: 0.06vh solid #000; }
   .day:first-child { border-left: none; padding-left: 0; }
-  .day-head { flex: 0 0 auto; border-bottom: 0.12vh solid #000; padding-bottom: 0.2vh; margin-bottom: 0.5vh; font-size: clamp(15px, 2vmin, 42px); }
+  .day-head { flex: 0 0 auto; border-bottom: 0.12vh solid #000; padding-bottom: 0.2vh; margin-bottom: 0.5vh; font-size: clamp(15px, 2.4vmin, 52px); }
   .day-head .dd { display: block; font-weight: 400; font-size: clamp(12px, 1.6vmin, 34px); }
   .day.today .day-head { background: #000; color: #fff; padding: 0.2vh 0.5vw; }
   .day-items { flex: 1 1 auto; min-height: 0; overflow: hidden; }
-  .ev { font-size: clamp(13px, 1.8vmin, 38px); line-height: 1.16; margin-bottom: 0.6vh; padding-bottom: 0.4vh; border-bottom: 0.05vh solid #000; }
+  .ev { font-size: clamp(13px, 2.1vmin, 46px); line-height: 1.16; margin-bottom: 0.9vh; padding-bottom: 0.4vh; border-bottom: 0.05vh solid #000; }
   .ev .et, .ev .en { display: block; }
   .day .none { font-size: clamp(12px, 1.5vmin, 32px); }
-  .private-inner { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) fit-content(42%); }
-  .todo-list { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 2.4vw; align-content: start; grid-auto-rows: max-content; }
-  .todo-list li { font-size: clamp(15px, 2vmin, 42px); }
-  .todo-list .tt { width: auto; min-width: 7.6em; }
-  .todo-list .tr { font-size: clamp(12px, 1.6vmin, 34px); }
-  .todo { flex: 0.8 1 0; }
-  .week { flex: 1.2 1 0; }
   .news-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 1.6vw; }
   .news-item h3 { font-size: clamp(13px, 1.7vmin, 36px); }
   .news-item .meta { font-size: clamp(9px, 1.1vmin, 24px); }
@@ -377,7 +358,7 @@ footer.foot {
   .col-title .range { font-size: 15px; }
   .private { flex: 0 0 auto; overflow: visible; padding-top: 12px; }
   .private-inner { display: flex; flex-direction: column; }
-  .week, .todo { flex: 0 0 auto; overflow: visible; }
+  .week { flex: 0 0 auto; overflow: visible; }
   .days { display: block; overflow: visible; }
   .day { display: block; overflow: visible; border: 0; border-bottom: 1px solid #000; padding: 10px 0; }
   .day:first-child { padding-left: 0; }
@@ -390,13 +371,6 @@ footer.foot {
   .ev .et { display: inline-block; flex: 0 0 auto; min-width: 4.3em; }
   .ev .en { display: block; }
   .day .none { font-size: 16px; }
-  .todo { border-top: 3px solid #000; margin-top: 14px; padding-top: 12px; }
-  .todo-list { display: block; overflow: visible; }
-  .todo-list li { display: flex; flex-wrap: wrap; gap: 2px 8px; font-size: 17px; line-height: 1.25; padding: 8px 0; border-bottom: 1px solid #000; }
-  .todo-list li::before { flex: 0 0 1.3em; }
-  .todo-list .tt { width: auto; font-size: 15px; }
-  .todo-list .tr { font-size: 15px; }
-  .todo-list .tn { order: 1; flex: 0 0 calc(100% - 1.3em - 8px); margin-left: calc(1.3em + 8px); }
   .news { overflow: visible; border-top: 3px solid #000; margin-top: 14px; padding-top: 12px; }
   .news-list { display: block; overflow: visible; }
   .news-item { overflow: visible; padding: 8px 0; border-bottom: 1px solid #000; }
@@ -412,7 +386,6 @@ JS = r"""
   "use strict";
   var body = document.body;
   var DAYS = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
-  var DAYSSHORT = ["zo", "ma", "di", "wo", "do", "vr", "za"];
 
   function lock() { body.className = (body.className.replace(/\blocked\b/g, "") + " locked").trim(); }
   function unlock() { body.className = body.className.replace(/\blocked\b/g, "").trim(); }
@@ -446,29 +419,6 @@ JS = r"""
     var da = new Date(a.getFullYear(), a.getMonth(), a.getDate());
     var db = new Date(b.getFullYear(), b.getMonth(), b.getDate());
     return Math.round((db - da) / 86400000);
-  }
-
-  function relative(todo, now) {
-    var start = parseLocal(todo.start), end = parseLocal(todo.end);
-    var dd = dayDiff(now, start);
-    var hm = pad(start.getHours()) + ":" + pad(start.getMinutes());
-    if (todo.allDay) {
-      if (end <= now && dd < 0) return "vandaag";
-      if (dd <= 0) return "vandaag";
-      if (dd === 1) return "morgen";
-      return "over " + dd + " dagen";
-    }
-    if (start <= now && end > now) return "nu bezig";
-    if (dd <= 0) {
-      var mins = Math.round((start - now) / 60000);
-      if (mins < 1) return "nu";
-      if (mins < 60) return "over " + mins + " min";
-      var hrs = Math.round(mins / 60);
-      if (mins < 360) return "over " + hrs + " uur";
-      return "vandaag " + hm;
-    }
-    if (dd === 1) return "morgen " + hm;
-    return "over " + dd + " dagen";
   }
 
   function renderWeek(data, now) {
@@ -509,45 +459,11 @@ JS = r"""
     }
   }
 
-  function renderTodos(data, now) {
-    var list = document.getElementById("todo-list");
-    list.textContent = "";
-    var todos = data.todos.filter(function (t) {
-      var end = parseLocal(t.end), start = parseLocal(t.start);
-      if (t.allDay) return end > now;
-      return end > now || (end.getTime() === start.getTime() && start >= now);
-    });
-    if (!todos.length) {
-      var li = el("li", "none");
-      li.appendChild(el("span", "tt", ""));
-      li.appendChild(el("span", "tn", "Niets gepland voor de komende dagen."));
-      list.appendChild(li);
-      return;
-    }
-    todos.forEach(function (t) {
-      var li = el("li");
-      var start = parseLocal(t.start);
-      var prefix;
-      if (t.allDay) prefix = "hele dag";
-      else prefix = pad(start.getHours()) + ":" + pad(start.getMinutes());
-      var dd = dayDiff(now, start);
-      if (dd >= 1 && !t.allDay) prefix = (dd === 1 ? "morgen" : DAYSSHORT[start.getDay()]) + " " + prefix;
-      if (dd >= 1 && t.allDay) prefix = (dd === 1 ? "morgen" : DAYSSHORT[start.getDay()]) + " · hele dag";
-      li.appendChild(el("span", "tt", prefix));
-      var n = el("span", "tn", t.title);
-      if (t.loc) n.appendChild(el("span", "tl", " · " + t.loc));
-      li.appendChild(n);
-      li.appendChild(el("span", "tr", relative(t, now)));
-      list.appendChild(li);
-    });
-  }
-
   var current = null;
   function renderAll() {
     if (!current) return;
     var now = new Date();
     renderWeek(current, now);
-    renderTodos(current, now);
   }
 
   function start() {
@@ -653,10 +569,6 @@ def render_html(cfg, sections, now_local, built_iso, blob=None):
     <section class="week">
       <h2 class="col-title">Deze week <span class="range" id="week-range"></span></h2>
       <div class="days" id="days"></div>
-    </section>
-    <section class="todo">
-      <h2 class="col-title">Te doen</h2>
-      <ol class="todo-list" id="todo-list"></ol>
     </section>
   </div>
 </main>
