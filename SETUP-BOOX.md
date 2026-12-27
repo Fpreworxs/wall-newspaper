@@ -3,7 +3,7 @@
 Goal: the Onyx Boox Note Max hangs on the wall and always shows the Muurkrant
 full-screen in Fully Kiosk Browser.
 
-The page address without a key shows weather and news, plus "Agenda vergrendeld".
+The page address without a key shows news, plus "Agenda vergrendeld".
 The agenda and to-do list only appear when the page is opened with the private
 start link, which ends in `#k=...`. That link is saved on the build computer in
 `/workspace/muurkrant-private/boox-start-url.txt`. Keep it private: anyone who has
@@ -163,7 +163,7 @@ as possible.
 **The page itself**
 
 - The page makes no third-party requests: no external fonts, CDNs, analytics or images.
-  It only loads its own HTML from GitHub Pages. Weather and news are fetched by GitHub when the
+  It only loads its own HTML from GitHub Pages. News is fetched by GitHub when the
   page is built, not by the tablet.
 - The key is only in the part of the link after `#`, which browsers never send to the server.
 - GitHub Pages still sees normal web requests (IP address, time) for the page itself.

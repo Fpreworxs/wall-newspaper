@@ -8,13 +8,13 @@ Live: https://fpreworxs.github.io/wall-newspaper/
 Top to bottom:
 
 1. Slim masthead with the Dutch date and the time of the last update
-2. Small weather strip for Middelburg from [Open-Meteo](https://open-meteo.com/)
-3. **Deze week**: today plus the next 6 days, with agenda items and times (all-day items marked "hele dag")
-4. **Te doen**: upcoming agenda items in the next few days, numbered and sorted by time, with a
+2. **Deze week**: today plus the next 6 days, with agenda items and times (all-day items marked "hele dag")
+3. **Te doen**: upcoming agenda items in the next few days, numbered and sorted by time, with a
    relative label such as "over 2 uur", "morgen 10:15" or "over 3 dagen"
-5. **Nieuws**: a small strip of 4 headlines (positive tech/progress news and Omroep Zeeland)
+4. **Nieuws**: a small strip of 4 headlines (positive tech/progress news and Omroep Zeeland)
 
 Portrait and landscape are both supported through CSS; portrait is the default design.
+On phones and other narrow screens (up to 700 px wide) the page stacks into one column and scrolls.
 The page loads no external fonts, scripts, images or analytics.
 
 ## Privacy of the agenda
@@ -22,7 +22,7 @@ The page loads no external fonts, scripts, images or analytics.
 The repo and the page are public, so the agenda is never stored in plaintext.
 `agenda.py` reads the Outlook calendar from the secret `OUTLOOK_ICS_URL`, builds the week and
 to-do list, and encrypts it with AES-256-GCM (random 12-byte IV) using the secret `MUURKRANT_KEY`.
-Only the ciphertext and IV are embedded in `index.html`. `data.json` contains only weather and news.
+Only the ciphertext and IV are embedded in `index.html`. `data.json` contains only news.
 
 The browser decrypts it with the Web Crypto API when the URL has `#k=<base64url key>`.
 The fragment is never sent to the server. Without the key, or with a wrong key, the page shows
@@ -66,4 +66,4 @@ OUTLOOK_ICS_FILE=/path/to/calendar.ics MUURKRANT_KEY=... python3 build.py
 
 See [SETUP-BOOX.md](SETUP-BOOX.md).
 
-Weather data by Open-Meteo.com (CC BY 4.0). Headlines and summaries belong to their publishers.
+Headlines and summaries belong to their publishers.
