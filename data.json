@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-27T07:09:00.058990+00:00",
-  "built_at_local": "2026-12-27T08:09:00.058990+01:00",
+  "built_at": "2026-12-27T08:11:05.921410+00:00",
+  "built_at_local": "2026-12-27T09:11:05.921410+01:00",
   "weather": {
     "ok": true,
-    "temp": 6.9,
-    "code": 1,
-    "desc": "Overwegend helder",
-    "wind": 14.4,
+    "temp": 7.7,
+    "code": 3,
+    "desc": "Bewolkt",
+    "wind": 18.4,
     "days": [
       {
         "date": "2026-12-27",
         "label": "Vandaag",
         "code": 61,
         "desc": "Lichte regen",
-        "max": 9.8,
-        "min": 6.9,
+        "max": 10.0,
+        "min": 7.0,
         "rain": 90,
         "sunrise": "08:50",
         "sunset": "16:42"
@@ -25,7 +25,7 @@
         "code": 51,
         "desc": "Lichte motregen",
         "max": 11.0,
-        "min": 8.0,
+        "min": 8.3,
         "rain": 12,
         "sunrise": "08:51",
         "sunset": "16:43"
@@ -33,10 +33,10 @@
       {
         "date": "2026-12-29",
         "label": "di 29",
-        "code": 55,
-        "desc": "Dichte motregen",
-        "max": 10.9,
-        "min": 7.5,
+        "code": 51,
+        "desc": "Lichte motregen",
+        "max": 11.2,
+        "min": 7.7,
         "rain": 19,
         "sunrise": "08:51",
         "sunset": "16:43"
@@ -44,10 +44,10 @@
       {
         "date": "2026-12-30",
         "label": "wo 30",
-        "code": 80,
-        "desc": "Lichte buien",
-        "max": 10.0,
-        "min": 6.0,
+        "code": 81,
+        "desc": "Buien",
+        "max": 9.9,
+        "min": 5.5,
         "rain": 90,
         "sunrise": "08:51",
         "sunset": "16:44"
@@ -115,11 +115,11 @@
           "published": "2026-12-25T10:00:00+00:00"
         },
         {
-          "title": ".Community - Recordjaar voor lezerstips: 58 procent van ons nieuws kwam in 2026 van jullie",
-          "summary": "In 2026 ontvingen we meer tips, tipten meer lezers ons, en stegen alle andere cijfers rondom nieuwstips.",
-          "link": "https://tweakers.net/reviews/15764/recordjaar-voor-lezerstips-58-procent-van-ons-nieuws-kwam-in-2026-van-jullie.html",
+          "title": "Onderzoek: AI-modellen laten goed medisch advies los als patiënt tegengas geeft",
+          "summary": "Als een AI-model in eerste instantie goed medisch advies geeft, laat het dat advies daarna varen als een patiënt in discussie gaat. Dat blijkt uit een studie van wetenschappers van onder meer Harvard Medical School, Weill Cornell Medical College en het Scripps Research Translational Institute.",
+          "link": "https://tweakers.net/nieuws/255954/onderzoek-ai-modellen-laten-goed-medisch-advies-los-als-patient-tegengas-geeft.html",
           "source": "Tweakers",
-          "published": "2026-12-27T05:00:00+00:00"
+          "published": "2026-12-27T07:29:43+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -290,8 +290,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 20,
-      "filtered": 20
+      "kept": 21,
+      "filtered": 19
     },
     {
       "section": "local",
