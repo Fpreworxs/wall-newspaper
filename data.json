@@ -1,59 +1,6 @@
 {
-  "built_at": "2026-12-27T09:09:00.826129+00:00",
-  "built_at_local": "2026-12-27T10:09:00.826129+01:00",
-  "weather": {
-    "ok": true,
-    "temp": 7.4,
-    "code": 3,
-    "desc": "Bewolkt",
-    "wind": 14.0,
-    "days": [
-      {
-        "date": "2026-12-27",
-        "label": "Vandaag",
-        "code": 61,
-        "desc": "Lichte regen",
-        "max": 10.5,
-        "min": 7.2,
-        "rain": 90,
-        "sunrise": "08:50",
-        "sunset": "16:42"
-      },
-      {
-        "date": "2026-12-28",
-        "label": "ma 28",
-        "code": 51,
-        "desc": "Lichte motregen",
-        "max": 10.9,
-        "min": 8.0,
-        "rain": 12,
-        "sunrise": "08:51",
-        "sunset": "16:43"
-      },
-      {
-        "date": "2026-12-29",
-        "label": "di 29",
-        "code": 53,
-        "desc": "Motregen",
-        "max": 11.1,
-        "min": 7.7,
-        "rain": 19,
-        "sunrise": "08:51",
-        "sunset": "16:43"
-      },
-      {
-        "date": "2026-12-30",
-        "label": "wo 30",
-        "code": 81,
-        "desc": "Buien",
-        "max": 9.9,
-        "min": 5.5,
-        "rain": 90,
-        "sunrise": "08:51",
-        "sunset": "16:44"
-      }
-    ]
-  },
+  "built_at": "2026-12-27T09:38:28.953438+00:00",
+  "built_at_local": "2026-12-27T10:38:28.953438+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -115,11 +62,11 @@
           "published": "2026-12-25T10:00:00+00:00"
         },
         {
-          "title": "Leerplatform BlackBoard is offline, juist in leerperiode in Belgisch onderwijs",
-          "summary": "Het elektronische leerplatform Blackboard is offline vanwege een hack. Vooral in België komt dat slecht uit, omdat studenten juist nu toegang moeten hebben tot lesmateriaal om te leren voor examens.",
-          "link": "https://tweakers.net/nieuws/255956/leerplatform-blackboard-is-offline-juist-in-leerperiode-in-belgisch-onderwijs.html",
+          "title": "Claude Opus 5.6 is 'paranoïde over regels' en verwijderde stilletjes data",
+          "summary": "Claude Opus 5.6 verwijdert onderzoeksdata van wetenschappers zonder dat te melden, zo erkent Anthropic. Dat doet het AI-model omdat het paranoïde is over het volgen van regels. Anthropic probeert dat te fiksen.",
+          "link": "https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html",
           "source": "Tweakers",
-          "published": "2026-12-27T08:06:26+00:00"
+          "published": "2026-12-27T09:17:00+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -148,11 +95,11 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Ondanks vuurwerkverbod houdt brandweer rekening met drukte in meldkamer: 'Niet-spoednummer moet bekender worden'",
-          "summary": "Om opnieuw zo'n NL Alert te voorkomen is de brandweer een nieuwe campagne gestart om aandacht te vragen voor het brandweernummer 0900-0904.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19048074/ondanks-vuurwerkverbod-houdt-brandweer-rekening-met-drukte-in-meldkamer-niet-spoednummer-moet-bekender-worden",
+          "title": "Duizenden scherven vertellen de geschiedenis van Goes",
+          "summary": "In de documentaire Wat Blijft zien we hoe vrijwilligers een ware schervenschat onder handen nemen",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033071/duizenden-scherven-vertellen-de-geschiedenis-van-goes",
           "source": "Omroep Zeeland",
-          "published": "2026-12-26T16:12:51+00:00"
+          "published": "2026-12-27T09:11:28+00:00"
         },
         {
           "title": "Kerstloop Dishoek: een traditie met familie en daarna lekker aan het kerstdiner",
@@ -183,20 +130,6 @@
           "published": "2026-12-26T14:33:32+00:00"
         },
         {
-          "title": "Sport Kort: Van Anrooij vijfde in Gavere",
-          "summary": "Korte berichten over de Zeeuwse sport. Voor de echte liefhebber",
-          "link": "https://www.omroepzeeland.nl/sport/19005486/sport-kort-van-anrooij-vijfde-in-gavere",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T13:43:40+00:00"
-        },
-        {
-          "title": "Man betrapt inbreker in eigen huis",
-          "summary": "",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064805/man-betrapt-inbreker-in-eigen-huis",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T12:44:06+00:00"
-        },
-        {
           "title": "Sportschool Geelhoed één jaar na overlijden Tonny Mulder: 'Hij kijkt altijd mee'",
           "summary": "Judoschool pakte de draad weer snel op.",
           "link": "https://www.omroepzeeland.nl/nieuws/18988170/sportschool-geelhoed-een-jaar-na-overlijden-tonny-mulder-hij-kijkt-altijd-mee",
@@ -204,18 +137,32 @@
           "published": "2026-12-26T11:07:44+00:00"
         },
         {
-          "title": "Kreeftenschaarste centraal in documentaire: 'Ik denk dat 99% van de kreeften verdwenen is'",
-          "summary": "Kreeftensterfte en staalslakken. Volgens visser Henk Jumelet moet er wel een verband zijn.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033056/kreeftenschaarste-centraal-in-documentaire-ik-denk-dat-99-van-de-kreeften-verdwenen-is",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T10:30:22+00:00"
-        },
-        {
           "title": "Slachtoffer schietpartij Vlissingen niet in levensgevaar, politie zoekt nog naar dader",
           "summary": "Het slachtoffer is een 23-jarige man uit Vlissingen, de politie doet nog onderzoek.",
           "link": "https://www.omroepzeeland.nl/nieuws/19064661/slachtoffer-schietpartij-vlissingen-niet-in-levensgevaar-politie-zoekt-nog-naar-dader",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T09:44:04+00:00"
+        },
+        {
+          "title": "Vrouw opgepikt door helikopter in Land van Saeftinghe",
+          "summary": "",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064592/vrouw-opgepikt-door-helikopter-in-land-van-saeftinghe",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T09:12:05+00:00"
+        },
+        {
+          "title": "Nog even de supermarkt in voor het kerstdiner: 'Gisteren pas besloten om te gourmetten'",
+          "summary": "Een vergeten ingrediënt of toch een ander kerstmenu. Ook op eerste kerstdag worden nog volop boodschappen gedaan.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19063905/nog-even-de-supermarkt-in-voor-het-kerstdiner-gisteren-pas-besloten-om-te-gourmetten",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T15:59:39+00:00"
+        },
+        {
+          "title": "Bodhi is terug op circuit waar zijn vader Tonny overleed: 'Hij zong altijd in zijn helm, hij genoot'",
+          "summary": "Eerbetoon aan de voormalige eigenaar van Sportschool Geelhoed.",
+          "link": "https://www.omroepzeeland.nl/nieuws/18988161/bodhi-is-terug-op-circuit-waar-zijn-vader-tonny-overleed-hij-zong-altijd-in-zijn-helm-hij-genoot",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-25T15:11:45+00:00"
         }
       ]
     }
@@ -290,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 21,
-      "filtered": 19
+      "kept": 22,
+      "filtered": 18
     },
     {
       "section": "local",
