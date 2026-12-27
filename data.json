@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T17:07:20.773641+00:00",
-  "built_at_local": "2026-12-27T18:07:20.773641+01:00",
+  "built_at": "2026-12-27T18:09:41.766135+00:00",
+  "built_at_local": "2026-12-27T19:09:41.766135+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Omroep Zeeland Sport Special over Sportschool Geelhoed en de dood van Tonny Mulder",
+          "summary": "Op 9 augustus 2025 overleed Tonny Mulder, de eigenaar en hét gezicht van Sportschool Geelhoed, op 53-jarige leeftijd.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19048230/omroep-zeeland-sport-special-over-sportschool-geelhoed-en-de-dood-van-tonny-mulder",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-27T17:30:02+00:00"
+        },
+        {
           "title": "De kerk van Kortgene is niet meer wat hij was, documentairemaker volgt veranderingen zeven jaar lang",
           "summary": "De documentaire De Glazen Kerk laat zien wat de impact van een kerkgebouw is op een kleine gemeenschap.",
           "link": "https://www.omroepzeeland.nl/nieuws/19033086/de-kerk-van-kortgene-is-niet-meer-wat-hij-was-documentairemaker-volgt-veranderingen-zeven-jaar-lang",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19048074/ondanks-vuurwerkverbod-houdt-brandweer-rekening-met-drukte-in-meldkamer-niet-spoednummer-moet-bekender-worden",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T16:12:51+00:00"
-        },
-        {
-          "title": "Kerstloop Dishoek: een traditie met familie en daarna lekker aan het kerstdiner",
-          "summary": "De Kerstloop wordt al jaren in Dishoek georganiseerd door atletiekvereniging Dynamica.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064700/kerstloop-dishoek-een-traditie-met-familie-en-daarna-lekker-aan-het-kerstdiner",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T15:47:03+00:00"
         }
       ]
     }
