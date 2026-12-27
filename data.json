@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T15:07:35.017309+00:00",
-  "built_at_local": "2026-12-27T16:07:35.017309+01:00",
+  "built_at": "2026-12-27T15:39:11.898108+00:00",
+  "built_at_local": "2026-12-27T16:39:11.898108+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "De kerk van Kortgene is niet meer wat hij was, documentairemaker volgt veranderingen zeven jaar lang",
+          "summary": "De documentaire De Glazen Kerk laat zien wat de impact van een kerkgebouw is op een kleine gemeenschap.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033086/de-kerk-van-kortgene-is-niet-meer-wat-hij-was-documentairemaker-volgt-veranderingen-zeven-jaar-lang",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-27T15:34:04+00:00"
+        },
+        {
           "title": "Van ABBA tot Phil Collins en BLØF: in de protestantse kerk in Domburg werd kerst afgesloten met een Top 2000-dienst",
           "summary": "Met als thema 'omarm', wil predikant Evelyn Quaak-Kloet de kerk toegankelijk maken.",
           "link": "https://www.omroepzeeland.nl/nieuws/19065876/van-abba-tot-phil-collins-en-blof-in-de-protestantse-kerk-in-domburg-werd-kerst-afgesloten-met-een-top-2000-dienst",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19064700/kerstloop-dishoek-een-traditie-met-familie-en-daarna-lekker-aan-het-kerstdiner",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T15:47:03+00:00"
-        },
-        {
-          "title": "Maarten Hazelaar maakt met magistrale lob het mooiste Zeeuwse doelpunt van 2026",
-          "summary": "De voetballer van SVOD'22 kreeg met zijn schitterende lob tegen DVV'09 de meeste stemmen bij de verkiezing van Omroep Zeeland Sport op Instagram.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053558/maarten-hazelaar-maakt-met-magistrale-lob-het-mooiste-zeeuwse-doelpunt-van-2026",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T15:00:02+00:00"
         }
       ]
     }
