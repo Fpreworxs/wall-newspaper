@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T12:12:01.686044+00:00",
-  "built_at_local": "2026-12-27T13:12:01.686044+01:00",
+  "built_at": "2026-12-27T13:07:41.650660+00:00",
+  "built_at_local": "2026-12-27T14:07:41.650660+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-25T10:00:00+00:00"
         },
         {
-          "title": "Gerucht: Samsung presenteert Galaxy S27-telefoons in februari",
-          "summary": "Samsung zou zijn Galaxy S27-telefoons in februari willen presenteren, zo meldt een bekende telecomjournalist. Het bedrijf zou in elk geval Apple voor willen zijn bij de presentatie van nieuwe modellen, zo bleek al eerder.",
-          "link": "https://tweakers.net/nieuws/255958/gerucht-samsung-presenteert-galaxy-s27-telefoons-in-februari.html",
+          "title": ".Geek - Cartridge om muziek af te spelen op Game Boy haalt doel op Kickstarter",
+          "summary": "Streamingdiensten gebruiken op een moderne smartphone zijn zó 2026. Een cartridge om muziek af te spelen op een Nintendo Game Boy, Game Boy Advance of Analogue Pocket heeft zijn doel gehaald op Kickstarter.",
+          "link": "https://tweakers.net/geek/255966/cartridge-om-muziek-af-te-spelen-op-game-boy-haalt-doel-op-kickstarter.html",
           "source": "Tweakers",
-          "published": "2026-12-27T10:24:00+00:00"
+          "published": "2026-12-27T12:37:00+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -137,20 +137,6 @@
           "published": "2026-12-26T15:47:03+00:00"
         },
         {
-          "title": "Maarten Hazelaar maakt met magistrale lob het mooiste Zeeuwse doelpunt van 2026",
-          "summary": "De voetballer van SVOD'22 kreeg met zijn schitterende lob tegen DVV'09 de meeste stemmen bij de verkiezing van Omroep Zeeland Sport op Instagram.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053558/maarten-hazelaar-maakt-met-magistrale-lob-het-mooiste-zeeuwse-doelpunt-van-2026",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T15:00:02+00:00"
-        },
-        {
-          "title": "Inloophuis Goes biedt eten maar vooral gezelligheid tijdens kerst",
-          "summary": "Zo hoeft niemand alleen te zijn in Goes met kerst.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064421/inloophuis-goes-biedt-eten-maar-vooral-gezelligheid-tijdens-kerst",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T14:44:00+00:00"
-        },
-        {
           "title": "Eenzijdig ongeval op A58 leidt tot korte file, kapot bord en gewonde; hond ongedeerd uit auto",
           "summary": "Het bruine bord met 'Walcheren' erop brak in tweeën.",
           "link": "https://www.omroepzeeland.nl/nieuws/19064916/eenzijdig-ongeval-op-a58-leidt-tot-korte-file-kapot-bord-en-gewonde-hond-ongedeerd-uit-auto",
@@ -163,6 +149,20 @@
           "link": "https://www.omroepzeeland.nl/sport/19005486/sport-kort-van-anrooij-vijfde-in-gavere",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T13:43:40+00:00"
+        },
+        {
+          "title": "Man betrapt inbreker in eigen huis",
+          "summary": "",
+          "link": "https://www.omroepzeeland.nl/nieuws/19064805/man-betrapt-inbreker-in-eigen-huis",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T12:44:06+00:00"
+        },
+        {
+          "title": "Sportschool Geelhoed één jaar na overlijden Tonny Mulder: 'Hij kijkt altijd mee'",
+          "summary": "Judoschool pakte de draad weer snel op.",
+          "link": "https://www.omroepzeeland.nl/nieuws/18988170/sportschool-geelhoed-een-jaar-na-overlijden-tonny-mulder-hij-kijkt-altijd-mee",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-26T11:07:44+00:00"
         }
       ]
     }
@@ -189,7 +189,7 @@
       "name": "Construction Physics",
       "url": "https://www.construction-physics.com/feed",
       "status": "ok (20 items)",
-      "kept": 6,
+      "kept": 5,
       "filtered": 11
     },
     {
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 22,
-      "filtered": 18
+      "kept": 23,
+      "filtered": 17
     },
     {
       "section": "local",
