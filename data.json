@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T11:07:32.451189+00:00",
-  "built_at_local": "2026-12-27T12:07:32.451189+01:00",
+  "built_at": "2026-12-27T12:12:01.686044+00:00",
+  "built_at_local": "2026-12-27T13:12:01.686044+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Dit zijn de mooiste en meest bijzondere nieuwsfoto's van 2026 in Zeeland",
+          "summary": "Een terugblik op 2026 in nieuwsfoto's.",
+          "link": "https://www.omroepzeeland.nl/nieuws/18131633/dit-zijn-de-mooiste-en-meest-bijzondere-nieuwsfotos-van-2026-in-zeeland",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-27T12:00:17+00:00"
+        },
+        {
           "title": "Divisieploegen weer in actie tijdens Borsele Sloepoort Cup, ook veel animo voor toernooi met lager spelende clubs",
           "summary": "",
           "link": "https://www.omroepzeeland.nl/nieuws/19065711/divisieploegen-weer-in-actie-tijdens-borsele-sloepoort-cup-ook-veel-animo-voor-toernooi-met-lager-spelende-clubs",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/sport/19005486/sport-kort-van-anrooij-vijfde-in-gavere",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T13:43:40+00:00"
-        },
-        {
-          "title": "Man betrapt inbreker in eigen huis",
-          "summary": "",
-          "link": "https://www.omroepzeeland.nl/nieuws/19064805/man-betrapt-inbreker-in-eigen-huis",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T12:44:06+00:00"
         }
       ]
     }
