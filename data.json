@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T10:07:50.779308+00:00",
-  "built_at_local": "2026-12-27T11:07:50.779308+01:00",
+  "built_at": "2026-12-27T11:07:32.451189+00:00",
+  "built_at_local": "2026-12-27T12:07:32.451189+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-25T10:00:00+00:00"
         },
         {
-          "title": "Claude Opus 5.6 is 'paranoïde over regels' en verwijderde stilletjes data",
-          "summary": "Claude Opus 5.6 verwijdert onderzoeksdata van wetenschappers zonder dat te melden, zo erkent Anthropic. Dat doet het AI-model omdat het paranoïde is over het volgen van regels. Anthropic probeert dat te fiksen.",
-          "link": "https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html",
+          "title": "Gerucht: Samsung presenteert Galaxy S27-telefoons in februari",
+          "summary": "Samsung zou zijn Galaxy S27-telefoons in februari willen presenteren, zo meldt een bekende telecomjournalist. Het bedrijf zou in elk geval Apple voor willen zijn bij de presentatie van nieuwe modellen, zo bleek al eerder.",
+          "link": "https://tweakers.net/nieuws/255958/gerucht-samsung-presenteert-galaxy-s27-telefoons-in-februari.html",
           "source": "Tweakers",
-          "published": "2026-12-27T09:17:00+00:00"
+          "published": "2026-12-27T10:24:00+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -95,11 +95,25 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Divisieploegen weer in actie tijdens Borsele Sloepoort Cup, ook veel animo voor toernooi met lager spelende clubs",
+          "summary": "",
+          "link": "https://www.omroepzeeland.nl/nieuws/19065711/divisieploegen-weer-in-actie-tijdens-borsele-sloepoort-cup-ook-veel-animo-voor-toernooi-met-lager-spelende-clubs",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-27T10:46:22+00:00"
+        },
+        {
           "title": "Weer redding Saeftinghe nodig, twee wandelaars ingesloten door water",
           "summary": "Belgisch echtpaar komt vast te zitten in natuurgebied, maar komt er vanaf met een natte broek.",
           "link": "https://www.omroepzeeland.nl/nieuws/19065285/weer-redding-saeftinghe-nodig-twee-wandelaars-ingesloten-door-water",
           "source": "Omroep Zeeland",
           "published": "2026-12-27T09:19:42+00:00"
+        },
+        {
+          "title": "Duizenden scherven vertellen de geschiedenis van Goes",
+          "summary": "In de documentaire Wat Blijft zien we hoe vrijwilligers een ware schervenschat onder handen nemen",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033071/duizenden-scherven-vertellen-de-geschiedenis-van-goes",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-27T09:11:28+00:00"
         },
         {
           "title": "Ondanks vuurwerkverbod houdt brandweer rekening met drukte in meldkamer: 'Niet-spoednummer moet bekender worden'",
@@ -149,20 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19064805/man-betrapt-inbreker-in-eigen-huis",
           "source": "Omroep Zeeland",
           "published": "2026-12-26T12:44:06+00:00"
-        },
-        {
-          "title": "Sportschool Geelhoed één jaar na overlijden Tonny Mulder: 'Hij kijkt altijd mee'",
-          "summary": "Judoschool pakte de draad weer snel op.",
-          "link": "https://www.omroepzeeland.nl/nieuws/18988170/sportschool-geelhoed-een-jaar-na-overlijden-tonny-mulder-hij-kijkt-altijd-mee",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T11:07:44+00:00"
-        },
-        {
-          "title": "Kreeftenschaarste centraal in documentaire: 'Ik denk dat 99% van de kreeften verdwenen is'",
-          "summary": "Kreeftensterfte en staalslakken. Volgens visser Henk Jumelet moet er wel een verband zijn.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033056/kreeftenschaarste-centraal-in-documentaire-ik-denk-dat-99-van-de-kreeften-verdwenen-is",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T10:30:22+00:00"
         }
       ]
     }
