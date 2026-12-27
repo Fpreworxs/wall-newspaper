@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-27T06:13:30.926956+00:00",
-  "built_at_local": "2026-12-27T07:13:30.926956+01:00",
+  "built_at": "2026-12-27T07:09:00.058990+00:00",
+  "built_at_local": "2026-12-27T08:09:00.058990+01:00",
   "weather": {
     "ok": true,
-    "temp": 7.9,
-    "code": 3,
-    "desc": "Bewolkt",
-    "wind": 19.4,
+    "temp": 6.9,
+    "code": 1,
+    "desc": "Overwegend helder",
+    "wind": 14.4,
     "days": [
       {
         "date": "2026-12-27",
         "label": "Vandaag",
         "code": 61,
         "desc": "Lichte regen",
-        "max": 10.3,
-        "min": 7.4,
+        "max": 9.8,
+        "min": 6.9,
         "rain": 90,
         "sunrise": "08:50",
         "sunset": "16:42"
@@ -25,7 +25,7 @@
         "code": 51,
         "desc": "Lichte motregen",
         "max": 11.0,
-        "min": 8.3,
+        "min": 8.0,
         "rain": 12,
         "sunrise": "08:51",
         "sunset": "16:43"
@@ -33,10 +33,10 @@
       {
         "date": "2026-12-29",
         "label": "di 29",
-        "code": 53,
-        "desc": "Motregen",
-        "max": 10.7,
-        "min": 7.6,
+        "code": 55,
+        "desc": "Dichte motregen",
+        "max": 10.9,
+        "min": 7.5,
         "rain": 19,
         "sunrise": "08:51",
         "sunset": "16:43"
