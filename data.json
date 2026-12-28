@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T13:10:03.968068+00:00",
-  "built_at_local": "2026-12-28T14:10:03.968068+01:00",
+  "built_at": "2026-12-28T14:09:57.575331+00:00",
+  "built_at_local": "2026-12-28T15:09:57.575331+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -48,11 +48,11 @@
           "published": "2026-12-23T15:18:59+00:00"
         },
         {
-          "title": "2026 was the year that AI changed security forever",
-          "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-          "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+          "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+          "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
           "source": "Ars Technica",
-          "published": "2026-12-28T13:00:38+00:00"
+          "published": "2026-12-28T14:00:34+00:00"
         },
         {
           "title": "This invisible light could make indoor air safer",
@@ -94,6 +94,20 @@
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "Koert maakte een film over zijn broer die overleed aan aids: 'In de film vertel ik wat ik op zijn begrafenis had moeten zeggen'",
+          "summary": "Koert maakte de film 'Mijn Broer': zijn 28-jarige broer Bart overleed aan de gevolgen van aids.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19041318/koert-maakte-een-film-over-zijn-broer-die-overleed-aan-aids-in-de-film-vertel-ik-wat-ik-op-zijn-begrafenis-had-moeten-zeggen",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T13:47:24+00:00"
+        },
+        {
+          "title": "Tbs met een jaar verlengd voor dader moord 15-jarige Tim",
+          "summary": "De deskundigen zien vooruitgang, maar voortzetting van de behandeling is nodig om de risico's op nieuwe delicten of incidenten te verkleinen.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19065885/tbs-met-een-jaar-verlengd-voor-dader-moord-15-jarige-tim",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T13:42:24+00:00"
+        },
         {
           "title": "December is de maand met de meeste inbraken; dieven slaan ook toe tijdens kerst",
           "summary": "Er werd deze maand (tot nu toe) 86 keer aangifte gedaan. Dat is het hoogste maandaantal sinds 2020.",
@@ -149,20 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19048230/omroep-zeeland-sport-special-over-sportschool-geelhoed-en-de-dood-van-tonny-mulder",
           "source": "Omroep Zeeland",
           "published": "2026-12-27T17:30:02+00:00"
-        },
-        {
-          "title": "De kerk van Kortgene is niet meer wat hij was, documentairemaker volgt veranderingen zeven jaar lang",
-          "summary": "De documentaire De Glazen Kerk laat zien wat de impact van een kerkgebouw is op een kleine gemeenschap.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033086/de-kerk-van-kortgene-is-niet-meer-wat-hij-was-documentairemaker-volgt-veranderingen-zeven-jaar-lang",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-27T15:34:04+00:00"
-        },
-        {
-          "title": "Van ABBA tot Phil Collins en BLØF: in de protestantse kerk in Domburg werd kerst afgesloten met een Top 2000-dienst",
-          "summary": "Met als thema 'omarm', wil predikant Evelyn Quaak-Kloet de kerk toegankelijk maken.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19065876/van-abba-tot-phil-collins-en-blof-in-de-protestantse-kerk-in-domburg-werd-kerst-afgesloten-met-een-top-2000-dienst",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-27T14:21:07+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 23,
-      "filtered": 17
+      "kept": 21,
+      "filtered": 19
     },
     {
       "section": "local",
