@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-27T21:07:27.817111+00:00",
-  "built_at_local": "2026-12-27T22:07:27.817111+01:00",
+  "built_at": "2026-12-28T05:10:47.538502+00:00",
+  "built_at_local": "2026-12-28T06:10:47.538502+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-25T10:00:00+00:00"
         },
         {
-          "title": "Behuizingen beter testen en Wouts afscheid - Tweakers-vlog #31",
-          "summary": "Voor het testen van behuizingen hebben we wat nieuws, pakken we in (of uit?) voor onze vrijwilligers, zijn er kijkersvragen, is er post van YouTube en neemt Wout afscheid.",
-          "link": "https://tweakers.net/video/20658/behuizingen-beter-testen-en-wouts-afscheid-tweakers-vlog-31.html",
+          "title": "Steam wil dat gamemakers onthullen of ze AI gebruiken, maar boekt weinig succes",
+          "summary": "Steam verplicht dat ontwikkelaars transparant zijn over het gebruik van generatieve AI in games. Maar veel games zijn alsnog vaag over het AI-gebruik of melden het helemaal niet.",
+          "link": "https://tweakers.net/reviews/15732/steam-wil-dat-gamemakers-onthullen-of-ze-ai-gebruiken-maar-boekt-weinig-succes.html",
           "source": "Tweakers",
-          "published": "2026-12-27T16:00:00+00:00"
+          "published": "2026-12-28T05:00:00+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -173,7 +173,7 @@
       "name": "Fix The News",
       "url": "https://www.fixthenews.com/feed",
       "status": "ok (20 items)",
-      "kept": 5,
+      "kept": 4,
       "filtered": 2
     },
     {
