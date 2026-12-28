@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T11:08:50.346819+00:00",
-  "built_at_local": "2026-12-28T12:08:50.346819+01:00",
+  "built_at": "2026-12-28T12:13:04.988830+00:00",
+  "built_at_local": "2026-12-28T13:13:04.988830+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -48,11 +48,11 @@
           "published": "2026-12-23T15:18:59+00:00"
         },
         {
-          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-          "summary": "This holiday season, give the gift of repairability.",
-          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "title": "TV Technica: Our picks for best 2026 shows",
+          "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+          "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
           "source": "Ars Technica",
-          "published": "2026-12-25T11:00:28+00:00"
+          "published": "2026-12-28T12:00:05+00:00"
         },
         {
           "title": "This invisible light could make indoor air safer",
@@ -62,11 +62,11 @@
           "published": "2026-12-28T10:00:00+00:00"
         },
         {
-          "title": ".Plan - Lay-outwijzigingen voor instellingen en tracker – Development-iteratie #353",
-          "summary": "De afgelopen sprint hebben we gewerkt aan een aantal wijzigingen in de topnavigatie van de website en aan de tracker.",
-          "link": "https://tweakers.net/plan/4962/lay-outwijzigingen-voor-instellingen-en-tracker-development-iteratie-353.html",
+          "title": "Odido verhoogt prijs Klik&Klaar voor bestaande klanten naar 27,50 euro",
+          "summary": "Odido verhoogt de prijs van zijn 5G-thuisinternetabonnement Klik&Klaar voor bestaande klanten vanaf 1 februari 2027 naar 27,50 euro per maand. Dat meldt de provider in een e-mail aan bestaande klanten. Voor nieuwe klanten geldt het hogere tarief al sinds begin december.",
+          "link": "https://tweakers.net/nieuws/255974/odido-verhoogt-prijs-klik-en-klaar-voor-bestaande-klanten-naar-27-komma-50-euro.html",
           "source": "Tweakers",
-          "published": "2026-12-28T10:37:00+00:00"
+          "published": "2026-12-28T12:07:02+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -94,6 +94,27 @@
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "December is de maand met de meeste inbraken; dieven slaan ook toe tijdens kerst",
+          "summary": "Er werd deze maand (tot nu toe) 86 keer aangifte gedaan. Dat is het hoogste maandaantal sinds 2020.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19067943/december-is-de-maand-met-de-meeste-inbraken-dieven-slaan-ook-toe-tijdens-kerst",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T11:26:42+00:00"
+        },
+        {
+          "title": "Terugblik: bezoek en selfie met Zelensky was hoogtepunt van het jaar voor Oekraïense Natali",
+          "summary": "In april kwam Zelensky naar Middelburg om een Four Freedoms Award in ontvangst te nemen. De Oekraïense Natali ging met hem op de foto.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033749/terugblik-bezoek-en-selfie-met-zelensky-was-hoogtepunt-van-het-jaar-voor-oekraiense-natali",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T11:13:45+00:00"
+        },
+        {
+          "title": "De onverwachte financiële erfenis door de oorlog in Oekraïne",
+          "summary": "Miljoenen zijn per gemeente overgebleven en hoeven niet terugbetaald te worden.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19016127/de-onverwachte-financiele-erfenis-door-de-oorlog-in-oekraine",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T10:29:26+00:00"
+        },
         {
           "title": "Heather uit Biervliet door naar de finale van Heel Holland Bakt",
           "summary": "Heather wist behoorlijk indruk te maken met haar spektakelstuk: een halve taart met bloemen.",
@@ -130,39 +151,18 @@
           "published": "2026-12-27T17:30:02+00:00"
         },
         {
+          "title": "De kerk van Kortgene is niet meer wat hij was, documentairemaker volgt veranderingen zeven jaar lang",
+          "summary": "De documentaire De Glazen Kerk laat zien wat de impact van een kerkgebouw is op een kleine gemeenschap.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033086/de-kerk-van-kortgene-is-niet-meer-wat-hij-was-documentairemaker-volgt-veranderingen-zeven-jaar-lang",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-27T15:34:04+00:00"
+        },
+        {
           "title": "Van ABBA tot Phil Collins en BLØF: in de protestantse kerk in Domburg werd kerst afgesloten met een Top 2000-dienst",
           "summary": "Met als thema 'omarm', wil predikant Evelyn Quaak-Kloet de kerk toegankelijk maken.",
           "link": "https://www.omroepzeeland.nl/nieuws/19065876/van-abba-tot-phil-collins-en-blof-in-de-protestantse-kerk-in-domburg-werd-kerst-afgesloten-met-een-top-2000-dienst",
           "source": "Omroep Zeeland",
           "published": "2026-12-27T14:21:07+00:00"
-        },
-        {
-          "title": "Na Zierikzee nu in Vlissingen; lichtkunstfestival Zeelicht wil 'rondtrekkend circus' zijn",
-          "summary": "Na drie edities in Zierikzee waar het begon is het nu voor het eerst in een andere Zeeuwse plaats.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19065906/na-zierikzee-nu-in-vlissingen-lichtkunstfestival-zeelicht-wil-rondtrekkend-circus-zijn",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-27T13:44:08+00:00"
-        },
-        {
-          "title": "Winterse versterkingen voor FC Axel, dat er alles aan wil doen om derdeklasser te blijven",
-          "summary": "",
-          "link": "https://www.omroepzeeland.nl/nieuws/19065738/winterse-versterkingen-voor-fc-axel-dat-er-alles-aan-wil-doen-om-derdeklasser-te-blijven",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-27T12:27:50+00:00"
-        },
-        {
-          "title": "Divisieploegen weer in actie tijdens Borsele Sloepoort Cup, ook veel animo voor toernooi met lager spelende clubs",
-          "summary": "",
-          "link": "https://www.omroepzeeland.nl/nieuws/19065711/divisieploegen-weer-in-actie-tijdens-borsele-sloepoort-cup-ook-veel-animo-voor-toernooi-met-lager-spelende-clubs",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-27T10:46:22+00:00"
-        },
-        {
-          "title": "Duizenden scherven vertellen de geschiedenis van Goes",
-          "summary": "In de documentaire Wat Blijft zien we hoe vrijwilligers een ware schervenschat onder handen nemen",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033071/duizenden-scherven-vertellen-de-geschiedenis-van-goes",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-27T09:11:28+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 24,
-      "filtered": 16
+      "kept": 23,
+      "filtered": 17
     },
     {
       "section": "local",
