@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T05:10:47.538502+00:00",
-  "built_at_local": "2026-12-28T06:10:47.538502+01:00",
+  "built_at": "2026-12-28T06:20:45.203567+00:00",
+  "built_at_local": "2026-12-28T07:20:45.203567+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,20 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "De vergeten boodschap haal je in Lewedorp 'gewoon' in het dorpshuis",
+          "summary": "Het boodschappenpunt op Lewedorp biedt een alternatief voor de verdwenen supermarkt.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19012317/de-vergeten-boodschap-haal-je-in-lewedorp-gewoon-in-het-dorpshuis",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T05:33:34+00:00"
+        },
+        {
+          "title": "Goedemorgen! Reddingen Saeftinghe, mooiste nieuwsfoto's en chocoladeworkshop",
+          "summary": "",
+          "link": "https://www.omroepzeeland.nl/nieuws/19065693/goedemorgen-reddingen-saeftinghe-mooiste-nieuwsfotos-en-chocoladeworkshop",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T05:06:05+00:00"
+        },
+        {
           "title": "Omroep Zeeland Sport Special over Sportschool Geelhoed en de dood van Tonny Mulder",
           "summary": "Op 9 augustus 2025 overleed Tonny Mulder, de eigenaar en hét gezicht van Sportschool Geelhoed, op 53-jarige leeftijd.",
           "link": "https://www.omroepzeeland.nl/nieuws/19048230/omroep-zeeland-sport-special-over-sportschool-geelhoed-en-de-dood-van-tonny-mulder",
@@ -149,20 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19065285/weer-redding-saeftinghe-nodig-twee-wandelaars-ingesloten-door-water",
           "source": "Omroep Zeeland",
           "published": "2026-12-27T09:19:42+00:00"
-        },
-        {
-          "title": "Duizenden scherven vertellen de geschiedenis van Goes",
-          "summary": "In de documentaire Wat Blijft zien we hoe vrijwilligers een ware schervenschat onder handen nemen",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033071/duizenden-scherven-vertellen-de-geschiedenis-van-goes",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-27T09:11:28+00:00"
-        },
-        {
-          "title": "Ondanks vuurwerkverbod houdt brandweer rekening met drukte in meldkamer: 'Niet-spoednummer moet bekender worden'",
-          "summary": "Om opnieuw zo'n NL Alert te voorkomen is de brandweer een nieuwe campagne gestart om aandacht te vragen voor het brandweernummer 0900-0904.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19048074/ondanks-vuurwerkverbod-houdt-brandweer-rekening-met-drukte-in-meldkamer-niet-spoednummer-moet-bekender-worden",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-26T16:12:51+00:00"
         }
       ]
     }
