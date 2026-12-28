@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T16:09:47.973925+00:00",
-  "built_at_local": "2026-12-28T17:09:47.973925+01:00",
+  "built_at": "2026-12-28T17:08:02.705033+00:00",
+  "built_at_local": "2026-12-28T18:08:02.705033+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-28T10:00:00+00:00"
         },
         {
-          "title": "Anthropic schakelt verborgen apparaatcontrole in Claude Desktop uit na ophef",
-          "summary": "Anthropic heeft een verborgen controle in Claude Desktop uitgeschakeld die verschillende details over de computer verzamelde. De Umber Finch-module produceerde naar verluidt een rapport met 136 gegevens, waaronder Windows-machine-ID-nummers, antivirusstatussen en openstaande netwerkpoorten. Anthropic heeft de module in versie 20.3155.2 verwijderd.",
-          "link": "https://tweakers.net/nieuws/255980/anthropic-schakelt-verborgen-apparaatcontrole-in-claude-desktop-uit-na-ophef.html",
+          "title": "Nothing onthult Phone 4c met 4GB langzaam werkgeheugen voor 241 euro",
+          "summary": "Nothing heeft de Phone 4c onthuld. Het toestel heeft onder meer 4GB werkgeheugen en 128GB opslagruimte. De telefoon is vanaf 8 januari in India verkrijgbaar voor omgerekend 241 euro. Het is nog niet bekend of de Phone 4c ook naar Europa komt.",
+          "link": "https://tweakers.net/nieuws/255982/nothing-onthult-phone-4c-met-4gb-langzaam-werkgeheugen-voor-241-euro.html",
           "source": "Tweakers",
-          "published": "2026-12-28T15:24:14+00:00"
+          "published": "2026-12-28T16:31:14+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -95,9 +95,16 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Minder vuurwerk, personeel en omzet: vuurwerkverkoper in Vogelwaarde merkt gevolgen van vuurwerkverbod",
+          "title": "Bianca ziet bakspullen uit haar winkel terug bij Heel Holland Bakt",
+          "summary": "Deelname van Heather Thomaes aan Heel Holland Bakt wakkert de baklust aan. Dat merkt een kookwinkel in Oostburg.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19068777/bianca-ziet-bakspullen-uit-haar-winkel-terug-bij-heel-holland-bakt",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T16:59:10+00:00"
+        },
+        {
+          "title": "Zijn winkel heeft nu alleen nog sterretjes of trektouwtjes te koop door vuurwerkverbod: 'Als het niet winstgevend is, stop ik ermee'",
           "summary": "Het is van 120 naar 35 vuurwerkproducten en een stuk minder personeel gegaan",
-          "link": "https://www.omroepzeeland.nl/nieuws/19067217/minder-vuurwerk-personeel-en-omzet-vuurwerkverkoper-in-vogelwaarde-merkt-gevolgen-van-vuurwerkverbod",
+          "link": "https://www.omroepzeeland.nl/nieuws/19067217/zijn-winkel-heeft-nu-alleen-nog-sterretjes-of-trektouwtjes-te-koop-door-vuurwerkverbod-als-het-niet-winstgevend-is-stop-ik-ermee",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T16:03:16+00:00"
         },
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19016127/de-onverwachte-financiele-erfenis-door-de-oorlog-in-oekraine",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T10:29:26+00:00"
-        },
-        {
-          "title": "Heather uit Biervliet door naar de finale van Heel Holland Bakt",
-          "summary": "Heather wist behoorlijk indruk te maken met haar spektakelstuk: een halve taart met bloemen.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19066887/heather-uit-biervliet-door-naar-de-finale-van-heel-holland-bakt",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T08:49:59+00:00"
         }
       ]
     }
