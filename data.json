@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T14:09:57.575331+00:00",
-  "built_at_local": "2026-12-28T15:09:57.575331+01:00",
+  "built_at": "2026-12-28T15:09:02.804332+00:00",
+  "built_at_local": "2026-12-28T16:09:02.804332+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,9 +95,30 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Koert maakte een film over zijn broer die overleed aan aids: 'In de film vertel ik wat ik op zijn begrafenis had moeten zeggen'",
+          "title": "Familiebedrijf Coroos 'paar ton extra kwijt' door waterbelasting",
+          "summary": "Ook particulieren zijn volgend jaar onder aan de streep meer kwijt aan waterbelasting.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19067208/familiebedrijf-coroos-paar-ton-extra-kwijt-door-waterbelasting",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T14:58:31+00:00"
+        },
+        {
+          "title": "Brandweer duikt sieraden op bij Tholen",
+          "summary": "Het is nog onbekend hoe de sieraden in het water zijn terechtgekomen.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19068450/brandweer-duikt-sieraden-op-bij-tholen",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T14:27:50+00:00"
+        },
+        {
+          "title": "Trainerscarrousel: Vermeirssen langer bij STEEN",
+          "summary": "Wie traint welke club volgend seizoen? Je leest het in dit artikel",
+          "link": "https://www.omroepzeeland.nl/sport/18718969/trainerscarrousel-vermeirssen-langer-bij-steen",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T14:12:49+00:00"
+        },
+        {
+          "title": "Veertig jaar na de dood van zijn broer aan aids, maakte Koert een film erover: 'Pas na zijn dood begonnen we te praten'",
           "summary": "Koert maakte de film 'Mijn Broer': zijn 28-jarige broer Bart overleed aan de gevolgen van aids.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19041318/koert-maakte-een-film-over-zijn-broer-die-overleed-aan-aids-in-de-film-vertel-ik-wat-ik-op-zijn-begrafenis-had-moeten-zeggen",
+          "link": "https://www.omroepzeeland.nl/nieuws/19041318/veertig-jaar-na-de-dood-van-zijn-broer-aan-aids-maakte-koert-een-film-erover-pas-na-zijn-dood-begonnen-we-te-praten",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T13:47:24+00:00"
         },
@@ -142,27 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19066035/helikopter-moest-op-beide-kerstdagen-wandelaars-redden-uit-natuurgebied-ik-kon-mn-oren-niet-geloven",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T07:44:23+00:00"
-        },
-        {
-          "title": "De vergeten boodschap haal je in Lewedorp 'gewoon' in het dorpshuis",
-          "summary": "Het boodschappenpunt op Lewedorp biedt een alternatief voor de verdwenen supermarkt.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19012317/de-vergeten-boodschap-haal-je-in-lewedorp-gewoon-in-het-dorpshuis",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T05:33:34+00:00"
-        },
-        {
-          "title": "Goedemorgen! Reddingen Saeftinghe, mooiste nieuwsfoto's en chocoladeworkshop",
-          "summary": "",
-          "link": "https://www.omroepzeeland.nl/nieuws/19065693/goedemorgen-reddingen-saeftinghe-mooiste-nieuwsfotos-en-chocoladeworkshop",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T05:06:05+00:00"
-        },
-        {
-          "title": "Omroep Zeeland Sport Special over Sportschool Geelhoed en de dood van Tonny Mulder",
-          "summary": "Op 9 augustus 2025 overleed Tonny Mulder, de eigenaar en hét gezicht van Sportschool Geelhoed, op 53-jarige leeftijd.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19048230/omroep-zeeland-sport-special-over-sportschool-geelhoed-en-de-dood-van-tonny-mulder",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-27T17:30:02+00:00"
         }
       ]
     }
