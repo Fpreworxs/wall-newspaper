@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T17:08:02.705033+00:00",
-  "built_at_local": "2026-12-28T18:08:02.705033+01:00",
+  "built_at": "2026-12-28T18:10:34.654501+00:00",
+  "built_at_local": "2026-12-28T19:10:34.654501+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -48,11 +48,11 @@
           "published": "2026-12-23T15:18:59+00:00"
         },
         {
-          "title": "Big scientific publisher down for five days due to cybersecurity incident",
-          "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
-          "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "title": "Why zombie-ant corpses linger longer",
+          "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+          "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
           "source": "Ars Technica",
-          "published": "2026-12-28T15:13:05+00:00"
+          "published": "2026-12-28T17:05:07+00:00"
         },
         {
           "title": "This invisible light could make indoor air safer",
@@ -94,6 +94,20 @@
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "Tien jaar 'niet lullen, maar poetsen': bij Leonard krijgt iedereen de kans om zijn talent te ontdekken",
+          "summary": "Bij SAV in Goes draait het al tien jaar om glanzende auto's én het ontwikkelen van talent.",
+          "link": "https://www.omroepzeeland.nl/nieuws/18993138/tien-jaar-niet-lullen-maar-poetsen-bij-leonard-krijgt-iedereen-de-kans-om-zijn-talent-te-ontdekken",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T17:37:53+00:00"
+        },
+        {
+          "title": "Het Windorgel: Fred van Norden, Bekboon, Farid",
+          "summary": "Fred van Norden doet een dansje, Bekboon heeft een bloedend hart en Farid strijdt tegen kanker!",
+          "link": "https://www.omroepzeeland.nl/zeeuwse-top-40/19045380/het-windorgel-fred-van-norden-bekboon-farid",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T17:14:06+00:00"
+        },
         {
           "title": "Bianca ziet bakspullen uit haar winkel terug bij Heel Holland Bakt",
           "summary": "Deelname van Heather Thomaes aan Heel Holland Bakt wakkert de baklust aan. Dat merkt een kookwinkel in Oostburg.",
@@ -149,20 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19067943/december-is-de-maand-met-de-meeste-inbraken-dieven-slaan-ook-toe-tijdens-kerst",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T11:26:42+00:00"
-        },
-        {
-          "title": "Terugblik: bezoek en selfie met Zelensky was hoogtepunt van het jaar voor Oekraïense Natali",
-          "summary": "In april kwam Zelensky naar Middelburg om een Four Freedoms Award in ontvangst te nemen. De Oekraïense Natali ging met hem op de foto.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033749/terugblik-bezoek-en-selfie-met-zelensky-was-hoogtepunt-van-het-jaar-voor-oekraiense-natali",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T11:13:45+00:00"
-        },
-        {
-          "title": "De onverwachte financiële erfenis door de oorlog in Oekraïne",
-          "summary": "Miljoenen zijn per gemeente overgebleven en hoeven niet terugbetaald te worden.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19016127/de-onverwachte-financiele-erfenis-door-de-oorlog-in-oekraine",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T10:29:26+00:00"
         }
       ]
     }
