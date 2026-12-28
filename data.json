@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T09:12:59.826175+00:00",
-  "built_at_local": "2026-12-28T10:12:59.826175+01:00",
+  "built_at": "2026-12-28T10:09:18.785438+00:00",
+  "built_at_local": "2026-12-28T11:09:18.785438+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -55,18 +55,18 @@
           "published": "2026-12-25T11:00:28+00:00"
         },
         {
-          "title": "Tiny trackers are unlocking the lives of insects",
-          "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
-          "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "title": "This invisible light could make indoor air safer",
+          "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+          "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
           "source": "MIT Technology Review",
-          "published": "2026-12-25T10:00:00+00:00"
+          "published": "2026-12-28T10:00:00+00:00"
         },
         {
-          "title": "Steam wil dat gamemakers onthullen of ze AI gebruiken, maar boekt weinig succes",
-          "summary": "Steam verplicht dat ontwikkelaars transparant zijn over het gebruik van generatieve AI in games. Maar veel games zijn alsnog vaag over het AI-gebruik of melden het helemaal niet.",
-          "link": "https://tweakers.net/reviews/15732/steam-wil-dat-gamemakers-onthullen-of-ze-ai-gebruiken-maar-boekt-weinig-succes.html",
+          "title": "Sony kan persoonlijke data PlayStation-gebruikers inzetten om AI te trainen",
+          "summary": "Sony kan de persoonlijke informatie van PlayStation-gebruikers inzetten om AI-modellen te trainen. Dat blijkt uit het privacybeleid van het bedrijf. Sony wijzigde dat beleid al op 29 september, maar informeert gebruikers daar nu pas over per e-mail.",
+          "link": "https://tweakers.net/nieuws/255970/sony-kan-persoonlijke-data-playstation-gebruikers-inzetten-om-ai-te-trainen.html",
           "source": "Tweakers",
-          "published": "2026-12-28T05:00:00+00:00"
+          "published": "2026-12-28T09:20:31+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -95,9 +95,9 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Heather uit Biervliet in de finale van Heel Holland Bakt",
-          "summary": "",
-          "link": "https://www.omroepzeeland.nl/nieuws/19066887/heather-uit-biervliet-in-de-finale-van-heel-holland-bakt",
+          "title": "Heather uit Biervliet door naar de finale van Heel Holland Bakt",
+          "summary": "Heather wist behoorlijk indruk te maken met haar spektakelstuk: een halve taart met bloemen.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19066887/heather-uit-biervliet-door-naar-de-finale-van-heel-holland-bakt",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T08:49:59+00:00"
         },
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 21,
-      "filtered": 19
+      "kept": 22,
+      "filtered": 18
     },
     {
       "section": "local",
