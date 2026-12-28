@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T18:10:34.654501+00:00",
-  "built_at_local": "2026-12-28T19:10:34.654501+01:00",
+  "built_at": "2026-12-28T19:07:57.728068+00:00",
+  "built_at_local": "2026-12-28T20:07:57.728068+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,9 +95,16 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Tien jaar 'niet lullen, maar poetsen': bij Leonard krijgt iedereen de kans om zijn talent te ontdekken",
+          "title": "Definitieve streep door Indoor Soccertoernooi: 'Het was de nieuwjaarsreceptie van voetballend Zeeuws-Vlaanderen'",
+          "summary": "Het toernooi eindigt na 37 edities",
+          "link": "https://www.omroepzeeland.nl/nieuws/19067955/definitieve-streep-door-indoor-soccertoernooi-het-was-de-nieuwjaarsreceptie-van-voetballend-zeeuws-vlaanderen",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T18:34:18+00:00"
+        },
+        {
+          "title": "'Vijf jaar geleden had ik niet gedacht dat ik dit zou kunnen', in de garage van Leonard ontdekt iedereen zijn talent",
           "summary": "Bij SAV in Goes draait het al tien jaar om glanzende auto's én het ontwikkelen van talent.",
-          "link": "https://www.omroepzeeland.nl/nieuws/18993138/tien-jaar-niet-lullen-maar-poetsen-bij-leonard-krijgt-iedereen-de-kans-om-zijn-talent-te-ontdekken",
+          "link": "https://www.omroepzeeland.nl/nieuws/18993138/vijf-jaar-geleden-had-ik-niet-gedacht-dat-ik-dit-zou-kunnen-in-de-garage-van-leonard-ontdekt-iedereen-zijn-talent",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T17:37:53+00:00"
         },
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19065885/tbs-met-een-jaar-verlengd-voor-dader-moord-15-jarige-tim",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T13:42:24+00:00"
-        },
-        {
-          "title": "December is de maand met de meeste inbraken; dieven slaan ook toe tijdens kerst",
-          "summary": "Er werd deze maand (tot nu toe) 86 keer aangifte gedaan. Dat is het hoogste maandaantal sinds 2020.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19067943/december-is-de-maand-met-de-meeste-inbraken-dieven-slaan-ook-toe-tijdens-kerst",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T11:26:42+00:00"
         }
       ]
     }
