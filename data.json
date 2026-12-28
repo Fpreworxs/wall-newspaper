@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T10:09:18.785438+00:00",
-  "built_at_local": "2026-12-28T11:09:18.785438+01:00",
+  "built_at": "2026-12-28T11:08:50.346819+00:00",
+  "built_at_local": "2026-12-28T12:08:50.346819+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-28T10:00:00+00:00"
         },
         {
-          "title": "Sony kan persoonlijke data PlayStation-gebruikers inzetten om AI te trainen",
-          "summary": "Sony kan de persoonlijke informatie van PlayStation-gebruikers inzetten om AI-modellen te trainen. Dat blijkt uit het privacybeleid van het bedrijf. Sony wijzigde dat beleid al op 29 september, maar informeert gebruikers daar nu pas over per e-mail.",
-          "link": "https://tweakers.net/nieuws/255970/sony-kan-persoonlijke-data-playstation-gebruikers-inzetten-om-ai-te-trainen.html",
+          "title": ".Plan - Lay-outwijzigingen voor instellingen en tracker – Development-iteratie #353",
+          "summary": "De afgelopen sprint hebben we gewerkt aan een aantal wijzigingen in de topnavigatie van de website en aan de tracker.",
+          "link": "https://tweakers.net/plan/4962/lay-outwijzigingen-voor-instellingen-en-tracker-development-iteratie-353.html",
           "source": "Tweakers",
-          "published": "2026-12-28T09:20:31+00:00"
+          "published": "2026-12-28T10:37:00+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -130,13 +130,6 @@
           "published": "2026-12-27T17:30:02+00:00"
         },
         {
-          "title": "De kerk van Kortgene is niet meer wat hij was, documentairemaker volgt veranderingen zeven jaar lang",
-          "summary": "De documentaire De Glazen Kerk laat zien wat de impact van een kerkgebouw is op een kleine gemeenschap.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033086/de-kerk-van-kortgene-is-niet-meer-wat-hij-was-documentairemaker-volgt-veranderingen-zeven-jaar-lang",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-27T15:34:04+00:00"
-        },
-        {
           "title": "Van ABBA tot Phil Collins en BLØF: in de protestantse kerk in Domburg werd kerst afgesloten met een Top 2000-dienst",
           "summary": "Met als thema 'omarm', wil predikant Evelyn Quaak-Kloet de kerk toegankelijk maken.",
           "link": "https://www.omroepzeeland.nl/nieuws/19065876/van-abba-tot-phil-collins-en-blof-in-de-protestantse-kerk-in-domburg-werd-kerst-afgesloten-met-een-top-2000-dienst",
@@ -158,11 +151,18 @@
           "published": "2026-12-27T12:27:50+00:00"
         },
         {
-          "title": "Dit zijn de mooiste en meest bijzondere nieuwsfoto's van 2026 in Zeeland",
-          "summary": "Een terugblik op 2026 in nieuwsfoto's.",
-          "link": "https://www.omroepzeeland.nl/nieuws/18131633/dit-zijn-de-mooiste-en-meest-bijzondere-nieuwsfotos-van-2026-in-zeeland",
+          "title": "Divisieploegen weer in actie tijdens Borsele Sloepoort Cup, ook veel animo voor toernooi met lager spelende clubs",
+          "summary": "",
+          "link": "https://www.omroepzeeland.nl/nieuws/19065711/divisieploegen-weer-in-actie-tijdens-borsele-sloepoort-cup-ook-veel-animo-voor-toernooi-met-lager-spelende-clubs",
           "source": "Omroep Zeeland",
-          "published": "2026-12-27T12:00:17+00:00"
+          "published": "2026-12-27T10:46:22+00:00"
+        },
+        {
+          "title": "Duizenden scherven vertellen de geschiedenis van Goes",
+          "summary": "In de documentaire Wat Blijft zien we hoe vrijwilligers een ware schervenschat onder handen nemen",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033071/duizenden-scherven-vertellen-de-geschiedenis-van-goes",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-27T09:11:28+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 22,
-      "filtered": 18
+      "kept": 24,
+      "filtered": 16
     },
     {
       "section": "local",
