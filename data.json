@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T14:09:22.786683+00:00",
-  "built_at_local": "2026-12-29T15:09:22.786683+01:00",
+  "built_at": "2026-12-29T15:08:38.312734+00:00",
+  "built_at_local": "2026-12-29T16:08:38.312734+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-29T10:00:00+00:00"
         },
         {
-          "title": "Samsung Display toont QD-oledpaneel met 1100Hz en oledscherm met 5k-resolutie",
-          "summary": "Samsung Display toont op CES een 27\"-QD-oledpaneel met een maximale verversingssnelheid van 1100Hz. Nooit eerder haalde een oledpaneel zo'n hoge refreshrate. Ook kondigt het bedrijf een 31,5\"-oledpaneel met een resolutie van 5120x2880 pixels aan.",
-          "link": "https://tweakers.net/nieuws/255994/samsung-display-toont-qd-oledpaneel-met-1100hz-en-oledscherm-met-5k-resolutie.html",
+          "title": "Liberty Global verkoopt aandelen in Belgisch glasvezelproject Wyre",
+          "summary": "Liberty Global heeft 56,8 procent van de aandelen in het Vlaamse glasvezelproject Wyre verkocht aan Ardian. Het moederbedrijf van Telenet en VodafoneZiggo ontvangt 711 miljoen euro van de Franse investeringsmaatschappij.",
+          "link": "https://tweakers.net/nieuws/255992/liberty-global-verkoopt-aandelen-in-belgisch-glasvezelproject-wyre.html",
           "source": "Tweakers",
-          "published": "2026-12-29T14:02:41+00:00"
+          "published": "2026-12-29T14:32:07+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -94,13 +94,6 @@
     "local": {
       "title": "Zeeland",
       "items": [
-        {
-          "title": "Uitkeringen van Orionis mogelijk later uitbetaald vanwege landelijke storing bank BNG",
-          "summary": "De verwachting is dat de storing nog heel de dinsdag duurt.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071105/uitkeringen-van-orionis-mogelijk-later-uitbetaald-vanwege-landelijke-storing-bank-bng",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T13:39:35+00:00"
-        },
         {
           "title": "Nieuwjaarsduik bij Westenschouwen gaat na twee jaar weer door; hier kun je nog meer de zee in op 1 januari",
           "summary": "Het is ondertussen even geleden dat Zeeuwen de zee in konden springen op 1 januari, want het werd twee keer afgelast vanwege een te hoge windkracht.",
@@ -144,13 +137,6 @@
           "published": "2026-12-29T07:28:16+00:00"
         },
         {
-          "title": "Zijn winkel heeft nu alleen nog sterretjes of trektouwtjes te koop door vuurwerkverbod: 'Als het niet winstgevend is, stop ik ermee'",
-          "summary": "Het is van 120 naar 35 vuurwerkproducten en een stuk minder personeel gegaan",
-          "link": "https://www.omroepzeeland.nl/nieuws/19067217/zijn-winkel-heeft-nu-alleen-nog-sterretjes-of-trektouwtjes-te-koop-door-vuurwerkverbod-als-het-niet-winstgevend-is-stop-ik-ermee",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T07:23:33+00:00"
-        },
-        {
           "title": "In Nieuwdorp wordt traditiegetrouw een dobbelsteen op een kurk omgekegeld met een biljartbal",
           "summary": "In Nieuwdorp spelen ze een combinatie van biljarten, dobbelen en kegelen: kurken",
           "link": "https://www.omroepzeeland.nl/nieuws/19068474/in-nieuwdorp-wordt-traditiegetrouw-een-dobbelsteen-op-een-kurk-omgekegeld-met-een-biljartbal",
@@ -163,6 +149,20 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19069149/bijna-veertig-met-lichtjes-versierde-paarden-trekken-door-veere-het-maakt-mijn-hart-warm",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T05:28:59+00:00"
+        },
+        {
+          "title": "Goedemorgen! Snertloop, Winter Wonder Wandeling en onderzoek naar busverbinding station Middelburg",
+          "summary": "Dit is het nieuws van dinsdag 29 december",
+          "link": "https://www.omroepzeeland.nl/nieuws/19068798/goedemorgen-snertloop-winter-wonder-wandeling-en-onderzoek-naar-busverbinding-station-middelburg",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T05:04:15+00:00"
+        },
+        {
+          "title": "Definitieve streep door Indoor Soccertoernooi: 'Het was de nieuwjaarsreceptie van voetballend Zeeuws-Vlaanderen'",
+          "summary": "Het toernooi eindigt na 37 edities",
+          "link": "https://www.omroepzeeland.nl/nieuws/19067955/definitieve-streep-door-indoor-soccertoernooi-het-was-de-nieuwjaarsreceptie-van-voetballend-zeeuws-vlaanderen",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T18:34:18+00:00"
         }
       ]
     }
