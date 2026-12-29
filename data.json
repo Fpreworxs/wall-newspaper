@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-28T21:07:48.506617+00:00",
-  "built_at_local": "2026-12-28T22:07:48.506617+01:00",
+  "built_at": "2026-12-29T05:13:10.534946+00:00",
+  "built_at_local": "2026-12-29T06:13:10.534946+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -48,11 +48,11 @@
           "published": "2026-12-23T15:18:59+00:00"
         },
         {
-          "title": "Scientists turned fish cells into lasers",
-          "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-          "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "title": "Trump's attempts to prop up coal aren't working",
+          "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+          "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
           "source": "Ars Technica",
-          "published": "2026-12-28T19:35:02+00:00"
+          "published": "2026-12-28T21:06:04+00:00"
         },
         {
           "title": "This invisible light could make indoor air safer",
@@ -62,11 +62,11 @@
           "published": "2026-12-28T10:00:00+00:00"
         },
         {
-          "title": "Nothing onthult Phone 4c met 4GB langzaam werkgeheugen voor 241 euro",
-          "summary": "Nothing heeft de Phone 4c onthuld. Het toestel heeft onder meer 4GB werkgeheugen en 128GB opslagruimte. De telefoon is vanaf 8 januari in India verkrijgbaar voor omgerekend 241 euro. Het is nog niet bekend of de Phone 4c ook naar Europa komt.",
-          "link": "https://tweakers.net/nieuws/255982/nothing-onthult-phone-4c-met-4gb-langzaam-werkgeheugen-voor-241-euro.html",
+          "title": "Dankzij Tesla FSD kwam de zelfrijdende auto in 2026 een stapje dichterbij",
+          "summary": "Tesla zette in 2026 een grote stap naar de zelfrijdende auto in Europa. Sinds april 2026 is Tesla FSD goedgekeurd in Nederland. Maar de concurrentie staat niet stil.",
+          "link": "https://tweakers.net/reviews/15578/dankzij-tesla-fsd-kwam-de-zelfrijdende-auto-in-2026-een-stapje-dichterbij.html",
           "source": "Tweakers",
-          "published": "2026-12-28T16:31:14+00:00"
+          "published": "2026-12-29T05:00:00+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -94,6 +94,13 @@
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "Goedemorgen! Snertloop, Winter Wonder Wandeling en onderzoek naar busverbinding station Middelburg",
+          "summary": "Dit is het nieuws van dinsdag 29 december",
+          "link": "https://www.omroepzeeland.nl/nieuws/19068798/goedemorgen-snertloop-winter-wonder-wandeling-en-onderzoek-naar-busverbinding-station-middelburg",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T05:04:15+00:00"
+        },
         {
           "title": "Jo hoopt op het voortbestaan van de kersttraditie in kerk Hengstdijk: 'Dat is afwachten'",
           "summary": "Voor de 22e keer staat de Catharinakerk in Hengstdijk vol met kerststallen. Jo de Cock hoopt dat de mogelijke verkoop van de kerk geen einde maakt aan die traditie.",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/sport/18718969/trainerscarrousel-corre-stapt-in-bij-vck-vermeirssen-langer-bij-steen",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T14:12:49+00:00"
-        },
-        {
-          "title": "Veertig jaar na de dood van zijn broer aan aids, maakte Koert een film erover: 'Pas na zijn dood begonnen we te praten'",
-          "summary": "Koert maakte de film 'Mijn Broer': zijn 28-jarige broer Bart overleed aan de gevolgen van aids.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19041318/veertig-jaar-na-de-dood-van-zijn-broer-aan-aids-maakte-koert-een-film-erover-pas-na-zijn-dood-begonnen-we-te-praten",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T13:47:24+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 21,
-      "filtered": 19
+      "kept": 22,
+      "filtered": 18
     },
     {
       "section": "local",
