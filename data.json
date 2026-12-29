@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T20:09:38.689013+00:00",
-  "built_at_local": "2026-12-29T21:09:38.689013+01:00",
+  "built_at": "2026-12-29T21:08:21.310578+00:00",
+  "built_at_local": "2026-12-29T22:08:21.310578+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -48,11 +48,11 @@
           "published": "2026-12-23T15:18:59+00:00"
         },
         {
-          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-          "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-          "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "title": "Politics overrules personal experience: partisanship and antidepressants",
+          "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+          "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
           "source": "Ars Technica",
-          "published": "2026-12-29T18:10:01+00:00"
+          "published": "2026-12-29T20:41:40+00:00"
         },
         {
           "title": "How will we know when we’ve found life beyond Earth?",
@@ -94,6 +94,13 @@
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "Winter Wonder Wandeling krijgt dankzij jonge organisatoren een tweede leven",
+          "summary": "Dankzij een nieuwe generatie organisatoren straalt Nieuwvliet ook dit jaar tijdens de Winter Wonder Wandeling.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071936/winter-wonder-wandeling-krijgt-dankzij-jonge-organisatoren-een-tweede-leven",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T20:17:35+00:00"
+        },
         {
           "title": "Wie denkt slim te zijn om vuurwerk net over de grens af te steken, riskeert een boete",
           "summary": "Niet alleen in Nederland geldt een vuurwerkverbod. Ook in Belgische grensgemeenten mag je geen vuurwerk afsteken.",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19069785/nieuwjaarsduik-bij-westenschouwen-gaat-na-twee-jaar-weer-door-hier-kun-je-nog-meer-de-zee-in-op-1-januari",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T13:39:10+00:00"
-        },
-        {
-          "title": "Van Liere en Zweistra in top 10 bij Jumping Mechelen",
-          "summary": "In de Grand Prix vrije Kür eindigden de Zeeuwse amazones als vijfde en zevende.",
-          "link": "https://www.omroepzeeland.nl/sport/19071021/van-liere-en-zweistra-in-top-10-bij-jumping-mechelen",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T12:29:19+00:00"
         }
       ]
     }
