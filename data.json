@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T19:07:40.231453+00:00",
-  "built_at_local": "2026-12-29T20:07:40.231453+01:00",
+  "built_at": "2026-12-29T20:09:38.689013+00:00",
+  "built_at_local": "2026-12-29T21:09:38.689013+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -13,7 +13,7 @@
           "published": "2026-12-13T10:27:30+00:00"
         },
         {
-          "title": "Ten favorites from 2026",
+          "title": "My ten favorite Works in Progress essays from 2026",
           "summary": "Some of the Works in Progress essays I enjoyed the most this year: quicker buses, how Europe can grow, democracy’s next magic trick, and more.",
           "link": "https://www.worksinprogress.news/p/ten-favorites-from-2026",
           "source": "Works in Progress",
@@ -95,9 +95,9 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Ook net over de grens geldt vuurwerkverbod: 'Vorige jaren was het altijd heftig'",
+          "title": "Wie denkt slim te zijn om vuurwerk net over de grens af te steken, riskeert een boete",
           "summary": "Niet alleen in Nederland geldt een vuurwerkverbod. Ook in Belgische grensgemeenten mag je geen vuurwerk afsteken.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19060389/ook-net-over-de-grens-geldt-vuurwerkverbod-vorige-jaren-was-het-altijd-heftig",
+          "link": "https://www.omroepzeeland.nl/nieuws/19060389/wie-denkt-slim-te-zijn-om-vuurwerk-net-over-de-grens-af-te-steken-riskeert-een-boete",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T19:04:19+00:00"
         },
@@ -109,6 +109,13 @@
           "published": "2026-12-29T18:27:44+00:00"
         },
         {
+          "title": "Deze sieraden heeft de brandweer in het water van Tholen opgedoken",
+          "summary": "Tijdens het vissen werd de kluis in het water opgemerkt",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071747/deze-sieraden-heeft-de-brandweer-in-het-water-van-tholen-opgedoken",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T17:46:04+00:00"
+        },
+        {
           "title": "Plan voor eerste officiële natuurbegraafplaats van Zeeland: zeventig uitvaarten per jaar",
           "summary": "In Oosterland zijn concrete plannen om een natuurbegraafplaats te creëren.",
           "link": "https://www.omroepzeeland.nl/nieuws/18962070/plan-voor-eerste-officiele-natuurbegraafplaats-van-zeeland-zeventig-uitvaarten-per-jaar",
@@ -116,11 +123,32 @@
           "published": "2026-12-29T17:30:57+00:00"
         },
         {
+          "title": "Zaalvoetbal als alternatief voor afsteken van vuurwerk: 'Normaal zou ik al wel vuurwerk afsteken, maar ik vind dit toch leuker'",
+          "summary": "Om dat te voorkomen proberen ze in Middelburg jongeren van de straat te houden door een zaalvoetbaltoernooi te organiseren.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071054/zaalvoetbal-als-alternatief-voor-afsteken-van-vuurwerk-normaal-zou-ik-al-wel-vuurwerk-afsteken-maar-ik-vind-dit-toch-leuker",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T16:07:43+00:00"
+        },
+        {
           "title": "Drie verdachten, waaronder 15-jarig meisje, aangehouden na diefstal sieraden",
           "summary": "De verdachten deden zich voor als nepagent, maar werden al snel bij de kraag gevat door echte agenten.",
           "link": "https://www.omroepzeeland.nl/nieuws/19071615/drie-verdachten-waaronder-15-jarig-meisje-aangehouden-na-diefstal-sieraden",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T16:00:24+00:00"
+        },
+        {
+          "title": "Goede voornemens in eigen huis: met deze tips bespaar je honderden euro's in het jaar",
+          "summary": "Honderden euro's in een jaar overhouden? Energie-expert Theo van der Sluijs helpt je op weg.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19070832/goede-voornemens-in-eigen-huis-met-deze-tips-bespaar-je-honderden-euros-in-het-jaar",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T15:02:48+00:00"
+        },
+        {
+          "title": "Orionis Walcheren ook getroffen door bankstoring, maar uitkeringen worden alsnog tijdig uitbetaald",
+          "summary": "Bij BNG is er sinds maandag sprake van een 'security-incident'. Daarom heeft de bank uit voorzorg bepaalde systemen offline gehaald.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071105/orionis-walcheren-ook-getroffen-door-bankstoring-maar-uitkeringen-worden-alsnog-tijdig-uitbetaald",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T13:39:35+00:00"
         },
         {
           "title": "Nieuwjaarsduik bij Westenschouwen gaat na twee jaar weer door; hier kun je nog meer de zee in op 1 januari",
@@ -135,34 +163,6 @@
           "link": "https://www.omroepzeeland.nl/sport/19071021/van-liere-en-zweistra-in-top-10-bij-jumping-mechelen",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T12:29:19+00:00"
-        },
-        {
-          "title": "Buurtbewoners rijden dronken bestuurder klem nadat deze tegen woning aanrijdt",
-          "summary": "De bestuurder is een 50-jarige man uit Sint-Annaland.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19070460/buurtbewoners-rijden-dronken-bestuurder-klem-nadat-deze-tegen-woning-aanrijdt",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T11:50:39+00:00"
-        },
-        {
-          "title": "Van 'cadeautje' tot 'schandalig': Zeeuwse raadsleden verdeeld over 142 miljoen euro aan opvanggeld",
-          "summary": "Teruggeven van het overgehouden geld is voor weinig raadsleden een optie.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19032972/van-cadeautje-tot-schandalig-zeeuwse-raadsleden-verdeeld-over-142-miljoen-euro-aan-opvanggeld",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T11:32:24+00:00"
-        },
-        {
-          "title": "Theo wil heft in eigen hand nemen en reizigers van spoor 2 bij station Middelburg afzetten en ophalen",
-          "summary": "Buurtbuschauffeurs willen reizigers helpen bij omleiding station Middelburg.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19069773/theo-wil-heft-in-eigen-hand-nemen-en-reizigers-van-spoor-2-bij-station-middelburg-afzetten-en-ophalen",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T10:25:55+00:00"
-        },
-        {
-          "title": "Van 'Tung Tung Sahur' tot TikTokmoeder: deze Zeeuwen werden afgelopen jaar beroemd op social media",
-          "summary": "Deze video's waren het populairst op onze socials.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19058754/van-tung-tung-sahur-tot-tiktokmoeder-deze-zeeuwen-werden-afgelopen-jaar-beroemd-op-social-media",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T07:28:16+00:00"
         }
       ]
     }
