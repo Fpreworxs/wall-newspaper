@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T17:08:21.400615+00:00",
-  "built_at_local": "2026-12-29T18:08:21.400615+01:00",
+  "built_at": "2026-12-29T18:10:57.091351+00:00",
+  "built_at_local": "2026-12-29T19:10:57.091351+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Deze sieraden heeft de brandweer in het water van Tholen opgedoken",
+          "summary": "Tijdens het vissen werd de kluis in het water opgemerkt",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071747/deze-sieraden-heeft-de-brandweer-in-het-water-van-tholen-opgedoken",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T17:46:04+00:00"
+        },
+        {
           "title": "Zaalvoetbal als alternatief voor afsteken van vuurwerk: 'Normaal zou ik al wel vuurwerk afsteken, maar ik vind dit toch leuker'",
           "summary": "Om dat te voorkomen proberen ze in Middelburg jongeren van de straat te houden door een zaalvoetbaltoernooi te organiseren.",
           "link": "https://www.omroepzeeland.nl/nieuws/19071054/zaalvoetbal-als-alternatief-voor-afsteken-van-vuurwerk-normaal-zou-ik-al-wel-vuurwerk-afsteken-maar-ik-vind-dit-toch-leuker",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19069773/theo-wil-heft-in-eigen-hand-nemen-en-reizigers-van-spoor-2-bij-station-middelburg-afzetten-en-ophalen",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T10:25:55+00:00"
-        },
-        {
-          "title": "Van 'Tung Tung Sahur' tot TikTokmoeder: deze Zeeuwen werden afgelopen jaar beroemd op social media",
-          "summary": "Deze video's waren het populairst op onze socials.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19058754/van-tung-tung-sahur-tot-tiktokmoeder-deze-zeeuwen-werden-afgelopen-jaar-beroemd-op-social-media",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T07:28:16+00:00"
         }
       ]
     }
