@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T16:09:57.296309+00:00",
-  "built_at_local": "2026-12-29T17:09:57.296309+01:00",
+  "built_at": "2026-12-29T17:08:21.400615+00:00",
+  "built_at_local": "2026-12-29T18:08:21.400615+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,34 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Zaalvoetbal als alternatief voor afsteken van vuurwerk: 'Normaal zou ik al wel vuurwerk afsteken, maar ik vind dit toch leuker'",
+          "summary": "Om dat te voorkomen proberen ze in Middelburg jongeren van de straat te houden door een zaalvoetbaltoernooi te organiseren.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071054/zaalvoetbal-als-alternatief-voor-afsteken-van-vuurwerk-normaal-zou-ik-al-wel-vuurwerk-afsteken-maar-ik-vind-dit-toch-leuker",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T16:07:43+00:00"
+        },
+        {
+          "title": "Drie verdachten, waaronder 15-jarig meisje, aangehouden na diefstal sieraden",
+          "summary": "De verdachten deden zich voor als nepagent, maar werden al snel bij de kraag gevat door echte agenten.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071615/drie-verdachten-waaronder-15-jarig-meisje-aangehouden-na-diefstal-sieraden",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T16:00:24+00:00"
+        },
+        {
+          "title": "Goede voornemens in eigen huis: met deze tips bespaar je honderden euro's in het jaar",
+          "summary": "Honderden euro's in een jaar overhouden? Energie-expert Theo van der Sluijs helpt je op weg.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19070832/goede-voornemens-in-eigen-huis-met-deze-tips-bespaar-je-honderden-euros-in-het-jaar",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T15:02:48+00:00"
+        },
+        {
+          "title": "Orionis Walcheren ook getroffen door bankstoring, maar uitkeringen worden alsnog tijdig uitbetaald",
+          "summary": "Bij BNG is er sinds maandag sprake van een 'security-incident'. Daarom heeft de bank uit voorzorg bepaalde systemen offline gehaald.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071105/orionis-walcheren-ook-getroffen-door-bankstoring-maar-uitkeringen-worden-alsnog-tijdig-uitbetaald",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T13:39:35+00:00"
+        },
+        {
           "title": "Nieuwjaarsduik bij Westenschouwen gaat na twee jaar weer door; hier kun je nog meer de zee in op 1 januari",
           "summary": "Het is ondertussen even geleden dat Zeeuwen de zee in konden springen op 1 januari, want het werd twee keer afgelast vanwege een te hoge windkracht.",
           "link": "https://www.omroepzeeland.nl/nieuws/19069785/nieuwjaarsduik-bij-westenschouwen-gaat-na-twee-jaar-weer-door-hier-kun-je-nog-meer-de-zee-in-op-1-januari",
@@ -135,34 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19058754/van-tung-tung-sahur-tot-tiktokmoeder-deze-zeeuwen-werden-afgelopen-jaar-beroemd-op-social-media",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T07:28:16+00:00"
-        },
-        {
-          "title": "Bijna veertig met lichtjes versierde paarden trekken door Veere: 'Het maakt mijn hart warm'",
-          "summary": "Bijna veertig verlichte paarden bezorgen de bewoners van Nieuw-Sandenburgh in Veere een lichtpuntje in de donkere dagen.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19069149/bijna-veertig-met-lichtjes-versierde-paarden-trekken-door-veere-het-maakt-mijn-hart-warm",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T05:28:59+00:00"
-        },
-        {
-          "title": "Goedemorgen! Snertloop, Winter Wonder Wandeling en onderzoek naar busverbinding station Middelburg",
-          "summary": "Dit is het nieuws van dinsdag 29 december",
-          "link": "https://www.omroepzeeland.nl/nieuws/19068798/goedemorgen-snertloop-winter-wonder-wandeling-en-onderzoek-naar-busverbinding-station-middelburg",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T05:04:15+00:00"
-        },
-        {
-          "title": "Definitieve streep door Indoor Soccertoernooi: 'Het was de nieuwjaarsreceptie van voetballend Zeeuws-Vlaanderen'",
-          "summary": "Het toernooi eindigt na 37 edities",
-          "link": "https://www.omroepzeeland.nl/nieuws/19067955/definitieve-streep-door-indoor-soccertoernooi-het-was-de-nieuwjaarsreceptie-van-voetballend-zeeuws-vlaanderen",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T18:34:18+00:00"
-        },
-        {
-          "title": "'Vijf jaar geleden had ik niet gedacht dat ik dit zou kunnen', in de garage van Leonard ontdekt iedereen zijn talent",
-          "summary": "Bij SAV in Goes draait het al tien jaar om glanzende auto's én het ontwikkelen van talent.",
-          "link": "https://www.omroepzeeland.nl/nieuws/18993138/vijf-jaar-geleden-had-ik-niet-gedacht-dat-ik-dit-zou-kunnen-in-de-garage-van-leonard-ontdekt-iedereen-zijn-talent",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T17:37:53+00:00"
         }
       ]
     }
