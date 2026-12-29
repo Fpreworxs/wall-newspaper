@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T06:14:59.228894+00:00",
-  "built_at_local": "2026-12-29T07:14:59.228894+01:00",
+  "built_at": "2026-12-29T07:09:48.384229+00:00",
+  "built_at_local": "2026-12-29T08:09:48.384229+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-28T10:00:00+00:00"
         },
         {
-          "title": "Dankzij Tesla FSD kwam de zelfrijdende auto in 2026 een stapje dichterbij",
-          "summary": "Tesla zette in 2026 een grote stap naar de zelfrijdende auto in Europa. Sinds april 2026 is Tesla FSD goedgekeurd in Nederland. Maar de concurrentie staat niet stil.",
-          "link": "https://tweakers.net/reviews/15578/dankzij-tesla-fsd-kwam-de-zelfrijdende-auto-in-2026-een-stapje-dichterbij.html",
+          "title": ".Adv - Hoe Huawei de LUNA2000-S1-thuisbatterij beveiligt én laat testen",
+          "summary": "De salderingsregeling stopt op 1 januari 2027. Voor huishoudens die daarom zonnestroom willen opslaan, is het ook van belang hoe een batterij reageert als een cel oververhit raakt.",
+          "link": "https://tweakers.net/plan/4960/hoe-huawei-de-luna2000-s1-thuisbatterij-beveiligt-en-laat-testen.html",
           "source": "Tweakers",
-          "published": "2026-12-29T05:00:00+00:00"
+          "published": "2026-12-29T07:00:00+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -94,6 +94,13 @@
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "In Nieuwdorp wordt traditiegetrouw een dobbelsteen op een kurk omgekegeld met een biljartbal",
+          "summary": "In Nieuwdorp spelen ze een combinatie van biljarten, dobbelen en kegelen: kurken",
+          "link": "https://www.omroepzeeland.nl/nieuws/19068474/in-nieuwdorp-wordt-traditiegetrouw-een-dobbelsteen-op-een-kurk-omgekegeld-met-een-biljartbal",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T06:21:02+00:00"
+        },
         {
           "title": "Bijna veertig met lichtjes versierde paarden trekken door Veere: 'Het maakt mijn hart warm'",
           "summary": "Bijna veertig verlichte paarden bezorgen de bewoners van Nieuw-Sandenburgh in Veere een lichtpuntje in de donkere dagen.",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19067208/familiebedrijf-coroos-paar-ton-extra-kwijt-door-waterbelasting",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T14:58:31+00:00"
-        },
-        {
-          "title": "Brandweer duikt sieraden op bij Tholen",
-          "summary": "Het is nog onbekend hoe de sieraden in het water zijn terechtgekomen.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19068450/brandweer-duikt-sieraden-op-bij-tholen",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T14:27:50+00:00"
         }
       ]
     }
