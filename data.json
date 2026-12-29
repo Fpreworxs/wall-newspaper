@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T15:08:38.312734+00:00",
-  "built_at_local": "2026-12-29T16:08:38.312734+01:00",
+  "built_at": "2026-12-29T16:09:57.296309+00:00",
+  "built_at_local": "2026-12-29T17:09:57.296309+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-29T10:00:00+00:00"
         },
         {
-          "title": "Liberty Global verkoopt aandelen in Belgisch glasvezelproject Wyre",
-          "summary": "Liberty Global heeft 56,8 procent van de aandelen in het Vlaamse glasvezelproject Wyre verkocht aan Ardian. Het moederbedrijf van Telenet en VodafoneZiggo ontvangt 711 miljoen euro van de Franse investeringsmaatschappij.",
-          "link": "https://tweakers.net/nieuws/255992/liberty-global-verkoopt-aandelen-in-belgisch-glasvezelproject-wyre.html",
+          "title": ".Geek - Modder laat Steam-client draaien op Nintendo Switch 2",
+          "summary": "Ontwikkelaar Marcus André heeft een onofficiële Steam-client voor de Nintendo Switch 2 uitgebracht. Daarmee kunnen gebruikers hun Steam-games lokaal op de console van Nintendo spelen. Het Steamgrator-project is onder een MIT-licentie verkrijgbaar op GitHub.",
+          "link": "https://tweakers.net/geek/256002/modder-laat-steam-client-draaien-op-nintendo-switch-2.html",
           "source": "Tweakers",
-          "published": "2026-12-29T14:32:07+00:00"
+          "published": "2026-12-29T16:01:13+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -137,13 +137,6 @@
           "published": "2026-12-29T07:28:16+00:00"
         },
         {
-          "title": "In Nieuwdorp wordt traditiegetrouw een dobbelsteen op een kurk omgekegeld met een biljartbal",
-          "summary": "In Nieuwdorp spelen ze een combinatie van biljarten, dobbelen en kegelen: kurken",
-          "link": "https://www.omroepzeeland.nl/nieuws/19068474/in-nieuwdorp-wordt-traditiegetrouw-een-dobbelsteen-op-een-kurk-omgekegeld-met-een-biljartbal",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T06:21:02+00:00"
-        },
-        {
           "title": "Bijna veertig met lichtjes versierde paarden trekken door Veere: 'Het maakt mijn hart warm'",
           "summary": "Bijna veertig verlichte paarden bezorgen de bewoners van Nieuw-Sandenburgh in Veere een lichtpuntje in de donkere dagen.",
           "link": "https://www.omroepzeeland.nl/nieuws/19069149/bijna-veertig-met-lichtjes-versierde-paarden-trekken-door-veere-het-maakt-mijn-hart-warm",
@@ -163,6 +156,13 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19067955/definitieve-streep-door-indoor-soccertoernooi-het-was-de-nieuwjaarsreceptie-van-voetballend-zeeuws-vlaanderen",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T18:34:18+00:00"
+        },
+        {
+          "title": "'Vijf jaar geleden had ik niet gedacht dat ik dit zou kunnen', in de garage van Leonard ontdekt iedereen zijn talent",
+          "summary": "Bij SAV in Goes draait het al tien jaar om glanzende auto's én het ontwikkelen van talent.",
+          "link": "https://www.omroepzeeland.nl/nieuws/18993138/vijf-jaar-geleden-had-ik-niet-gedacht-dat-ik-dit-zou-kunnen-in-de-garage-van-leonard-ontdekt-iedereen-zijn-talent",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-28T17:37:53+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 24,
-      "filtered": 16
+      "kept": 23,
+      "filtered": 17
     },
     {
       "section": "local",
