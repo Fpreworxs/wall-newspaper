@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T10:09:04.622601+00:00",
-  "built_at_local": "2026-12-29T11:09:04.622601+01:00",
+  "built_at": "2026-12-29T11:09:10.339706+00:00",
+  "built_at_local": "2026-12-29T12:09:10.339706+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-29T10:00:00+00:00"
         },
         {
-          "title": "Pas gestarte Nederlandse AI-zender TalkRadio stopt begin 2027 door geldgebrek",
-          "summary": "TalkRadio, de Nederlandse zender die sinds 1 oktober nieuws brengt met AI-stemmen, stopt begin 2027 alweer. Dat nieuws komt 24 uur per dag van het persbureau ANP. De organisatie zegt dat er op dit moment niet genoeg geld is om haar commerciële doelen te bereiken.",
-          "link": "https://tweakers.net/nieuws/255986/pas-gestarte-nederlandse-ai-zender-talkradio-stopt-begin-2027-door-geldgebrek.html",
+          "title": "'OpenAI werkt aan Spotify-speler in ChatGPT die volledige nummers afspeelt'",
+          "summary": "OpenAI lijkt te werken aan een Spotify-speler die volledige nummers kan afspelen in ChatGPT. Dat meldt de doorgaans betrouwbare apponderzoeker Nima Owji op X. Ook kunnen gebruikers naar verluidt nummers toevoegen aan of verwijderen uit hun favorieten via de chatbot.",
+          "link": "https://tweakers.net/nieuws/255988/openai-werkt-aan-spotify-speler-in-chatgpt-die-volledige-nummers-afspeelt.html",
           "source": "Tweakers",
-          "published": "2026-12-29T09:34:04+00:00"
+          "published": "2026-12-29T10:52:41+00:00"
         },
         {
           "title": "364. Measles. River chief. Kiwi. Digital twin.",
@@ -94,6 +94,13 @@
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "Theo wil heft in eigen hand nemen en reizigers van spoor 2 bij station Middelburg afzetten en ophalen",
+          "summary": "Buurtbuschauffeurs willen reizigers helpen bij omleiding station Middelburg.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19069773/theo-wil-heft-in-eigen-hand-nemen-en-reizigers-van-spoor-2-bij-station-middelburg-afzetten-en-ophalen",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T10:25:55+00:00"
+        },
         {
           "title": "Van 'Tung Tung Sahur' tot TikTokmoeder: deze Zeeuwen werden afgelopen jaar beroemd op social media",
           "summary": "Deze video's waren het populairst op onze socials.",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/zeeuwse-top-40/19045380/het-windorgel-fred-van-norden-bekboon-farid",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T17:14:06+00:00"
-        },
-        {
-          "title": "Bianca ziet bakspullen uit haar winkel terug bij Heel Holland Bakt",
-          "summary": "Deelname van Heather Thomaes aan Heel Holland Bakt wakkert de baklust aan. Dat merkt een kookwinkel in Oostburg.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19068777/bianca-ziet-bakspullen-uit-haar-winkel-terug-bij-heel-holland-bakt",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T16:59:10+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 21,
-      "filtered": 19
+      "kept": 22,
+      "filtered": 18
     },
     {
       "section": "local",
