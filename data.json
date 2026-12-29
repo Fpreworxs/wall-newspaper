@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T11:09:10.339706+00:00",
-  "built_at_local": "2026-12-29T12:09:10.339706+01:00",
+  "built_at": "2026-12-29T12:13:00.053341+00:00",
+  "built_at_local": "2026-12-29T13:13:00.053341+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -48,11 +48,11 @@
           "published": "2026-12-23T15:18:59+00:00"
         },
         {
-          "title": "Trump's attempts to prop up coal aren't working",
-          "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-          "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "title": "Film Technica: Our top picks for the best films of 2026",
+          "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+          "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
           "source": "Ars Technica",
-          "published": "2026-12-28T21:06:04+00:00"
+          "published": "2026-12-29T12:00:15+00:00"
         },
         {
           "title": "How will we know when we’ve found life beyond Earth?",
@@ -94,6 +94,20 @@
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "Buurtbewoners rijden dronken bestuurder klem nadat deze tegen woning aanrijdt",
+          "summary": "De bestuurder is een 50-jarige man uit Sint-Annaland.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19070460/buurtbewoners-rijden-dronken-bestuurder-klem-nadat-deze-tegen-woning-aanrijdt",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T11:50:39+00:00"
+        },
+        {
+          "title": "Van 'cadeautje' tot 'schandalig': Zeeuwse raadsleden verdeeld over 142 miljoen euro aan opvanggeld",
+          "summary": "Teruggeven van het overgehouden geld is voor weinig raadsleden een optie.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19032972/van-cadeautje-tot-schandalig-zeeuwse-raadsleden-verdeeld-over-142-miljoen-euro-aan-opvanggeld",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T11:32:24+00:00"
+        },
         {
           "title": "Theo wil heft in eigen hand nemen en reizigers van spoor 2 bij station Middelburg afzetten en ophalen",
           "summary": "Buurtbuschauffeurs willen reizigers helpen bij omleiding station Middelburg.",
@@ -149,20 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19067955/definitieve-streep-door-indoor-soccertoernooi-het-was-de-nieuwjaarsreceptie-van-voetballend-zeeuws-vlaanderen",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T18:34:18+00:00"
-        },
-        {
-          "title": "'Vijf jaar geleden had ik niet gedacht dat ik dit zou kunnen', in de garage van Leonard ontdekt iedereen zijn talent",
-          "summary": "Bij SAV in Goes draait het al tien jaar om glanzende auto's én het ontwikkelen van talent.",
-          "link": "https://www.omroepzeeland.nl/nieuws/18993138/vijf-jaar-geleden-had-ik-niet-gedacht-dat-ik-dit-zou-kunnen-in-de-garage-van-leonard-ontdekt-iedereen-zijn-talent",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T17:37:53+00:00"
-        },
-        {
-          "title": "Het Windorgel: Fred van Norden, Bekboon, Farid",
-          "summary": "Fred van Norden doet een dansje, Bekboon heeft een bloedend hart en Farid strijdt tegen kanker!",
-          "link": "https://www.omroepzeeland.nl/zeeuwse-top-40/19045380/het-windorgel-fred-van-norden-bekboon-farid",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T17:14:06+00:00"
         }
       ]
     }
