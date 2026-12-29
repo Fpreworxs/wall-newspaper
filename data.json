@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T18:10:57.091351+00:00",
-  "built_at_local": "2026-12-29T19:10:57.091351+01:00",
+  "built_at": "2026-12-29T19:07:40.231453+00:00",
+  "built_at_local": "2026-12-29T20:07:40.231453+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -13,11 +13,11 @@
           "published": "2026-12-13T10:27:30+00:00"
         },
         {
-          "title": "Why does England have green belts?",
-          "summary": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
-          "link": "https://www.worksinprogress.news/p/why-does-england-have-green-belts",
+          "title": "Ten favorites from 2026",
+          "summary": "Some of the Works in Progress essays I enjoyed the most this year: quicker buses, how Europe can grow, democracy’s next magic trick, and more.",
+          "link": "https://www.worksinprogress.news/p/ten-favorites-from-2026",
           "source": "Works in Progress",
-          "published": "2026-12-23T10:17:35+00:00"
+          "published": "2026-12-29T18:36:03+00:00"
         },
         {
           "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
@@ -48,11 +48,11 @@
           "published": "2026-12-23T15:18:59+00:00"
         },
         {
-          "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-          "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-          "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+          "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+          "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
           "source": "Ars Technica",
-          "published": "2026-12-29T13:00:18+00:00"
+          "published": "2026-12-29T18:10:01+00:00"
         },
         {
           "title": "How will we know when we’ve found life beyond Earth?",
@@ -76,11 +76,11 @@
           "published": "2026-12-03T04:12:15+00:00"
         },
         {
-          "title": "Bring back the boarding house",
-          "summary": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
-          "link": "https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american",
+          "title": "Why does England have green belts?",
+          "summary": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
+          "link": "https://www.worksinprogress.news/p/why-does-england-have-green-belts",
           "source": "Works in Progress",
-          "published": "2026-12-22T11:16:08+00:00"
+          "published": "2026-12-23T10:17:35+00:00"
         },
         {
           "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
@@ -95,18 +95,25 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Deze sieraden heeft de brandweer in het water van Tholen opgedoken",
-          "summary": "Tijdens het vissen werd de kluis in het water opgemerkt",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071747/deze-sieraden-heeft-de-brandweer-in-het-water-van-tholen-opgedoken",
+          "title": "Ook net over de grens geldt vuurwerkverbod: 'Vorige jaren was het altijd heftig'",
+          "summary": "Niet alleen in Nederland geldt een vuurwerkverbod. Ook in Belgische grensgemeenten mag je geen vuurwerk afsteken.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19060389/ook-net-over-de-grens-geldt-vuurwerkverbod-vorige-jaren-was-het-altijd-heftig",
           "source": "Omroep Zeeland",
-          "published": "2026-12-29T17:46:04+00:00"
+          "published": "2026-12-29T19:04:19+00:00"
         },
         {
-          "title": "Zaalvoetbal als alternatief voor afsteken van vuurwerk: 'Normaal zou ik al wel vuurwerk afsteken, maar ik vind dit toch leuker'",
-          "summary": "Om dat te voorkomen proberen ze in Middelburg jongeren van de straat te houden door een zaalvoetbaltoernooi te organiseren.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071054/zaalvoetbal-als-alternatief-voor-afsteken-van-vuurwerk-normaal-zou-ik-al-wel-vuurwerk-afsteken-maar-ik-vind-dit-toch-leuker",
+          "title": "Omroep Zeeland past radioprogrammering aan vanaf januari",
+          "summary": "Op doordeweekse dagen begint en eindigt 'Zeeland Komt Thuis' met Michiel Zwartepoorte een uur eerder.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19067193/omroep-zeeland-past-radioprogrammering-aan-vanaf-januari",
           "source": "Omroep Zeeland",
-          "published": "2026-12-29T16:07:43+00:00"
+          "published": "2026-12-29T18:27:44+00:00"
+        },
+        {
+          "title": "Plan voor eerste officiële natuurbegraafplaats van Zeeland: zeventig uitvaarten per jaar",
+          "summary": "In Oosterland zijn concrete plannen om een natuurbegraafplaats te creëren.",
+          "link": "https://www.omroepzeeland.nl/nieuws/18962070/plan-voor-eerste-officiele-natuurbegraafplaats-van-zeeland-zeventig-uitvaarten-per-jaar",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T17:30:57+00:00"
         },
         {
           "title": "Drie verdachten, waaronder 15-jarig meisje, aangehouden na diefstal sieraden",
@@ -114,20 +121,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19071615/drie-verdachten-waaronder-15-jarig-meisje-aangehouden-na-diefstal-sieraden",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T16:00:24+00:00"
-        },
-        {
-          "title": "Goede voornemens in eigen huis: met deze tips bespaar je honderden euro's in het jaar",
-          "summary": "Honderden euro's in een jaar overhouden? Energie-expert Theo van der Sluijs helpt je op weg.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19070832/goede-voornemens-in-eigen-huis-met-deze-tips-bespaar-je-honderden-euros-in-het-jaar",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T15:02:48+00:00"
-        },
-        {
-          "title": "Orionis Walcheren ook getroffen door bankstoring, maar uitkeringen worden alsnog tijdig uitbetaald",
-          "summary": "Bij BNG is er sinds maandag sprake van een 'security-incident'. Daarom heeft de bank uit voorzorg bepaalde systemen offline gehaald.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071105/orionis-walcheren-ook-getroffen-door-bankstoring-maar-uitkeringen-worden-alsnog-tijdig-uitbetaald",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T13:39:35+00:00"
         },
         {
           "title": "Nieuwjaarsduik bij Westenschouwen gaat na twee jaar weer door; hier kun je nog meer de zee in op 1 januari",
@@ -163,6 +156,13 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19069773/theo-wil-heft-in-eigen-hand-nemen-en-reizigers-van-spoor-2-bij-station-middelburg-afzetten-en-ophalen",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T10:25:55+00:00"
+        },
+        {
+          "title": "Van 'Tung Tung Sahur' tot TikTokmoeder: deze Zeeuwen werden afgelopen jaar beroemd op social media",
+          "summary": "Deze video's waren het populairst op onze socials.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19058754/van-tung-tung-sahur-tot-tiktokmoeder-deze-zeeuwen-werden-afgelopen-jaar-beroemd-op-social-media",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T07:28:16+00:00"
         }
       ]
     }
@@ -181,7 +181,7 @@
       "name": "Works in Progress",
       "url": "https://www.worksinprogress.news/feed",
       "status": "ok (20 items)",
-      "kept": 17,
+      "kept": 18,
       "filtered": 1
     },
     {
@@ -221,8 +221,8 @@
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "status": "ok (20 items)",
-      "kept": 19,
-      "filtered": 1
+      "kept": 20,
+      "filtered": 0
     },
     {
       "section": "tech",
