@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-29T05:13:10.534946+00:00",
-  "built_at_local": "2026-12-29T06:13:10.534946+01:00",
+  "built_at": "2026-12-29T06:14:59.228894+00:00",
+  "built_at_local": "2026-12-29T07:14:59.228894+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Bijna veertig met lichtjes versierde paarden trekken door Veere: 'Het maakt mijn hart warm'",
+          "summary": "Bijna veertig verlichte paarden bezorgen de bewoners van Nieuw-Sandenburgh in Veere een lichtpuntje in de donkere dagen.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19069149/bijna-veertig-met-lichtjes-versierde-paarden-trekken-door-veere-het-maakt-mijn-hart-warm",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T05:28:59+00:00"
+        },
+        {
           "title": "Goedemorgen! Snertloop, Winter Wonder Wandeling en onderzoek naar busverbinding station Middelburg",
           "summary": "Dit is het nieuws van dinsdag 29 december",
           "link": "https://www.omroepzeeland.nl/nieuws/19068798/goedemorgen-snertloop-winter-wonder-wandeling-en-onderzoek-naar-busverbinding-station-middelburg",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19068450/brandweer-duikt-sieraden-op-bij-tholen",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T14:27:50+00:00"
-        },
-        {
-          "title": "Trainerscarrousel: Corré stapt in bij VCK, Vermeirssen langer bij STEEN",
-          "summary": "Wie traint welke club volgend seizoen? Je leest het in dit artikel",
-          "link": "https://www.omroepzeeland.nl/sport/18718969/trainerscarrousel-corre-stapt-in-bij-vck-vermeirssen-langer-bij-steen",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T14:12:49+00:00"
         }
       ]
     }
