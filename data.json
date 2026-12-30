@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T11:08:01.503847+00:00",
-  "built_at_local": "2026-12-30T12:08:01.503847+01:00",
+  "built_at": "2026-12-30T12:12:49.060223+00:00",
+  "built_at_local": "2026-12-30T13:12:49.060223+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -48,11 +48,11 @@
           "published": "2026-12-23T15:18:59+00:00"
         },
         {
-          "title": "Politics overrules personal experience: partisanship and antidepressants",
-          "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-          "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+          "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
           "source": "Ars Technica",
-          "published": "2026-12-29T20:41:40+00:00"
+          "published": "2026-12-30T12:00:04+00:00"
         },
         {
           "title": "Job titles of the future: Neural implant trainer",
@@ -62,11 +62,11 @@
           "published": "2026-12-30T10:00:00+00:00"
         },
         {
-          "title": "NIBC sluit spaarplatform opnieuw af door 'aanhoudende cyberactiviteit'",
-          "summary": "Spaarbank NIBC heeft zijn spaarplatform opnieuw afgesloten voor gebruikers. Dat komt, net als eerder deze week, door 'aanhoudende cyberactiviteit'. Het is niet bekend wanneer het platform weer beschikbaar komt.",
-          "link": "https://tweakers.net/nieuws/256012/nibc-sluit-spaarplatform-opnieuw-af-door-aanhoudende-cyberactiviteit.html",
+          "title": ".Geek - Redactieblog: Help, ik heb een brandhaard van achthonderd gamemagazines",
+          "summary": "Games zelf verzamelen? Nee joh, gametijdschriften zijn veel toffer! Sinds 2010 verzamel ik ze, en inmiddels heb ik een (al zeg ik het zelf) behoorlijke brandhaard bij elkaar gesprokkeld. Voor veel mensen achterhaald en niets meer dan oud papier, maar een goudmijn als je gamegeschiedenis interessant vindt.",
+          "link": "https://tweakers.net/geek/255618/redactieblog-help-ik-heb-een-brandhaard-van-achthonderd-gamemagazines.html",
           "source": "Tweakers",
-          "published": "2026-12-30T10:13:45+00:00"
+          "published": "2026-12-30T12:00:00+00:00"
         },
         {
           "title": "Our top 20 stories of the year",
@@ -95,11 +95,32 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Seksueel misbruik maakte einde aan Renalds voetbaldroom: 'Ik dacht dat ik de enige was'",
+          "summary": "Oud-voetballer vertelt in videopodcastserie POV over zijn ervaringen met misbruik.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19034331/seksueel-misbruik-maakte-einde-aan-renalds-voetbaldroom-ik-dacht-dat-ik-de-enige-was",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T11:58:44+00:00"
+        },
+        {
+          "title": "Jan Paul van Hecke over zijn bijzondere jaar: WK, toptransfer én een tweeling",
+          "summary": "Jan Paul van Hecke blikt terug op een enerverend 2026, waarin hij een WK speelde, een toptransfer maakte en vader werd van een tweeling",
+          "link": "https://www.omroepzeeland.nl/nieuws/19053990/jan-paul-van-hecke-over-zijn-bijzondere-jaar-wk-toptransfer-en-een-tweeling",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T10:24:46+00:00"
+        },
+        {
           "title": "'Alles mag en alles kan': bij De Kaai maken kunstenaars al 30 jaar eigen kunst",
           "summary": "De documentaire De Kaai geeft een kijkje in de wereld van Outsider Art",
           "link": "https://www.omroepzeeland.nl/nieuws/19044519/alles-mag-en-alles-kan-bij-de-kaai-maken-kunstenaars-al-30-jaar-eigen-kunst",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T09:00:51+00:00"
+        },
+        {
+          "title": "Arieke maakte documentaire over de eieren van haar kippen die vol zitten met pfas: 'Niemand wilde ze nog eten'",
+          "summary": "De eieren van haar kippen zitten vol pfas: Arieke maakte er een documentaire over",
+          "link": "https://www.omroepzeeland.nl/nieuws/19041330/arieke-maakte-documentaire-over-de-eieren-van-haar-kippen-die-vol-zitten-met-pfas-niemand-wilde-ze-nog-eten",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T08:56:17+00:00"
         },
         {
           "title": "Hij bouwde in vier uur een noodzender en redde daarmee levens bij de Watersnoodramp: Peter Hossfeld (100) overleden",
@@ -114,6 +135,13 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19040985/undercoverexpert-sophie-naber-zaak-rond-btz-is-een-heel-belangrijke-zaak-voor-de-opsporing",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T05:37:17+00:00"
+        },
+        {
+          "title": "Goedemorgen! Carbidschieten, kampioenschap Slabberjan en open dag sterrenwacht",
+          "summary": "Dit is het nieuws van woensdag 30 december.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071069/goedemorgen-carbidschieten-kampioenschap-slabberjan-en-open-dag-sterrenwacht",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T05:04:59+00:00"
         },
         {
           "title": "Winter Wonder Wandeling krijgt dankzij jonge organisatoren een tweede leven",
@@ -135,34 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19067193/omroep-zeeland-past-radioprogrammering-aan-vanaf-januari",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T18:27:44+00:00"
-        },
-        {
-          "title": "Deze sieraden heeft de brandweer in het water van Tholen opgedoken",
-          "summary": "Tijdens het vissen werd de kluis in het water opgemerkt",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071747/deze-sieraden-heeft-de-brandweer-in-het-water-van-tholen-opgedoken",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T17:46:04+00:00"
-        },
-        {
-          "title": "Zaalvoetbal als alternatief voor afsteken van vuurwerk: 'Normaal zou ik al wel vuurwerk afsteken, maar ik vind dit toch leuker'",
-          "summary": "Om dat te voorkomen proberen ze in Middelburg jongeren van de straat te houden door een zaalvoetbaltoernooi te organiseren.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071054/zaalvoetbal-als-alternatief-voor-afsteken-van-vuurwerk-normaal-zou-ik-al-wel-vuurwerk-afsteken-maar-ik-vind-dit-toch-leuker",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T16:07:43+00:00"
-        },
-        {
-          "title": "Goede voornemens in eigen huis: met deze tips bespaar je honderden euro's in het jaar",
-          "summary": "Honderden euro's in een jaar overhouden? Energie-expert Theo van der Sluijs helpt je op weg.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19070832/goede-voornemens-in-eigen-huis-met-deze-tips-bespaar-je-honderden-euros-in-het-jaar",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T15:02:48+00:00"
-        },
-        {
-          "title": "Orionis Walcheren ook getroffen door bankstoring, maar uitkeringen worden alsnog tijdig uitbetaald",
-          "summary": "Bij BNG is er sinds maandag sprake van een 'security-incident'. Daarom heeft de bank uit voorzorg bepaalde systemen offline gehaald.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071105/orionis-walcheren-ook-getroffen-door-bankstoring-maar-uitkeringen-worden-alsnog-tijdig-uitbetaald",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T13:39:35+00:00"
         }
       ]
     }
