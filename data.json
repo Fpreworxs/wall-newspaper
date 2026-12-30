@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T15:08:22.149238+00:00",
-  "built_at_local": "2026-12-30T16:08:22.149238+01:00",
+  "built_at": "2026-12-30T16:09:42.172339+00:00",
+  "built_at_local": "2026-12-30T17:09:42.172339+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,20 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Penningmeester verduistert ruim 30.000 euro, maar betaalt alles terug",
+          "summary": "46-jarige vrouw was penningmeester bij Koewacht en stichting Cowcity.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073184/penningmeester-verduistert-ruim-30000-euro-maar-betaalt-alles-terug",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T15:38:29+00:00"
+        },
+        {
+          "title": "Asielopvang, kerncentrales en de bonnetjes van Martin Bos: dit was het politieke jaar in Zeeland",
+          "summary": "Politieke verslaggevers van Omroep Zeeland blikken terug op een bewogen politiek jaar in Zeeland.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073190/asielopvang-kerncentrales-en-de-bonnetjes-van-martin-bos-dit-was-het-politieke-jaar-in-zeeland",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T15:17:50+00:00"
+        },
+        {
           "title": "Meeste verkeersdoden in Zeeland sinds 2014, de helft was jonger dan dertig",
           "summary": "Het afgelopen jaar kwamen 24 mensen om in het verkeer in Zeeland, het hoogste aantal doden in twaalf jaar.",
           "link": "https://www.omroepzeeland.nl/nieuws/19070172/meeste-verkeersdoden-in-zeeland-sinds-2014-de-helft-was-jonger-dan-dertig",
@@ -149,20 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19072062/hij-bouwde-in-vier-uur-een-noodzender-en-redde-daarmee-levens-bij-de-watersnoodramp-peter-hossfeld-100-overleden",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T05:54:09+00:00"
-        },
-        {
-          "title": "Undercoverexpert Sophie Naber: 'Zaak rond BTZ is een heel belangrijke zaak voor de opsporing'",
-          "summary": "Tijdens het onderzoek werd ook een infiltrant ingezet.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19040985/undercoverexpert-sophie-naber-zaak-rond-btz-is-een-heel-belangrijke-zaak-voor-de-opsporing",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T05:37:17+00:00"
-        },
-        {
-          "title": "Goedemorgen! Carbidschieten, kampioenschap Slabberjan en open dag sterrenwacht",
-          "summary": "Dit is het nieuws van woensdag 30 december.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071069/goedemorgen-carbidschieten-kampioenschap-slabberjan-en-open-dag-sterrenwacht",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T05:04:59+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 22,
-      "filtered": 18
+      "kept": 21,
+      "filtered": 19
     },
     {
       "section": "local",
