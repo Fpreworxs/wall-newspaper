@@ -1,16 +1,16 @@
 {
-  "built_at": "2026-12-29T21:08:21.310578+00:00",
-  "built_at_local": "2026-12-29T22:08:21.310578+01:00",
+  "built_at": "2026-12-30T05:09:31.648966+00:00",
+  "built_at_local": "2026-12-30T06:09:31.648966+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
       "items": [
         {
-          "title": "Our top 20 stories of the year",
-          "summary": "As voted by our subscribers.",
-          "link": "https://substack.fixthenews.com/p/our-top-20-stories-of-the-year",
+          "title": "Handmade",
+          "summary": "AI had a huge year. The rest of the world did too.",
+          "link": "https://substack.fixthenews.com/p/handmade",
           "source": "Fix The News",
-          "published": "2026-12-13T10:27:30+00:00"
+          "published": "2026-12-30T03:51:48+00:00"
         },
         {
           "title": "My ten favorite Works in Progress essays from 2026",
@@ -62,18 +62,18 @@
           "published": "2026-12-29T10:00:00+00:00"
         },
         {
-          "title": ".Geek - Modder laat Steam-client draaien op Nintendo Switch 2",
-          "summary": "Ontwikkelaar Marcus André heeft een onofficiële Steam-client voor de Nintendo Switch 2 uitgebracht. Daarmee kunnen gebruikers hun Steam-games lokaal op de console van Nintendo spelen. Het Steamgrator-project is onder een MIT-licentie verkrijgbaar op GitHub.",
-          "link": "https://tweakers.net/geek/256002/modder-laat-steam-client-draaien-op-nintendo-switch-2.html",
+          "title": "AI verdrong pc-liefhebbers: 2026 werd het jaar van uitgestelde hardware-upgrades",
+          "summary": "2026 was een slecht jaar voor pc-liefhebbers. Hardware werden duurder en de pc werd verdrongen door datacenters. Daarbij maakte oude pc-hardware een comeback.",
+          "link": "https://tweakers.net/reviews/15722/ai-verdrong-pc-liefhebbers-2026-werd-het-jaar-van-uitgestelde-hardware-upgrades.html",
           "source": "Tweakers",
-          "published": "2026-12-29T16:01:13+00:00"
+          "published": "2026-12-30T05:00:00+00:00"
         },
         {
-          "title": "364. Measles. River chief. Kiwi. Digital twin.",
-          "summary": "We’re in a much better place now.",
-          "link": "https://substack.fixthenews.com/p/364-measles-river-chief-kiwi-digital",
+          "title": "Our top 20 stories of the year",
+          "summary": "As voted by our subscribers.",
+          "link": "https://substack.fixthenews.com/p/our-top-20-stories-of-the-year",
           "source": "Fix The News",
-          "published": "2026-12-03T04:12:15+00:00"
+          "published": "2026-12-13T10:27:30+00:00"
         },
         {
           "title": "Why does England have green belts?",
@@ -173,7 +173,7 @@
       "name": "Fix The News",
       "url": "https://www.fixthenews.com/feed",
       "status": "ok (20 items)",
-      "kept": 4,
+      "kept": 5,
       "filtered": 2
     },
     {
