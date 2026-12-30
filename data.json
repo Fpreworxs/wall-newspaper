@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T07:09:31.591585+00:00",
-  "built_at_local": "2026-12-30T08:09:31.591585+01:00",
+  "built_at": "2026-12-30T08:11:33.934470+00:00",
+  "built_at_local": "2026-12-30T09:11:33.934470+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-29T10:00:00+00:00"
         },
         {
-          "title": "AI verdrong pc-liefhebbers: 2026 werd het jaar van uitgestelde hardware-upgrades",
-          "summary": "2026 was een slecht jaar voor pc-liefhebbers. Hardware werden duurder en de pc werd verdrongen door datacenters. Daarbij maakte oude pc-hardware een comeback.",
-          "link": "https://tweakers.net/reviews/15722/ai-verdrong-pc-liefhebbers-2026-werd-het-jaar-van-uitgestelde-hardware-upgrades.html",
+          "title": "Google stopt na anderhalf jaar met AI-fotohulp Camera Coach op Pixel-telefoons",
+          "summary": "Google stopt op 31 januari 2027 met Camera Coach, een AI-functie in de camera-app van recente Pixel-telefoons die gebruikers helpt bij het maken van een foto. De functie, die Gemini gebruikt om onder meer compositie en belichting voor te stellen, verdwijnt na anderhalf jaar omdat hij volgens Google weinig werd gebruikt.",
+          "link": "https://tweakers.net/nieuws/256004/google-stopt-na-anderhalf-jaar-met-ai-fotohulp-camera-coach-op-pixel-telefoons.html",
           "source": "Tweakers",
-          "published": "2026-12-30T05:00:00+00:00"
+          "published": "2026-12-30T07:29:19+00:00"
         },
         {
           "title": "Our top 20 stories of the year",
@@ -96,7 +96,7 @@
       "items": [
         {
           "title": "Man achter noodzender die levens redde tijdens Watersnoodramp, Peter Hossfeld (100), overleden",
-          "summary": "Peter Hossfeld (100) overleden",
+          "summary": "Rotterdammer bouwde in vier uur noodzender tijdens rampnacht.",
           "link": "https://www.omroepzeeland.nl/nieuws/19072062/man-achter-noodzender-die-levens-redde-tijdens-watersnoodramp-peter-hossfeld-100-overleden",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T05:54:09+00:00"
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 23,
-      "filtered": 17
+      "kept": 22,
+      "filtered": 18
     },
     {
       "section": "local",
