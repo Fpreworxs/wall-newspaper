@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T14:09:38.501008+00:00",
-  "built_at_local": "2026-12-30T15:09:38.501008+01:00",
+  "built_at": "2026-12-30T15:08:22.149238+00:00",
+  "built_at_local": "2026-12-30T16:08:22.149238+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-30T10:00:00+00:00"
         },
         {
-          "title": "Wooting werkt aan 100-procenttoetsenbord, opvolger van Two HE verschijnt in 2027",
-          "summary": "Het Nederlandse Wooting werkt aan een nieuw 100-procenttoetsenbord. Dat wordt een opvolger van de Two HE uit 2021. Veel details over het toetsenbord zijn nog niet bekend, maar waarschijnlijk krijgt het nieuwe model magnetische Lekker-switches die ook in het eerdere model zaten.",
-          "link": "https://tweakers.net/nieuws/256020/wooting-werkt-aan-100-procenttoetsenbord-opvolger-van-two-he-verschijnt-in-2027.html",
+          "title": ".Geek - Onderzoeker vindt verloren gewaande broncode van beruchte Morris-worm uit 1988",
+          "summary": "Een onderzoeker zegt dat hij de originele broncode van de befaamde Morris-worm heeft achterhaald. De Morris-worm wordt gezien als een van de eerste wormen op het internet. In 1988 legde de zelfreplicerende worm een groot deel van het toenmalige internet plat. Ondanks die legendarische status was de oorspronkelijke broncode in de loop der tijd verlorengegaan. Tot nu.",
+          "link": "https://tweakers.net/geek/256022/onderzoeker-vindt-verloren-gewaande-broncode-van-beruchte-morris-worm-uit-1988.html",
           "source": "Tweakers",
-          "published": "2026-12-30T13:39:19+00:00"
+          "published": "2026-12-30T14:21:03+00:00"
         },
         {
           "title": "Our top 20 stories of the year",
@@ -94,6 +94,13 @@
     "local": {
       "title": "Zeeland",
       "items": [
+        {
+          "title": "Meeste verkeersdoden in Zeeland sinds 2014, de helft was jonger dan dertig",
+          "summary": "Het afgelopen jaar kwamen 24 mensen om in het verkeer in Zeeland, het hoogste aantal doden in twaalf jaar.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19070172/meeste-verkeersdoden-in-zeeland-sinds-2014-de-helft-was-jonger-dan-dertig",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T14:26:15+00:00"
+        },
         {
           "title": "Raad van State zet streep door beroep actiegroep; uitbreiding Landal kan doorgaan",
           "summary": "Beroep niet ontvankelijk verklaard.",
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19071069/goedemorgen-carbidschieten-kampioenschap-slabberjan-en-open-dag-sterrenwacht",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T05:04:59+00:00"
-        },
-        {
-          "title": "Winter Wonder Wandeling krijgt dankzij jonge organisatoren een tweede leven",
-          "summary": "Dankzij een nieuwe generatie organisatoren straalt Nieuwvliet ook dit jaar tijdens de Winter Wonder Wandeling.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071936/winter-wonder-wandeling-krijgt-dankzij-jonge-organisatoren-een-tweede-leven",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T20:17:35+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 21,
-      "filtered": 19
+      "kept": 22,
+      "filtered": 18
     },
     {
       "section": "local",
