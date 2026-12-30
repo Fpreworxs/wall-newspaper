@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T10:09:04.623362+00:00",
-  "built_at_local": "2026-12-30T11:09:04.623362+01:00",
+  "built_at": "2026-12-30T11:08:01.503847+00:00",
+  "built_at_local": "2026-12-30T12:08:01.503847+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-30T10:00:00+00:00"
         },
         {
-          "title": "Bug in AirPods Pro 3-firmware laat opslag van iPhones soms snel vollopen",
-          "summary": "Er lijkt een bug in de firmware van Apples AirPods Pro 3 te zitten waardoor de opslag van sommige iPhones snel volloopt. De AirPods halen constant nieuwe versies van de firmware binnen, maar oude worden daarbij niet snel genoeg verwijderd. Onder andere op Reddit zeggen gebruikers gigabytes per uur aan data binnen te halen, al lijkt het probleem per persoon en apparaat te verschillen.",
-          "link": "https://tweakers.net/nieuws/256010/bug-in-airpods-pro-3-firmware-laat-opslag-van-iphones-soms-snel-vollopen.html",
+          "title": "NIBC sluit spaarplatform opnieuw af door 'aanhoudende cyberactiviteit'",
+          "summary": "Spaarbank NIBC heeft zijn spaarplatform opnieuw afgesloten voor gebruikers. Dat komt, net als eerder deze week, door 'aanhoudende cyberactiviteit'. Het is niet bekend wanneer het platform weer beschikbaar komt.",
+          "link": "https://tweakers.net/nieuws/256012/nibc-sluit-spaarplatform-opnieuw-af-door-aanhoudende-cyberactiviteit.html",
           "source": "Tweakers",
-          "published": "2026-12-30T09:51:42+00:00"
+          "published": "2026-12-30T10:13:45+00:00"
         },
         {
           "title": "Our top 20 stories of the year",
@@ -102,13 +102,6 @@
           "published": "2026-12-30T09:00:51+00:00"
         },
         {
-          "title": "Arieke maakte documentaire over de eieren van haar kippen die vol zitten met pfas: 'Niemand wilde ze nog eten'",
-          "summary": "De eieren van haar kippen zitten vol pfas: Arieke maakte er een documentaire over",
-          "link": "https://www.omroepzeeland.nl/nieuws/19041330/arieke-maakte-documentaire-over-de-eieren-van-haar-kippen-die-vol-zitten-met-pfas-niemand-wilde-ze-nog-eten",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T08:56:17+00:00"
-        },
-        {
           "title": "Hij bouwde in vier uur een noodzender en redde daarmee levens bij de Watersnoodramp: Peter Hossfeld (100) overleden",
           "summary": "Rotterdammer bouwde in vier uur noodzender tijdens rampnacht.",
           "link": "https://www.omroepzeeland.nl/nieuws/19072062/hij-bouwde-in-vier-uur-een-noodzender-en-redde-daarmee-levens-bij-de-watersnoodramp-peter-hossfeld-100-overleden",
@@ -121,13 +114,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19040985/undercoverexpert-sophie-naber-zaak-rond-btz-is-een-heel-belangrijke-zaak-voor-de-opsporing",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T05:37:17+00:00"
-        },
-        {
-          "title": "Goedemorgen! Carbidschieten, kampioenschap Slabberjan en open dag sterrenwacht",
-          "summary": "Dit is het nieuws van woensdag 30 december.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071069/goedemorgen-carbidschieten-kampioenschap-slabberjan-en-open-dag-sterrenwacht",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T05:04:59+00:00"
         },
         {
           "title": "Winter Wonder Wandeling krijgt dankzij jonge organisatoren een tweede leven",
@@ -158,11 +144,25 @@
           "published": "2026-12-29T17:46:04+00:00"
         },
         {
-          "title": "Plan voor eerste officiële natuurbegraafplaats van Zeeland: zeventig uitvaarten per jaar",
-          "summary": "In Oosterland zijn concrete plannen om een natuurbegraafplaats te creëren.",
-          "link": "https://www.omroepzeeland.nl/nieuws/18962070/plan-voor-eerste-officiele-natuurbegraafplaats-van-zeeland-zeventig-uitvaarten-per-jaar",
+          "title": "Zaalvoetbal als alternatief voor afsteken van vuurwerk: 'Normaal zou ik al wel vuurwerk afsteken, maar ik vind dit toch leuker'",
+          "summary": "Om dat te voorkomen proberen ze in Middelburg jongeren van de straat te houden door een zaalvoetbaltoernooi te organiseren.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071054/zaalvoetbal-als-alternatief-voor-afsteken-van-vuurwerk-normaal-zou-ik-al-wel-vuurwerk-afsteken-maar-ik-vind-dit-toch-leuker",
           "source": "Omroep Zeeland",
-          "published": "2026-12-29T17:30:57+00:00"
+          "published": "2026-12-29T16:07:43+00:00"
+        },
+        {
+          "title": "Goede voornemens in eigen huis: met deze tips bespaar je honderden euro's in het jaar",
+          "summary": "Honderden euro's in een jaar overhouden? Energie-expert Theo van der Sluijs helpt je op weg.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19070832/goede-voornemens-in-eigen-huis-met-deze-tips-bespaar-je-honderden-euros-in-het-jaar",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T15:02:48+00:00"
+        },
+        {
+          "title": "Orionis Walcheren ook getroffen door bankstoring, maar uitkeringen worden alsnog tijdig uitbetaald",
+          "summary": "Bij BNG is er sinds maandag sprake van een 'security-incident'. Daarom heeft de bank uit voorzorg bepaalde systemen offline gehaald.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071105/orionis-walcheren-ook-getroffen-door-bankstoring-maar-uitkeringen-worden-alsnog-tijdig-uitbetaald",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T13:39:35+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 21,
-      "filtered": 19
+      "kept": 22,
+      "filtered": 18
     },
     {
       "section": "local",
