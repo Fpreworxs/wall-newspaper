@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T16:09:42.172339+00:00",
-  "built_at_local": "2026-12-30T17:09:42.172339+01:00",
+  "built_at": "2026-12-30T17:08:05.479395+00:00",
+  "built_at_local": "2026-12-30T18:08:05.479395+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,20 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Dolfijn aangespoeld op het strand bij Westkapelle",
+          "summary": "De dolfijn spoelde vanmiddag dood aan op het strand.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19074174/dolfijn-aangespoeld-op-het-strand-bij-westkapelle",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T16:31:56+00:00"
+        },
+        {
+          "title": "Een culturele plek laagdrempelig maken? 'Een keuken en een tuin, dat is het geheim'",
+          "summary": "Zo'n vijftien kunstenaars werken aan hun projecten in de culturele broedplaats die vorig jaar open ging.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19053543/een-culturele-plek-laagdrempelig-maken-een-keuken-en-een-tuin-dat-is-het-geheim",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T16:18:30+00:00"
+        },
+        {
           "title": "Penningmeester verduistert ruim 30.000 euro, maar betaalt alles terug",
           "summary": "46-jarige vrouw was penningmeester bij Koewacht en stichting Cowcity.",
           "link": "https://www.omroepzeeland.nl/nieuws/19073184/penningmeester-verduistert-ruim-30000-euro-maar-betaalt-alles-terug",
@@ -149,20 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19044519/alles-mag-en-alles-kan-bij-de-kaai-maken-kunstenaars-al-30-jaar-eigen-kunst",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T09:00:51+00:00"
-        },
-        {
-          "title": "Arieke maakte documentaire over de eieren van haar kippen die vol zitten met pfas: 'Niemand wilde ze nog eten'",
-          "summary": "De eieren van haar kippen zitten vol pfas: Arieke maakte er een documentaire over",
-          "link": "https://www.omroepzeeland.nl/nieuws/19041330/arieke-maakte-documentaire-over-de-eieren-van-haar-kippen-die-vol-zitten-met-pfas-niemand-wilde-ze-nog-eten",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T08:56:17+00:00"
-        },
-        {
-          "title": "Hij bouwde in vier uur een noodzender en redde daarmee levens bij de Watersnoodramp: Peter Hossfeld (100) overleden",
-          "summary": "Rotterdammer bouwde in vier uur noodzender tijdens rampnacht.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19072062/hij-bouwde-in-vier-uur-een-noodzender-en-redde-daarmee-levens-bij-de-watersnoodramp-peter-hossfeld-100-overleden",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T05:54:09+00:00"
         }
       ]
     }
