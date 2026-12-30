@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T09:09:54.622084+00:00",
-  "built_at_local": "2026-12-30T10:09:54.622084+01:00",
+  "built_at": "2026-12-30T10:09:04.623362+00:00",
+  "built_at_local": "2026-12-30T11:09:04.623362+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -55,18 +55,18 @@
           "published": "2026-12-29T20:41:40+00:00"
         },
         {
-          "title": "How will we know when we’ve found life beyond Earth?",
-          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can",
-          "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "title": "Job titles of the future: Neural implant trainer",
+          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+          "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
           "source": "MIT Technology Review",
-          "published": "2026-12-29T10:00:00+00:00"
+          "published": "2026-12-30T10:00:00+00:00"
         },
         {
-          "title": "Almelo laat Copilot bijstand bepalen: man krijgt één bord, vork, mes en lepel",
-          "summary": "De gemeente Almelo heeft van de rechter een tik op de vingers gekregen omdat ze een AI-model gebruikte en een burger een veel te lage uitkering toekende. De inwoner vroeg om bijzondere bijstand en kreeg geld voor slechts één bord, één vork, één mes en één lepel. Volgens de rechtbank had de gemeente met een persoonlijk gesprek direct kunnen inzien dat dat onvoldoende was, maar de gemeente koos ervoor Copilot te gebruiken.",
-          "link": "https://tweakers.net/nieuws/256006/almelo-laat-copilot-bijstand-bepalen-man-krijgt-een-bord-vork-mes-en-lepel.html",
+          "title": "Bug in AirPods Pro 3-firmware laat opslag van iPhones soms snel vollopen",
+          "summary": "Er lijkt een bug in de firmware van Apples AirPods Pro 3 te zitten waardoor de opslag van sommige iPhones snel volloopt. De AirPods halen constant nieuwe versies van de firmware binnen, maar oude worden daarbij niet snel genoeg verwijderd. Onder andere op Reddit zeggen gebruikers gigabytes per uur aan data binnen te halen, al lijkt het probleem per persoon en apparaat te verschillen.",
+          "link": "https://tweakers.net/nieuws/256010/bug-in-airpods-pro-3-firmware-laat-opslag-van-iphones-soms-snel-vollopen.html",
           "source": "Tweakers",
-          "published": "2026-12-30T08:30:49+00:00"
+          "published": "2026-12-30T09:51:42+00:00"
         },
         {
           "title": "Our top 20 stories of the year",
@@ -95,6 +95,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "'Alles mag en alles kan': bij De Kaai maken kunstenaars al 30 jaar eigen kunst",
+          "summary": "De documentaire De Kaai geeft een kijkje in de wereld van Outsider Art",
+          "link": "https://www.omroepzeeland.nl/nieuws/19044519/alles-mag-en-alles-kan-bij-de-kaai-maken-kunstenaars-al-30-jaar-eigen-kunst",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T09:00:51+00:00"
+        },
+        {
           "title": "Arieke maakte documentaire over de eieren van haar kippen die vol zitten met pfas: 'Niemand wilde ze nog eten'",
           "summary": "De eieren van haar kippen zitten vol pfas: Arieke maakte er een documentaire over",
           "link": "https://www.omroepzeeland.nl/nieuws/19041330/arieke-maakte-documentaire-over-de-eieren-van-haar-kippen-die-vol-zitten-met-pfas-niemand-wilde-ze-nog-eten",
@@ -109,11 +116,32 @@
           "published": "2026-12-30T05:54:09+00:00"
         },
         {
+          "title": "Undercoverexpert Sophie Naber: 'Zaak rond BTZ is een heel belangrijke zaak voor de opsporing'",
+          "summary": "Tijdens het onderzoek werd ook een infiltrant ingezet.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19040985/undercoverexpert-sophie-naber-zaak-rond-btz-is-een-heel-belangrijke-zaak-voor-de-opsporing",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T05:37:17+00:00"
+        },
+        {
           "title": "Goedemorgen! Carbidschieten, kampioenschap Slabberjan en open dag sterrenwacht",
           "summary": "Dit is het nieuws van woensdag 30 december.",
           "link": "https://www.omroepzeeland.nl/nieuws/19071069/goedemorgen-carbidschieten-kampioenschap-slabberjan-en-open-dag-sterrenwacht",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T05:04:59+00:00"
+        },
+        {
+          "title": "Winter Wonder Wandeling krijgt dankzij jonge organisatoren een tweede leven",
+          "summary": "Dankzij een nieuwe generatie organisatoren straalt Nieuwvliet ook dit jaar tijdens de Winter Wonder Wandeling.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071936/winter-wonder-wandeling-krijgt-dankzij-jonge-organisatoren-een-tweede-leven",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T20:17:35+00:00"
+        },
+        {
+          "title": "Wie denkt slim te zijn om vuurwerk net over de grens af te steken, riskeert een boete",
+          "summary": "Niet alleen in Nederland geldt een vuurwerkverbod. Ook in Belgische grensgemeenten mag je geen vuurwerk afsteken.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19060389/wie-denkt-slim-te-zijn-om-vuurwerk-net-over-de-grens-af-te-steken-riskeert-een-boete",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-29T19:04:19+00:00"
         },
         {
           "title": "Omroep Zeeland past radioprogrammering aan vanaf januari",
@@ -135,34 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/18962070/plan-voor-eerste-officiele-natuurbegraafplaats-van-zeeland-zeventig-uitvaarten-per-jaar",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T17:30:57+00:00"
-        },
-        {
-          "title": "Zaalvoetbal als alternatief voor afsteken van vuurwerk: 'Normaal zou ik al wel vuurwerk afsteken, maar ik vind dit toch leuker'",
-          "summary": "Om dat te voorkomen proberen ze in Middelburg jongeren van de straat te houden door een zaalvoetbaltoernooi te organiseren.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071054/zaalvoetbal-als-alternatief-voor-afsteken-van-vuurwerk-normaal-zou-ik-al-wel-vuurwerk-afsteken-maar-ik-vind-dit-toch-leuker",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T16:07:43+00:00"
-        },
-        {
-          "title": "Drie verdachten, waaronder 15-jarig meisje, aangehouden na diefstal sieraden",
-          "summary": "De verdachten deden zich voor als nepagent, maar werden al snel bij de kraag gevat door echte agenten.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071615/drie-verdachten-waaronder-15-jarig-meisje-aangehouden-na-diefstal-sieraden",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T16:00:24+00:00"
-        },
-        {
-          "title": "Goede voornemens in eigen huis: met deze tips bespaar je honderden euro's in het jaar",
-          "summary": "Honderden euro's in een jaar overhouden? Energie-expert Theo van der Sluijs helpt je op weg.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19070832/goede-voornemens-in-eigen-huis-met-deze-tips-bespaar-je-honderden-euros-in-het-jaar",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T15:02:48+00:00"
-        },
-        {
-          "title": "Orionis Walcheren ook getroffen door bankstoring, maar uitkeringen worden alsnog tijdig uitbetaald",
-          "summary": "Bij BNG is er sinds maandag sprake van een 'security-incident'. Daarom heeft de bank uit voorzorg bepaalde systemen offline gehaald.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071105/orionis-walcheren-ook-getroffen-door-bankstoring-maar-uitkeringen-worden-alsnog-tijdig-uitbetaald",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T13:39:35+00:00"
         }
       ]
     }
@@ -229,16 +229,16 @@
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/feed/",
       "status": "ok (10 items)",
-      "kept": 7,
-      "filtered": 3
+      "kept": 10,
+      "filtered": 0
     },
     {
       "section": "tech",
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 22,
-      "filtered": 18
+      "kept": 21,
+      "filtered": 19
     },
     {
       "section": "local",
