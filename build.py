@@ -546,12 +546,60 @@ def parse_detailed_feed(data, feed):
             excerpt = article_excerpt(it.get("_full", ""))
             description = it.get("summary", "")
             it["match_text"] = it["title"] + " " + description
+            it["_body_match"] = (it.get("_full") or "")[:6000]
             if excerpt and (len(excerpt) > len(description) or not description):
                 it["summary"] = excerpt
             it["video"] = False
         it.pop("_media_description", None)
         out.append(it)
     return out
+
+
+
+def parse_spacex_updates(raw):
+    """SpaceX website updates API: static article text in contentBlocks."""
+    data = json.loads(raw.decode("utf-8", "replace"))
+    items = []
+    if not isinstance(data, list):
+        return items
+    for u in data:
+        if not isinstance(u, dict):
+            continue
+        title = re.sub(r"\s+", " ", str(u.get("title") or "")).strip()
+        uid = str(u.get("updateId") or "").strip()
+        if not title or not uid:
+            continue
+        parts = []
+        for b in u.get("contentBlocks") or []:
+            if not isinstance(b, dict):
+                continue
+            if b.get("heading"):
+                parts.append(str(b["heading"]))
+            if b.get("paragraph"):
+                parts.append(str(b["paragraph"]))
+            for li in b.get("listItems") or []:
+                if isinstance(li, str):
+                    parts.append(li)
+                elif isinstance(li, dict):
+                    parts.append(" ".join(str(v) for v in li.values() if isinstance(v, str)))
+        full = "\n".join(parts)
+        text = clean_text(full)
+        date = None
+        if u.get("date"):
+            try:
+                date = dt.datetime.fromisoformat(str(u["date"])).replace(tzinfo=dt.timezone.utc)
+            except ValueError:
+                date = parse_date(str(u["date"]))
+        items.append({
+            "title": title,
+            "summary": text[:1200],
+            "link": "https://www.spacex.com/updates/" + uid,
+            "date": date,
+            "_full": full,
+            "video": False,
+            "match_text": title + " " + text[:2000],
+        })
+    return items
 
 
 def collect(section, cfg, now, offline, seen, report):
@@ -568,7 +616,10 @@ def collect(section, cfg, now, offline, seen, report):
                     raw = f.read()
             else:
                 raw = fetch(url)
-            items = parse_detailed_feed(raw, feed) if section.get("detailed") else parse_feed(raw)
+            if feed.get("type") == "spacex-updates":
+                items = parse_spacex_updates(raw)
+            else:
+                items = parse_detailed_feed(raw, feed) if section.get("detailed") else parse_feed(raw)
             status = f"ok ({len(items)} items)"
         except Exception as e:
             items = []
@@ -599,6 +650,8 @@ def collect(section, cfg, now, offline, seen, report):
                 pattern = r"(?<!\w)(?:" + "|".join(re.escape(k) for k in keywords) + r")(?!\w)"
                 text = it.get("match_text", it["title"] + " " + it.get("summary", ""))
                 matched = bool(re.search(pattern, text, re.I))
+                if not matched and feed.get("match_body") and re.search(pattern, it.get("_body_match") or "", re.I):
+                    matched = True
                 related = section.get("related_keywords", [])
                 if not matched and related:
                     related_pattern = r"(?<!\w)(?:" + "|".join(re.escape(k) for k in related) + r")(?!\w)"
@@ -635,7 +688,10 @@ def collect(section, cfg, now, offline, seen, report):
             merged.insert(0, favourite)
         chosen = []
         for it in merged:
-            if any(duplicate_story(it, old) for old in chosen):
+            dup = next((old for old in chosen if duplicate_story(it, old)), None)
+            if dup is not None:
+                if section.get("id") == "starship" and starship_detail_score(it) > starship_detail_score(dup) + 1:
+                    chosen[chosen.index(dup)] = it
                 continue
             chosen.append(it)
             seen.append(norm_title(it["title"]))
@@ -957,7 +1013,7 @@ JS = r"""
 
 
 def render_news_item(it, now):
-    meta = ("VIDEO · " if it.get("video") else "") + esc(it["source"])
+    meta = esc(it["source"])
     if it.get("kind") == "local" and it.get("local_label"):
         meta += " · " + esc(it["local_label"])
     age = age_label(it["date"], now)
@@ -973,6 +1029,38 @@ LOCAL_SKIP = re.compile(
     r"\b(bewolkt|zonnigste|weercijfers)\b|schoolvakanties|dit zijn de data|uitjes|overnachten",
     re.I)
 WALCHEREN = re.compile(r"\b(walcheren|walcherse|vlissingen|veere|westkapelle|domburg|oostkapelle|zoutelande|koudekerke|souburg|arnemuiden|nieuw- en sint joosland)\b", re.I)
+
+
+DETAIL_TITLE = re.compile(
+    r"\b(flight\s*\d+|flight test|double catch|catch|static fire|tanking|pad \d|booster\s*\d+|ship\s*\d+|starbase|roundup|report|testing|test campaign|vehicle)\b",
+    re.I)
+WEAK_TITLE = re.compile(
+    r"\b(opinion|prediction|predictions|how to watch|launch preview|victory for nasa|what has spacex become|best spaceflight photos|roadmap)\b|\?",
+    re.I)
+
+
+def starship_detail_score(it):
+    """Prefer detailed flight reports and vehicle-status articles over opinion or previews."""
+    title = it.get("title") or ""
+    full = "\n".join(html_to_paragraphs(it.get("_full", "") or ""))
+    length = len(full) if full else len(it.get("summary") or "")
+    score = min(length, 30000) / 1000.0
+    if DETAIL_TITLE.search(title):
+        score += 8
+    if WEAK_TITLE.search(title):
+        score -= 12
+    if re.search(r"launch preview", title, re.I):
+        score -= 10
+    if (it.get("source") or "") == "NASASpaceflight" and length >= 8000:
+        score += 4
+    if (it.get("source") or "") == "SpaceX" and length >= 2000:
+        score += 3
+    # Mild recency: newer detailed pieces edge out older ones of similar depth.
+    if it.get("date"):
+        age_days = max(0.0, (dt.datetime.now(dt.timezone.utc) - it["date"]).total_seconds() / 86400)
+        score -= min(age_days, 21) * 0.45
+    return score
+
 
 def pick_local(items, now_utc):
     epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
@@ -1002,11 +1090,7 @@ def pick_news(sections, cfg=None, now_utc=None):
     now_utc = now_utc or dt.datetime.now(dt.timezone.utc)
     epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
     starship = sorted(sections.get("starship", {}).get("items", []),
-                      key=lambda i: i["date"] or epoch, reverse=True)
-    favourite = next((it for it in starship if it.get("priority")), None)
-    if favourite is not None:
-        starship.remove(favourite)
-        starship.insert(0, favourite)
+                      key=lambda i: (starship_detail_score(i), i["date"] or epoch), reverse=True)
     tech = sorted(sections.get("tech", {}).get("items", []),
                   key=lambda i: i["date"] or epoch, reverse=True)
     picked = []
@@ -1027,7 +1111,15 @@ def pick_news(sections, cfg=None, now_utc=None):
     local = pick_local(sections.get("local", {}).get("items", []), now_utc)
     if local:
         picked.append(local)
-    if not add(starship, "starship"):
+    lead = next((it for it in picked if it.get("kind") == "starship"), None)
+    rest = starship
+    if lead is not None:
+        flights = set(re.findall(r"flight\s*(\d+)", " ".join([lead.get("title") or "", lead.get("summary") or "", lead.get("_full") or ""]), re.I))
+        if flights:
+            distinct = [it for it in starship if not (flights & set(re.findall(r"flight\s*(\d+)", " ".join([it.get("title") or "", it.get("summary") or "", it.get("_full") or ""]), re.I)))]
+            if distinct and max(starship_detail_score(it) for it in distinct) >= 6:
+                rest = distinct
+    if not add(rest, "starship"):
         add(tech, "tech")
     if len(picked) < 2:
         for it in tech:
@@ -1114,7 +1206,7 @@ Gepubliceerd: {published}
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
 GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 BRIEFING_VERSION = 1
-MAX_GEMINI_CALLS_PER_RUN = 24
+MAX_GEMINI_CALLS_PER_RUN = 4
 RETRY_FAILED_AFTER = dt.timedelta(hours=12)
 CACHE_KEEP_DAYS = 60
 
@@ -1314,53 +1406,6 @@ def parse_briefing(text):
     return {"headline": headline, "briefing": briefing}
 
 
-VIDEO_SEGMENT_SECONDS = 20 * 60
-MAX_VIDEO_SEGMENTS = 12
-
-
-def is_token_limit_error(err_text):
-    return "input token count exceeds" in err_text.lower() or "maximum number of tokens" in err_text.lower()
-
-
-def gemini_video_notes(vid, key):
-    """Read a long video in segments and return chronological notes."""
-    notes = []
-    url = f"https://www.youtube.com/watch?v={vid}"
-    calls = 0
-    for i in range(MAX_VIDEO_SEGMENTS):
-        start = i * VIDEO_SEGMENT_SECONDS
-        end = start + VIDEO_SEGMENT_SECONDS
-        part = {"file_data": {"file_uri": url},
-                "videoMetadata": {"startOffset": f"{start}s", "endOffset": f"{end}s"}}
-        prompt = (f"This is the segment from minute {start // 60} to minute {end // 60} of a SpaceX Starship video. "
-                  "Write concise factual notes (bullet points) of what happens and what is said in this segment: "
-                  "vehicle numbers (Booster/Ship), tests, flights, dates, results, problems and next steps. "
-                  "Only include what is actually shown or said. If the segment is past the end of the video, reply exactly: END.")
-        calls += 1
-        text = None
-        for attempt in range(3):
-            try:
-                text, _ = gemini_generate([part, {"text": prompt}], key, timeout=300)
-                break
-            except urllib.error.HTTPError as e:
-                body = e.read().decode("utf-8", "replace")[:600]
-                if e.code == 429 and "per minute" in body.lower() and attempt < 2:
-                    import time
-                    time.sleep(45)
-                    calls += 1
-                    continue
-                if e.code == 400 and i > 0:
-                    text = "END"
-                    break
-                raise
-        text = (text or "").strip()
-        text = text.strip()
-        if not text or text.upper().startswith("END") or len(text) < 20:
-            break
-        notes.append(f"[Minutes {start // 60}-{end // 60}]\n{text}")
-    return "\n\n".join(notes), calls
-
-
 def apply_briefings(news, cache_path, now_utc, allow_network=True):
     """Replace summaries of the displayed items with cached or new Gemini briefings."""
     cache = load_cache(cache_path)
@@ -1402,15 +1447,9 @@ def apply_briefings(news, cache_path, now_utc, allow_network=True):
         published = it["date"].strftime("%Y-%m-%d") if it.get("date") else "unknown"
         template = LOCAL_BRIEFING_PROMPT if it.get("kind") == "local" else BRIEFING_PROMPT
         prompt = template.replace("{title}", it["title"]).replace("{published}", published)
-        if it.get("video"):
-            vid = k[3:] if k.startswith("yt:") else ""
-            url = f"https://www.youtube.com/watch?v={vid}" if vid else it.get("link", "")
-            parts = [{"file_data": {"file_uri": url}}, {"text": prompt}]
-            method = "gemini-youtube-url"
-        else:
-            text, origin = article_source(it)
-            parts = [{"text": prompt + "\nSOURCE ARTICLE TEXT:\n" + text}]
-            method = "gemini-article-" + origin
+        text, origin = article_source(it)
+        parts = [{"text": prompt + "\nSOURCE ARTICLE TEXT:\n" + text}]
+        method = "gemini-article-" + origin
         calls += 1
         result = None
         err = ""
@@ -1426,28 +1465,6 @@ def apply_briefings(news, cache_path, now_utc, allow_network=True):
             err = f"HTTP {e.code}"
             if e.code in (429, 403):
                 stop = True
-            elif e.code == 400 and it.get("video") and is_token_limit_error(body) and k.startswith("yt:"):
-                # Long video: read it in segments, then brief from the notes.
-                try:
-                    notes, used = gemini_video_notes(k[3:], key)
-                    calls += used
-                    if len(notes) >= 300:
-                        raw, usage = gemini_generate(
-                            [{"text": prompt + "\nSOURCE NOTES FROM THE VIDEO:\n" + notes[:60000]}], key)
-                        calls += 1
-                        result = parse_briefing(raw)
-                        method = "gemini-youtube-segments"
-                        tokens = usage.get("totalTokenCount")
-                        if result is None:
-                            err = "unusable response from segment notes"
-                    else:
-                        err = "no segment notes"
-                except urllib.error.HTTPError as e2:
-                    err = f"segment HTTP {e2.code}"
-                    if e2.code in (429, 403):
-                        stop = True
-                except Exception as e2:
-                    err = "segment " + type(e2).__name__
         except Exception as e:
             err = type(e).__name__
         if result:
@@ -1522,6 +1539,7 @@ def main():
     news = pick_news(sections, cfg, now_utc)
     cache_path = os.path.join(args.out, "news-cache.json")
     repo_cache = os.path.join(os.path.dirname(os.path.abspath(__file__)), "news-cache.json")
+    os.makedirs(args.out, exist_ok=True)
     if not os.path.exists(cache_path) and os.path.exists(repo_cache) and os.path.abspath(cache_path) != os.path.abspath(repo_cache):
         import shutil
         shutil.copy(repo_cache, cache_path)
