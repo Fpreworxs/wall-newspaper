@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-31T05:09:41.146502+00:00",
-  "built_at_local": "2026-12-31T06:09:41.146502+01:00",
+  "built_at": "2026-12-31T06:14:59.530359+00:00",
+  "built_at_local": "2026-12-31T07:14:59.530359+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Goedemorgen! Carbidschieten, slabberjannen en nieuwe plek voor ambachtscentrum",
+          "summary": "Dit is het Zeeuwse nieuws van donderdag 31 december.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073388/goedemorgen-carbidschieten-slabberjannen-en-nieuwe-plek-voor-ambachtscentrum",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-31T05:11:13+00:00"
+        },
+        {
           "title": "Tientallen deelnemers strijden om titel Koning(in) Slabberjannen 2026 in Oudelande: 'Mijn motto is om heel Nederland te laten Slaberjannen'",
           "summary": "Het doel: een gezellige avond.",
           "link": "https://www.omroepzeeland.nl/nieuws/19073796/tientallen-deelnemers-strijden-om-titel-koningin-slabberjannen-2026-in-oudelande-mijn-motto-is-om-heel-nederland-te-laten-slaberjannen",
@@ -116,34 +123,6 @@
           "published": "2026-12-30T18:59:15+00:00"
         },
         {
-          "title": "Van internationale top in Ritthem tot aardappel in Geersdijk: dit zijn de nieuwe kunstwerken van 2026",
-          "summary": "Deze openbare kunstwerken kwamen er in 2026 in Zeeland bij. Plus één die erbij kwam en weer verdween.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071045/van-internationale-top-in-ritthem-tot-aardappel-in-geersdijk-dit-zijn-de-nieuwe-kunstwerken-van-2026",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T18:00:36+00:00"
-        },
-        {
-          "title": "Politie bereidt zich voor op onrustige oudjaarsnacht: 'We verwachten niet dat het muisstil wordt'",
-          "summary": "Politie draait drukste dienst van het jaar tijdens jaarwisseling.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19054857/politie-bereidt-zich-voor-op-onrustige-oudjaarsnacht-we-verwachten-niet-dat-het-muisstil-wordt",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T17:31:57+00:00"
-        },
-        {
-          "title": "Gewone dolfijn aangespoeld op het strand bij Westkapelle",
-          "summary": "De dolfijn spoelde vanmiddag dood aan op het strand.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19074174/gewone-dolfijn-aangespoeld-op-het-strand-bij-westkapelle",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T16:31:56+00:00"
-        },
-        {
-          "title": "Een culturele plek laagdrempelig maken? 'Een keuken en een tuin, dat is het geheim'",
-          "summary": "Zo'n vijftien kunstenaars werken aan hun projecten in de culturele broedplaats die vorig jaar open ging.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053543/een-culturele-plek-laagdrempelig-maken-een-keuken-en-een-tuin-dat-is-het-geheim",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T16:18:30+00:00"
-        },
-        {
           "title": "Penningmeester verduistert ruim 30.000 euro, maar betaalt alles terug",
           "summary": "46-jarige vrouw was penningmeester bij Koewacht en stichting Cowcity.",
           "link": "https://www.omroepzeeland.nl/nieuws/19073184/penningmeester-verduistert-ruim-30000-euro-maar-betaalt-alles-terug",
@@ -163,6 +142,27 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19070172/meeste-verkeersdoden-in-zeeland-sinds-2014-de-helft-was-jonger-dan-dertig",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T14:26:15+00:00"
+        },
+        {
+          "title": "Raad van State zet streep door beroep actiegroep; uitbreiding Landal kan doorgaan",
+          "summary": "Beroep niet ontvankelijk verklaard.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073334/raad-van-state-zet-streep-door-beroep-actiegroep-uitbreiding-landal-kan-doorgaan",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T13:50:21+00:00"
+        },
+        {
+          "title": "Seksueel misbruik maakte einde aan Renalds voetbaldroom: 'Ik dacht dat ik de enige was'",
+          "summary": "Oud-voetballer vertelt in videopodcastserie POV over zijn ervaringen met misbruik.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19034331/seksueel-misbruik-maakte-einde-aan-renalds-voetbaldroom-ik-dacht-dat-ik-de-enige-was",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T11:58:44+00:00"
+        },
+        {
+          "title": "Jan Paul van Hecke over zijn bijzondere jaar: WK, toptransfer én een tweeling",
+          "summary": "Jan Paul van Hecke blikt terug op een enerverend 2026, waarin hij een WK speelde, een toptransfer maakte en vader werd van een tweeling",
+          "link": "https://www.omroepzeeland.nl/nieuws/19053990/jan-paul-van-hecke-over-zijn-bijzondere-jaar-wk-toptransfer-en-een-tweeling",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T10:24:46+00:00"
         }
       ]
     }
