@@ -8,12 +8,15 @@ import argparse
 import datetime as dt
 import email.utils
 import html
+from html.parser import HTMLParser
 import json
 import os
 import re
 import unicodedata
 import sys
 import urllib.request
+import urllib.parse
+import urllib.error
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -546,7 +549,6 @@ def parse_detailed_feed(data, feed):
             if excerpt and (len(excerpt) > len(description) or not description):
                 it["summary"] = excerpt
             it["video"] = False
-        it.pop("_full", None)
         it.pop("_media_description", None)
         out.append(it)
     return out
@@ -582,7 +584,8 @@ def collect(section, cfg, now, offline, seen, report):
             per_feed.append([])
             continue
         for it in items:
-            if not useful_summary(it["title"], it.get("summary", "")):
+            if not useful_summary(it["title"], it.get("summary", "")) and not (
+                    section.get("allow_short_summary") and len(it.get("summary", "")) >= 20):
                 dropped += 1
                 continue
             tl = it["title"].lower()
@@ -751,12 +754,12 @@ footer.foot {
   .ev .et { min-width: 3em; }
   .day.today { background: #000; color: #fff; padding-left: 0.8vw; padding-right: 0.8vw; }
   .day .none { font-size: clamp(14px, 1.7vmin, 36px); }
-  .news { min-height: 36vh; justify-content: flex-start; display: flex; flex-direction: column; }
+  .news { min-height: 0; justify-content: flex-start; display: flex; flex-direction: column; }
   .news-list { flex: 1 1 auto; grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(min-content, 1fr); gap: 0; }
-  .news-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; column-gap: 2vw; row-gap: 0.35vh; padding: 0.75vh 0; }
+  .news-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; column-gap: 2vw; row-gap: 0.25vh; padding: 0.45vh 0; }
   .news-item + .news-item { border-top: 1px solid #000; }
-  .news-item h3 { grid-column: 1 / -1; grid-row: 2; font-size: clamp(18px, 2.25vmin, 46px); }
-  .news-item .summary { grid-column: 1 / -1; grid-row: 3; font-size: clamp(16px, 1.9vmin, 39px); }
+  .news-item h3 { grid-column: 1 / -1; grid-row: 2; font-size: clamp(17px, 2.05vmin, 42px); }
+  .news-item .summary { grid-column: 1 / -1; grid-row: 3; font-size: clamp(15px, 1.62vmin, 34px); line-height: 1.26; }
   .news-item .meta { grid-column: 1 / -1; grid-row: 1; align-self: baseline; font-size: clamp(12px, 1.25vmin, 26px); }
 }
 
@@ -773,7 +776,9 @@ footer.foot {
   .ev .et, .ev .en { display: block; }
   .day .none { font-size: clamp(12px, 1.5vmin, 32px); }
   .news { min-height: 32vh; display: flex; flex-direction: column; }
-  .news-list { flex: 1 1 auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2vw; padding: 0.4vh 0; }
+  .news-list { flex: 1 1 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2vw; padding: 0.4vh 0; }
+  .news-list:has(.news-item:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .news-list:has(.news-item:only-child) { grid-template-columns: minmax(0, 1fr); }
   .news-item { gap: 0.4em; }
   .news-item h3 { font-size: clamp(17px, 2.05vmin, 42px); }
   .news-item .summary { font-size: clamp(16px, 1.8vmin, 38px); }
@@ -953,6 +958,8 @@ JS = r"""
 
 def render_news_item(it, now):
     meta = ("VIDEO · " if it.get("video") else "") + esc(it["source"])
+    if it.get("kind") == "local" and it.get("local_label"):
+        meta += " · " + esc(it["local_label"])
     age = age_label(it["date"], now)
     if age:
         meta += " · " + esc(age)
@@ -961,7 +968,38 @@ def render_news_item(it, now):
             f'<span class="meta">{meta}</span></article>')
 
 
-def pick_news(sections, n=2):
+LOCAL_SKIP = re.compile(
+    r"^(goedemorgen|dit was|video|podcast)\b|weersverwachting|het weer|weerbericht|\bweer (in|voor)\b|"
+    r"\b(bewolkt|zonnigste|weercijfers)\b|schoolvakanties|dit zijn de data|uitjes|overnachten",
+    re.I)
+WALCHEREN = re.compile(r"\b(walcheren|walcherse|vlissingen|veere|westkapelle|domburg|oostkapelle|zoutelande|koudekerke|souburg|arnemuiden|nieuw- en sint joosland)\b", re.I)
+
+def pick_local(items, now_utc):
+    epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+    items = sorted(items, key=lambda i: i["date"] or epoch, reverse=True)
+    recent = [i for i in items if i.get("date") and now_utc - i["date"] <= dt.timedelta(days=7)
+              and not LOCAL_SKIP.search(i["title"])]
+    def text(i):
+        return i["title"] + " " + i.get("summary", "") + " " + "\n".join(html_to_paragraphs(i.get("_full", "") or ""))[:3000]
+    matches = [i for i in recent if re.search(r"\bmiddelburg", text(i), re.I)]
+    # PZC article pages sit behind a consent gate, so prefer Omroep Zeeland, whose articles are readable.
+    preferred = [i for i in matches if "omroepzeeland" in (i.get("link") or "")]
+    for i in preferred + matches:
+        c = dict(i); c["kind"] = "local"; c["local_label"] = "Middelburg"
+        return c
+    for i in recent:
+        if WALCHEREN.search(text(i)):
+            c = dict(i); c["kind"] = "local"; c["local_label"] = "Walcheren"
+            return c
+    if recent:
+        c = dict(recent[0]); c["kind"] = "local"; c["local_label"] = "Zeeland"
+        return c
+    return None
+
+
+def pick_news(sections, cfg=None, now_utc=None):
+    """Item 1: top Starship briefing; item 2: local Middelburg story; item 3: next Starship."""
+    now_utc = now_utc or dt.datetime.now(dt.timezone.utc)
     epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
     starship = sorted(sections.get("starship", {}).get("items", []),
                       key=lambda i: i["date"] or epoch, reverse=True)
@@ -971,25 +1009,41 @@ def pick_news(sections, n=2):
         starship.insert(0, favourite)
     tech = sorted(sections.get("tech", {}).get("items", []),
                   key=lambda i: i["date"] or epoch, reverse=True)
-    out = []
-    for kind, candidates in (("starship", starship), ("tech", tech)):
+    picked = []
+
+    def add(candidates, kind):
         for it in candidates:
-            if len(out) >= n:
-                return out
             if not useful_summary(it["title"], it.get("summary", "")):
                 continue
-            if any(duplicate_story(it, old) for old in out):
+            if any(duplicate_story(it, old) for old in picked):
                 continue
             chosen = dict(it)
             chosen["kind"] = kind
-            out.append(chosen)
-    return out
+            picked.append(chosen)
+            return True
+        return False
+
+    add(starship, "starship")
+    local = pick_local(sections.get("local", {}).get("items", []), now_utc)
+    if local:
+        picked.append(local)
+    if not add(starship, "starship"):
+        add(tech, "tech")
+    if len(picked) < 2:
+        for it in tech:
+            if len(picked) >= 2:
+                break
+            if it in picked:
+                continue
+            chosen = dict(it); chosen["kind"] = "tech"; picked.append(chosen)
+    return picked[:3]
 
 
-def render_html(cfg, sections, now_local, built_iso, blob=None):
+def render_html(cfg, sections, now_local, built_iso, blob=None, news=None):
     title = cfg.get("title", "De Muurkrant")
     loc = cfg["location"]["name"]
-    news = pick_news(sections, 2)
+    if news is None:
+        news = pick_news(sections)
     news_html = "\n".join(render_news_item(it, now_local) for it in news) or '<p class="muted">Geen berichten beschikbaar.</p>'
     updated = now_local.strftime("%H:%M")
     blob_json = json.dumps(blob, separators=(",", ":")) if blob else "null"
@@ -1036,6 +1090,406 @@ def render_html(cfg, sections, now_local, built_iso, blob=None):
 """
 
 
+# ---------------------------------------------------------------------------
+# Gemini briefings: factual summaries built from the actual video or article.
+# Only public news content is sent to Gemini or stored in the cache.
+# ---------------------------------------------------------------------------
+
+LOCAL_BRIEFING_PROMPT = """Je schrijft het lokale nieuwsbericht voor een muurkrant in Middelburg.
+Gebruik UITSLUITEND het bronmateriaal en schrijf een feitelijk bericht in het Nederlands.
+
+Regels:
+- 4 tot 6 zinnen, samen ongeveer 500 tot 700 tekens.
+- Noem concrete details uit de bron: wie, wat, waar (bij voorkeur Middelburg of Walcheren), wanneer, aantallen, besluiten en wat er hierna gebeurt.
+- Geen sensatie, geen mening, geen vragen, geen "in dit artikel".
+- Voeg geen feiten toe die niet in de bron staan.
+- Schrijf ook een scherpere kop (maximaal 90 tekens) die het nieuws weergeeft, zonder clickbait.
+
+Geef alleen JSON terug, met precies deze sleutels: {"headline": "...", "briefing": "..."}
+
+Titel: {title}
+Gepubliceerd: {published}
+"""
+
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
+GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+BRIEFING_VERSION = 1
+MAX_GEMINI_CALLS_PER_RUN = 24
+RETRY_FAILED_AFTER = dt.timedelta(hours=12)
+CACHE_KEEP_DAYS = 60
+
+BRIEFING_PROMPT = """You write the news briefings for a wall newspaper about SpaceX Starship development.
+Using ONLY the source material provided, write a factual briefing in English.
+
+Rules:
+- 4 to 6 sentences, about 500 to 700 characters in total.
+- Give concrete specifics that are in the source: vehicle numbers (for example Booster 23 or Ship 43), tests, rollouts, flights, dates, results and what comes next.
+- Prefer what actually happened and its results over plans or speculation; say clearly when something is only planned.
+- No hype, no opinions, no rhetorical questions, no "in this video", no "in this article", no calls to subscribe.
+- Do not add facts that are not in the source material.
+- Also write a sharper headline (at most 90 characters) that states the main news, without clickbait.
+
+Return JSON only, with exactly these keys: {"headline": "...", "briefing": "..."}
+
+Title: {title}
+Published: {published}
+"""
+
+
+def item_key(it):
+    link = it.get("link") or ""
+    m = re.search(r"(?:v=|youtu\.be/|/shorts/|/live/)([A-Za-z0-9_-]{11})", link)
+    if m:
+        return "yt:" + m.group(1)
+    return "url:" + link.split("#")[0]
+
+
+def load_cache(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict) and isinstance(data.get("items"), dict):
+            return data
+    except (OSError, ValueError):
+        pass
+    return {"version": BRIEFING_VERSION, "items": {}}
+
+
+def save_cache(path, cache):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
+class _TextExtractor(HTMLParser):
+    BLOCKS = {"p", "div", "br", "li", "h1", "h2", "h3", "h4", "blockquote", "section", "article"}
+    SKIP = {"script", "style", "noscript", "svg", "figure", "figcaption", "aside", "nav",
+            "header", "footer", "form", "button", "iframe", "template"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+        self.skip = 0
+        self.in_p = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.skip += 1
+        elif tag == "p":
+            self.in_p += 1
+            self.parts.append("\n")
+        elif tag in self.BLOCKS and not self.in_p:
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP:
+            self.skip = max(0, self.skip - 1)
+        elif tag == "p":
+            self.in_p = max(0, self.in_p - 1)
+            self.parts.append("\n")
+        elif tag in self.BLOCKS and not self.in_p:
+            self.parts.append("\n")
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.parts.append(data)
+
+
+def html_to_paragraphs(fragment):
+    p = _TextExtractor()
+    try:
+        p.feed(fragment)
+        p.close()
+    except Exception:
+        pass
+    text = "".join(p.parts)
+    paras = [re.sub(r"\s+", " ", x).strip() for x in text.split("\n")]
+    return [x for x in paras if x]
+
+
+def extract_page_text(page):
+    page = re.sub(r"(?is)<!--.*?-->", " ", page)
+    bodies = []
+    for m in re.findall(r"(?is)<script[^>]*application/ld\+json[^>]*>(.*?)</script\s*>", page):
+        try:
+            data = json.loads(m)
+        except ValueError:
+            continue
+        stack = [data]
+        while stack:
+            o = stack.pop()
+            if isinstance(o, list):
+                stack.extend(o)
+            elif isinstance(o, dict):
+                if isinstance(o.get("articleBody"), str):
+                    bodies.append(o["articleBody"])
+                stack.extend(v for v in o.values() if isinstance(v, (dict, list)))
+    if bodies:
+        body = max(bodies, key=len)
+        if len(body) >= 400:
+            return body.strip()
+    candidates = re.findall(r"(?is)<article\b[^>]*>(.*?)</article\s*>", page)
+    best = ""
+    for c in candidates + [page]:
+        paras = [x for x in html_to_paragraphs(c) if len(x) >= 60 and len(x.split()) >= 10]
+        text = "\n".join(paras)
+        if len(text) > len(best):
+            best = text
+        if c is not page and len(best) >= 1500:
+            break
+    return best
+
+
+def article_source(it):
+    """Full article text: RSS content if long enough, otherwise the article page."""
+    text = "\n".join(html_to_paragraphs(it.get("_full", "") or ""))
+    origin = "rss-content"
+    if len(text) < 1200 and it.get("link", "").startswith("http"):
+        try:
+            page = fetch(it["link"], timeout=25).decode("utf-8", "replace")
+            page_text = extract_page_text(page)
+            if len(page_text) > len(text):
+                text, origin = page_text, "article-page"
+        except Exception as e:
+            print(f"briefing: article page unavailable ({type(e).__name__})")
+    if len(text) < 400:
+        text = it.get("summary", "")
+        origin = "feed-summary"
+    return text[:24000], origin
+
+
+def gemini_generate(parts, key, timeout=240):
+    body = {
+        "contents": [{"role": "user", "parts": parts}],
+        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+    }
+    req = urllib.request.Request(
+        GEMINI_ENDPOINT.format(model=urllib.parse.quote(GEMINI_MODEL)),
+        data=json.dumps(body).encode("utf-8"),
+        headers={"Content-Type": "application/json", "x-goog-api-key": key},
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    cand = (data.get("candidates") or [{}])[0]
+    text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
+    usage = data.get("usageMetadata", {})
+    return text, usage
+
+
+def parse_briefing(text):
+    text = text.strip()
+    fence = chr(96) * 3
+    if text.startswith(fence):
+        text = text[len(fence):]
+        text = re.sub(r"^json\s*", "", text)
+    if text.endswith(fence):
+        text = text[:-len(fence)]
+    text = text.strip()
+    try:
+        obj = json.loads(text)
+    except ValueError:
+        m = re.search(r"\{.*\}", text, re.S)
+        if not m:
+            return None
+        try:
+            obj = json.loads(m.group(0))
+        except ValueError:
+            return None
+    if not isinstance(obj, dict):
+        return None
+    briefing = re.sub(r"\s+", " ", str(obj.get("briefing", ""))).strip()
+    headline = re.sub(r"\s+", " ", str(obj.get("headline", ""))).strip().strip('"')
+    if len(briefing) < 280 or len(briefing.split()) < 40:
+        return None
+    if re.search(r"\b(in this video|in this article|subscribe)\b", briefing, re.I):
+        briefing = re.sub(r"[^.!?]*\b(in this video|in this article|subscribe)\b[^.!?]*[.!?]\s*", "", briefing, flags=re.I).strip()
+        if len(briefing) < 280:
+            return None
+    if len(briefing) > 900:
+        briefing = detailed_summary(briefing, 850)
+    if not (15 <= len(headline) <= 110):
+        headline = ""
+    return {"headline": headline, "briefing": briefing}
+
+
+VIDEO_SEGMENT_SECONDS = 20 * 60
+MAX_VIDEO_SEGMENTS = 12
+
+
+def is_token_limit_error(err_text):
+    return "input token count exceeds" in err_text.lower() or "maximum number of tokens" in err_text.lower()
+
+
+def gemini_video_notes(vid, key):
+    """Read a long video in segments and return chronological notes."""
+    notes = []
+    url = f"https://www.youtube.com/watch?v={vid}"
+    calls = 0
+    for i in range(MAX_VIDEO_SEGMENTS):
+        start = i * VIDEO_SEGMENT_SECONDS
+        end = start + VIDEO_SEGMENT_SECONDS
+        part = {"file_data": {"file_uri": url},
+                "videoMetadata": {"startOffset": f"{start}s", "endOffset": f"{end}s"}}
+        prompt = (f"This is the segment from minute {start // 60} to minute {end // 60} of a SpaceX Starship video. "
+                  "Write concise factual notes (bullet points) of what happens and what is said in this segment: "
+                  "vehicle numbers (Booster/Ship), tests, flights, dates, results, problems and next steps. "
+                  "Only include what is actually shown or said. If the segment is past the end of the video, reply exactly: END.")
+        calls += 1
+        text = None
+        for attempt in range(3):
+            try:
+                text, _ = gemini_generate([part, {"text": prompt}], key, timeout=300)
+                break
+            except urllib.error.HTTPError as e:
+                body = e.read().decode("utf-8", "replace")[:600]
+                if e.code == 429 and "per minute" in body.lower() and attempt < 2:
+                    import time
+                    time.sleep(45)
+                    calls += 1
+                    continue
+                if e.code == 400 and i > 0:
+                    text = "END"
+                    break
+                raise
+        text = (text or "").strip()
+        text = text.strip()
+        if not text or text.upper().startswith("END") or len(text) < 20:
+            break
+        notes.append(f"[Minutes {start // 60}-{end // 60}]\n{text}")
+    return "\n\n".join(notes), calls
+
+
+def apply_briefings(news, cache_path, now_utc, allow_network=True):
+    """Replace summaries of the displayed items with cached or new Gemini briefings."""
+    cache = load_cache(cache_path)
+    items = cache["items"]
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    calls = 0
+    stop = False
+    stats = {"cached": 0, "new": 0, "fallback": 0}
+    for it in news:
+        k = item_key(it)
+        entry = items.get(k)
+        if entry and entry.get("briefing"):
+            it["summary"] = entry["briefing"]
+            if entry.get("headline"):
+                it["title"] = entry["headline"]
+            it["briefing"] = entry.get("method", "cached")
+            stats["cached"] += 1
+            continue
+        reason = ""
+        if entry and entry.get("failed_at"):
+            try:
+                failed = dt.datetime.fromisoformat(entry["failed_at"])
+                if now_utc - failed < RETRY_FAILED_AFTER:
+                    reason = "recent failure"
+            except ValueError:
+                pass
+        if not reason and not key:
+            reason = "no Gemini key"
+        if not reason and not allow_network:
+            reason = "offline"
+        if not reason and (stop or calls >= MAX_GEMINI_CALLS_PER_RUN):
+            reason = "call budget"
+        if reason:
+            it["briefing"] = "description"
+            stats["fallback"] += 1
+            print(f"briefing: {k} uses the description ({reason})")
+            continue
+
+        published = it["date"].strftime("%Y-%m-%d") if it.get("date") else "unknown"
+        template = LOCAL_BRIEFING_PROMPT if it.get("kind") == "local" else BRIEFING_PROMPT
+        prompt = template.replace("{title}", it["title"]).replace("{published}", published)
+        if it.get("video"):
+            vid = k[3:] if k.startswith("yt:") else ""
+            url = f"https://www.youtube.com/watch?v={vid}" if vid else it.get("link", "")
+            parts = [{"file_data": {"file_uri": url}}, {"text": prompt}]
+            method = "gemini-youtube-url"
+        else:
+            text, origin = article_source(it)
+            parts = [{"text": prompt + "\nSOURCE ARTICLE TEXT:\n" + text}]
+            method = "gemini-article-" + origin
+        calls += 1
+        result = None
+        err = ""
+        tokens = None
+        try:
+            raw, usage = gemini_generate(parts, key)
+            result = parse_briefing(raw)
+            if result is None:
+                err = "unusable response"
+            tokens = usage.get("totalTokenCount")
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "replace")[:400]
+            err = f"HTTP {e.code}"
+            if e.code in (429, 403):
+                stop = True
+            elif e.code == 400 and it.get("video") and is_token_limit_error(body) and k.startswith("yt:"):
+                # Long video: read it in segments, then brief from the notes.
+                try:
+                    notes, used = gemini_video_notes(k[3:], key)
+                    calls += used
+                    if len(notes) >= 300:
+                        raw, usage = gemini_generate(
+                            [{"text": prompt + "\nSOURCE NOTES FROM THE VIDEO:\n" + notes[:60000]}], key)
+                        calls += 1
+                        result = parse_briefing(raw)
+                        method = "gemini-youtube-segments"
+                        tokens = usage.get("totalTokenCount")
+                        if result is None:
+                            err = "unusable response from segment notes"
+                    else:
+                        err = "no segment notes"
+                except urllib.error.HTTPError as e2:
+                    err = f"segment HTTP {e2.code}"
+                    if e2.code in (429, 403):
+                        stop = True
+                except Exception as e2:
+                    err = "segment " + type(e2).__name__
+        except Exception as e:
+            err = type(e).__name__
+        if result:
+            items[k] = {
+                "headline": result["headline"],
+                "briefing": result["briefing"],
+                "method": method,
+                "model": GEMINI_MODEL,
+                "source": it.get("source", ""),
+                "title": it["title"],
+                "created": now_utc.replace(microsecond=0).isoformat(),
+            }
+            it["summary"] = result["briefing"]
+            if result["headline"]:
+                it["title"] = result["headline"]
+            it["briefing"] = method
+            stats["new"] += 1
+            print(f"briefing: {k} created via {method} ({GEMINI_MODEL}, tokens={tokens})")
+        else:
+            items[k] = {"failed_at": now_utc.replace(microsecond=0).isoformat(), "error": err,
+                        "title": it["title"], "source": it.get("source", "")}
+            it["briefing"] = "description"
+            stats["fallback"] += 1
+            print(f"briefing: {k} failed ({err}); using the description")
+
+    cutoff = now_utc - dt.timedelta(days=CACHE_KEEP_DAYS)
+    for k in list(items):
+        stamp = items[k].get("created") or items[k].get("failed_at")
+        try:
+            if stamp and dt.datetime.fromisoformat(stamp) < cutoff:
+                del items[k]
+        except ValueError:
+            pass
+    cache["version"] = BRIEFING_VERSION
+    try:
+        save_cache(cache_path, cache)
+    except OSError as e:
+        print(f"briefing: could not write cache ({type(e).__name__})")
+    print(f"briefings: {stats['cached']} cached, {stats['new']} new, {stats['fallback']} description fallback, {calls} Gemini calls")
+    return stats
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "feeds.json"))
@@ -1051,7 +1505,7 @@ def main():
 
     report, seen, sections = [], [], {}
     for section in cfg["sections"]:
-        if section.get("fallback") and len(pick_news(sections, 2)) >= 2:
+        if section.get("fallback") and sum(1 for i in pick_news(sections) if i["kind"] == "starship") >= 2:
             items = []
         else:
             items = collect(section, cfg, now_utc, args.offline, seen, report)
@@ -1065,10 +1519,17 @@ def main():
         sys.exit(1)
 
     index_path = os.path.join(args.out, "index.html")
+    news = pick_news(sections, cfg, now_utc)
+    cache_path = os.path.join(args.out, "news-cache.json")
+    repo_cache = os.path.join(os.path.dirname(os.path.abspath(__file__)), "news-cache.json")
+    if not os.path.exists(cache_path) and os.path.exists(repo_cache) and os.path.abspath(cache_path) != os.path.abspath(repo_cache):
+        import shutil
+        shutil.copy(repo_cache, cache_path)
+    apply_briefings(news, cache_path, now_utc, allow_network=not args.offline or bool(os.environ.get("BRIEFINGS_ONLINE")))
     blob, agenda_status = agenda.make_blob(now_local, index_path)
     print(agenda_status)
 
-    html_out = render_html(cfg, sections, now_local, now_utc.isoformat(), blob)
+    html_out = render_html(cfg, sections, now_local, now_utc.isoformat(), blob, news)
     os.makedirs(args.out, exist_ok=True)
     with open(index_path, "w", encoding="utf-8") as f:
         f.write(html_out)
@@ -1081,9 +1542,11 @@ def main():
         }
 
     displayed = []
-    for it in pick_news(sections, 2):
+    for it in news:
         entry = ser(it)
         entry["kind"] = it["kind"]
+        entry["video"] = bool(it.get("video"))
+        entry["briefing"] = it.get("briefing", "description")
         displayed.append(entry)
     # data.json holds only public data (news). The agenda is never written here.
     data = {

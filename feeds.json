@@ -123,6 +123,28 @@
       ]
     },
     {
+      "id": "local",
+      "title": "Middelburg",
+      "max_items": 100,
+      "max_per_feed": 50,
+      "max_age_days": 10,
+      "filter_negative": false,
+      "feeds": [
+        {
+          "name": "Omroep Zeeland",
+          "url": "https://www.omroepzeeland.nl/rss/nieuws",
+          "lang": "nl"
+        },
+        {
+          "name": "PZC",
+          "url": "https://www.pzc.nl/middelburg/rss.xml",
+          "lang": "nl"
+        }
+      ],
+      "keep_partial_feeds": true,
+      "allow_short_summary": true
+    },
+    {
       "id": "tech",
       "title": "Vooruitgang & techniek",
       "max_items": 12,

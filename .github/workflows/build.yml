@@ -59,6 +59,7 @@ jobs:
         env:
           OUTLOOK_ICS_URL: ${{ secrets.OUTLOOK_ICS_URL }}
           MUURKRANT_KEY: ${{ secrets.MUURKRANT_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 build.py
 
       - name: Commit updated page
@@ -66,6 +67,7 @@ jobs:
         env:
           OUTLOOK_ICS_URL: ${{ secrets.OUTLOOK_ICS_URL }}
           MUURKRANT_KEY: ${{ secrets.MUURKRANT_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -84,7 +86,7 @@ jobs:
                 python3 build.py
               fi
             fi
-            git add index.html data.json
+            git add index.html data.json news-cache.json
             if git diff --cached --quiet; then
               echo "No changes."
               exit 0

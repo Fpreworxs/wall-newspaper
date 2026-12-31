@@ -1,0 +1,32 @@
+{
+ "items": {
+  "url:https://www.omroepzeeland.nl/nieuws/19071054/zaalvoetbal-als-alternatief-voor-afsteken-van-vuurwerk-normaal-zou-ik-al-wel-vuurwerk-afsteken-maar-ik-vind-dit-toch-leuker": {
+   "briefing": "Tijdens de eerste jaarwisseling met een vuurwerkverbod organiseert de gemeente Middelburg in sporthal De Sprong een groot zaalvoetbaltoernooi om jongeren van de straat te houden. SV Jong Ambon verzorgt dit uitgebreide evenement, dat voortbouwt op hun eerdere onderlinge oliebollentoernooien voor leden. Organisator Neil Thümann richt zich hiermee met name op de risicogroep van rond de zeventien jaar die met vuurwerk experimenteert. Ook jongere kinderen doen volop mee, zoals de onder-9-teams en deelnemers die het toernooi verkiezen boven het zelf afsteken van vuurwerk.",
+   "created": "2026-12-31T10:49:03+00:00",
+   "headline": "Middelburg organiseert zaalvoetbaltoernooi tegen vuurwerkoverlast",
+   "method": "gemini-article-article-page",
+   "model": "gemini-3.5-flash-lite",
+   "source": "Omroep Zeeland",
+   "title": "Zaalvoetbal als alternatief voor afsteken van vuurwerk: 'Normaal zou ik al wel vuurwerk afsteken, maar ik vind dit toch leuker'"
+  },
+  "yt:IwYtjbOY2WQ": {
+   "briefing": "SpaceX executed Starship Flight 16 on December 22, 2026, featuring the successful lift-off of Booster 23 and Ship 43 at 3:13 PM central time. The mission deployed 24 Starlink payloads after a nominal ascent using 33 engines and hot-staging separation. During the booster catch, Booster 23 experienced an issue where one center engine failed to start, but the vehicle automatically switched to and ignited alternative engines. Following atmospheric re-entry and a controlled descent, Ship 43 was successfully caught on the launch tower chopsticks. SpaceX plans for Starbase Pad 1 to become operational again in approximately six months.",
+   "created": "2026-12-31T10:45:33+00:00",
+   "headline": "SpaceX Completes Starship Flight 16 with Full Stage Catch",
+   "method": "gemini-youtube-segments",
+   "model": "gemini-3.5-flash-lite",
+   "source": "What About It!?",
+   "title": "Starship Flight 16: Starship Reentry & Catch!"
+  },
+  "yt:iWveneYZ1Vo": {
+   "briefing": "SpaceX is making progress on new infrastructure in Florida, including cold box installations at Pad 39A and Pad 37 preparations, targeting Starship’s first Florida launch for no earlier than January 27, 2027. Meanwhile, Booster 24 arrived at the Cape on December 13, 2026, and rolled out to Pad 39A on December 17 ahead of upcoming static fire testing. Following the Starship Flight 16 campaign in December 2026, SpaceX also conducted multiple Raptor engine test firings at McGregor between December 14 and 28. Future plans include the first ship-to-ship propellant transfer demonstration in Earth orbit next year.",
+   "created": "2026-12-31T10:34:27+00:00",
+   "headline": "SpaceX Prepares for Starship’s First Florida Launch",
+   "method": "gemini-youtube-url",
+   "model": "gemini-3.5-flash-lite",
+   "source": "NASASpaceflight",
+   "title": "SpaceX Prepares for Starship’s First Florida Launch | Starship Update"
+  }
+ },
+ "version": 1
+}
