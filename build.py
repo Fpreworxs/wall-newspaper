@@ -334,7 +334,6 @@ def duplicate_story(a, b):
     return False
 
 
-YOUTUBE_PREFIX = "https://www.youtube.com/feeds/videos.xml"
 
 VIDEO_URL = re.compile(r"(?:https?://|www\.)\S+|\b(?:youtu\.be|[\w-]+\.(?:com|net|org|to|de|gg|space|be))/\S*", re.I)
 VIDEO_PROMO = re.compile(
@@ -812,11 +811,11 @@ footer.foot {
   .day .none { font-size: clamp(14px, 1.7vmin, 36px); }
   .news { min-height: 0; justify-content: flex-start; display: flex; flex-direction: column; }
   .news-list { flex: 1 1 auto; grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(min-content, 1fr); gap: 0; }
-  .news-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; column-gap: 2vw; row-gap: 0.25vh; padding: 0.45vh 0; }
+  .news-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; column-gap: 2vw; row-gap: 0.45vh; padding: 0.9vh 0; }
   .news-item + .news-item { border-top: 1px solid #000; }
-  .news-item h3 { grid-column: 1 / -1; grid-row: 2; font-size: clamp(17px, 2.05vmin, 42px); }
-  .news-item .summary { grid-column: 1 / -1; grid-row: 3; font-size: clamp(15px, 1.62vmin, 34px); line-height: 1.26; }
-  .news-item .meta { grid-column: 1 / -1; grid-row: 1; align-self: baseline; font-size: clamp(12px, 1.25vmin, 26px); }
+  .news-item h3 { grid-column: 1 / -1; grid-row: 2; font-size: clamp(18px, 2.5vmin, 50px); }
+  .news-item .summary { grid-column: 1 / -1; grid-row: 3; font-size: clamp(16px, 2.05vmin, 41px); line-height: 1.3; }
+  .news-item .meta { grid-column: 1 / -1; grid-row: 1; align-self: baseline; font-size: clamp(12px, 1.4vmin, 28px); }
 }
 
 /* Landscape: 7 day columns */
@@ -831,14 +830,13 @@ footer.foot {
   .ev { font-size: clamp(13px, 2.1vmin, 46px); line-height: 1.16; margin-bottom: 0.9vh; padding-bottom: 0.4vh; border-bottom: 0.05vh solid #000; }
   .ev .et, .ev .en { display: block; }
   .day .none { font-size: clamp(12px, 1.5vmin, 32px); }
-  .news { min-height: 32vh; display: flex; flex-direction: column; }
-  .news-list { flex: 1 1 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2vw; padding: 0.4vh 0; }
-  .news-list:has(.news-item:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .news { min-height: 0; display: flex; flex-direction: column; }
+  .news-list { flex: 1 1 auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2vw; padding: 0.8vh 0; }
   .news-list:has(.news-item:only-child) { grid-template-columns: minmax(0, 1fr); }
-  .news-item { gap: 0.4em; }
-  .news-item h3 { font-size: clamp(17px, 2.05vmin, 42px); }
-  .news-item .summary { font-size: clamp(16px, 1.8vmin, 38px); }
-  .news-item .meta { margin-top: auto; font-size: clamp(12px, 1.2vmin, 26px); }
+  .news-item { display: flex; flex-direction: column; gap: 0.5em; }
+  .news-item h3 { font-size: clamp(17px, 2.8vmin, 56px); }
+  .news-item .summary { font-size: clamp(16px, 2.15vmin, 43px); line-height: 1.3; }
+  .news-item .meta { order: -1; margin-top: 0; font-size: clamp(12px, 1.3vmin, 28px); }
   .news-item + .news-item { border-left: 0.06vh solid #000; padding-left: 1.2vw; }
 }
 
@@ -870,12 +868,12 @@ footer.foot {
   .day .none { font-size: 16px; }
   .news { min-height: 0; display: block; overflow: visible; border-top: 3px solid #000; margin-top: 14px; padding-top: 12px; }
   .news-list { display: block; overflow: visible; padding: 0; }
-  .news-item { display: flex; flex-direction: column; gap: 5px; overflow: visible; padding: 12px 0; border-bottom: 1px solid #000; }
+  .news-item { display: flex; flex-direction: column; gap: 7px; overflow: visible; padding: 14px 0; border-bottom: 1px solid #000; }
   .news-item + .news-item { border-left: 0; border-top: 0; padding-left: 0; }
   .news-item:last-child { border-bottom: 0; }
-  .news-item h3 { display: block; -webkit-line-clamp: unset; overflow: visible; font-size: 20px; line-height: 1.2; margin-bottom: 2px; }
-  .news-item .summary { font-size: 17px; line-height: 1.4; color: #000; }
-  .news-item .meta { margin-top: 2px; font-size: 13px; }
+  .news-item h3 { display: block; -webkit-line-clamp: unset; overflow: visible; font-size: 23px; line-height: 1.2; margin-bottom: 2px; }
+  .news-item .summary { font-size: 18px; line-height: 1.4; color: #000; }
+  .news-item .meta { order: -1; margin-top: 0; font-size: 13px; }
   footer.foot { flex-direction: column; gap: 2px; font-size: 12px; margin-top: 12px; }
 }
 """
@@ -1086,7 +1084,7 @@ def pick_local(items, now_utc):
 
 
 def pick_news(sections, cfg=None, now_utc=None):
-    """Item 1: top Starship briefing; item 2: local Middelburg story; item 3: next Starship."""
+    """Two items: top Starship briefing, then the local Middelburg story (or next Starship)."""
     now_utc = now_utc or dt.datetime.now(dt.timezone.utc)
     epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
     starship = sorted(sections.get("starship", {}).get("items", []),
@@ -1107,28 +1105,23 @@ def pick_news(sections, cfg=None, now_utc=None):
             return True
         return False
 
-    add(starship, "starship")
+    if not add(starship, "starship"):
+        add(tech, "tech")
     local = pick_local(sections.get("local", {}).get("items", []), now_utc)
     if local:
         picked.append(local)
-    lead = next((it for it in picked if it.get("kind") == "starship"), None)
-    rest = starship
-    if lead is not None:
-        flights = set(re.findall(r"flight\s*(\d+)", " ".join([lead.get("title") or "", lead.get("summary") or "", lead.get("_full") or ""]), re.I))
-        if flights:
-            distinct = [it for it in starship if not (flights & set(re.findall(r"flight\s*(\d+)", " ".join([it.get("title") or "", it.get("summary") or "", it.get("_full") or ""]), re.I)))]
-            if distinct and max(starship_detail_score(it) for it in distinct) >= 6:
-                rest = distinct
-    if not add(rest, "starship"):
-        add(tech, "tech")
-    if len(picked) < 2:
-        for it in tech:
-            if len(picked) >= 2:
-                break
-            if it in picked:
-                continue
-            chosen = dict(it); chosen["kind"] = "tech"; picked.append(chosen)
-    return picked[:3]
+    else:
+        lead = next((it for it in picked if it.get("kind") == "starship"), None)
+        rest = starship
+        if lead is not None:
+            flights = set(re.findall(r"flight\s*(\d+)", " ".join([lead.get("title") or "", lead.get("summary") or "", lead.get("_full") or ""]), re.I))
+            if flights:
+                distinct = [it for it in starship if not (flights & set(re.findall(r"flight\s*(\d+)", " ".join([it.get("title") or "", it.get("summary") or "", it.get("_full") or ""]), re.I)))]
+                if distinct and max(starship_detail_score(it) for it in distinct) >= 6:
+                    rest = distinct
+        if not add(rest, "starship") and not add(starship, "starship"):
+            add(tech, "tech")
+    return picked[:2]
 
 
 def render_html(cfg, sections, now_local, built_iso, blob=None, news=None):
@@ -1206,7 +1199,7 @@ Gepubliceerd: {published}
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
 GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 BRIEFING_VERSION = 1
-MAX_GEMINI_CALLS_PER_RUN = 4
+MAX_GEMINI_CALLS_PER_RUN = 2
 RETRY_FAILED_AFTER = dt.timedelta(hours=12)
 CACHE_KEEP_DAYS = 60
 
@@ -1522,7 +1515,7 @@ def main():
 
     report, seen, sections = [], [], {}
     for section in cfg["sections"]:
-        if section.get("fallback") and sum(1 for i in pick_news(sections) if i["kind"] == "starship") >= 2:
+        if section.get("fallback") and len(pick_news(sections, cfg, now_utc)) >= 2 and pick_news(sections, cfg, now_utc)[0]["kind"] == "starship":
             items = []
         else:
             items = collect(section, cfg, now_utc, args.offline, seen, report)
