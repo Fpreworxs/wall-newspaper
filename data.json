@@ -1,65 +1,93 @@
 {
-  "built_at": "2026-12-31T10:08:56.068390+00:00",
-  "built_at_local": "2026-12-31T11:08:56.068390+01:00",
+  "built_at": "2026-12-31T10:19:51.422693+00:00",
+  "built_at_local": "2026-12-31T11:19:51.422693+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
       "items": [
         {
+          "title": "Starship Flight 16: Starship Reentry & Catch!",
+          "summary": "Starship Flight 16 features a critical double catch attempt at Starbase. See how SpaceX plans to recover both rocket stages. This mission marks a major test of full return capability for the vehicle. We cover the ascent profile, the deorbit burn, and the technical challenges of executing a simultaneous booster tower catch and ship landing at the launch site. Joined by Felix, Stefanie, and Joe Tegtmeyer, we analyze the engineering milestones required to pull off this orbital test flight.",
+          "link": "https://www.youtube.com/watch?v=IwYtjbOY2WQ",
+          "source": "What About It!?",
+          "published": "2026-12-22T22:18:06+00:00"
+        },
+        {
+          "title": "SpaceX Prepares for Starship’s First Florida Launch | Starship Update",
+          "summary": "For the first time ever, SpaceX has successfully caught both stages of Starship on the same mission. And now, the company wants to fly both vehicles again. Starship Flight 16 delivered a historic double catch at Starbase, with Booster 23 overcoming a Raptor engine issue during its landing burn and Ship 43 returning from orbit following the deployment of 24 Starlink satellites.",
+          "link": "https://www.youtube.com/watch?v=iWveneYZ1Vo",
+          "source": "NASASpaceflight",
+          "published": "2026-12-31T01:00:10+00:00"
+        },
+        {
           "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-          "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
+          "summary": "SpaceX made crucial breakthroughs with its Starship megarocket this year and continued to dominate global launch with the Falcon 9. But perhaps the biggest developments happened to SpaceX itself, which ended the year as a public company and began generating more revenue from AI than from rockets and satellites. One of the biggest space-related stories of the year — along with the return of humanity to the vicinity of the moon through NASA's epic Artemis II mission — was the matter of SpaceX…",
           "link": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
           "source": "Space.com",
           "published": "2026-12-29T13:00:00+00:00"
         },
         {
+          "title": "Starship Is About to Launch A Whole Lot More",
+          "summary": "This week in our Avid Space update, NASA has an emergency aboard the ISS, the Curiosity rover sets a new record, and with the holidays approaching, SpaceX makes history with the world's first full recovery of an entire orbital launch system!",
+          "link": "https://www.youtube.com/watch?v=EToC9IhRcYA",
+          "source": "Avid Space (LabPadre)",
+          "published": "2026-12-28T22:55:07+00:00"
+        },
+        {
           "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-          "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+          "summary": "SpaceX took another key step this week toward full and rapid reusability with the safe return of both the first and second stages of its massive Starship rocket. Now nearly a quarter of a century old, SpaceX has spent every year bending its every effort toward this goal. And what an effort it has been. Seeking to build not just the most powerful rocket in the world but to optimize it to launch, land, and launch again in short order is akin to taking the steepest path up the tallest mountain.",
           "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
           "source": "Ars Technica",
           "published": "2026-12-23T15:34:47+00:00"
         },
         {
           "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-          "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
+          "summary": "STARBASE, Texas — Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to Florida, where the company's next megarocket is being prepared for its first Space Coast liftoff in early 2027. SpaceX launched Starship Flight 16 from Pad 2, here at Starbase, on Tuesday (Dec. 21), and pulled off a double tower catch that began with a recovery of the giant rocket's Super Heavy booster (minutes after liftoff) and ended with a similar feat less than 24…",
           "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
           "source": "Space.com",
           "published": "2026-12-23T11:00:00+00:00"
         },
         {
-          "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-          "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275…",
-          "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-          "source": "Spaceflight Now",
-          "published": "2026-12-22T23:26:38+00:00"
-        },
-        {
           "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-          "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in…",
+          "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in North America, Oceania, and Asia. Rocket Lab is flying from New Zealand, SpaceX is flying from California and Texas, and Chinese providers are launching from three sites in China. Russia is also scheduled to launch a Soyuz from the far-western Plesetsk Cosmodrome.",
           "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
           "source": "NASASpaceflight",
           "published": "2026-12-22T22:59:33+00:00"
         },
         {
           "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-          "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+          "summary": "The engineer in charge of SpaceX's launch operations said something interesting during the company's live broadcast of the latest flight of the Starship mega-rocket Monday. Kiko Dontchev, SpaceX's vice president of launch, participated in a prerecorded interview at Launch Complex 39A, the seaside facility SpaceX leases from NASA at Kennedy Space Center, Florida.",
           "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
           "source": "Ars Technica",
           "published": "2026-12-22T03:49:39+00:00"
         },
         {
+          "title": "SpaceX Has Changed the Plan for Starship Flight 16!",
+          "summary": "SpaceX Has Changed the Plan for Starship Flight 16 and shared it this week, all as we count down to the final Starship mission of 2026! With Booster 23 and Ship 43 back at the launch site, we explore the latest vehicle preparations, the changes to the mission profile, and how SpaceX is increasing its chances of achieving the historic first double catch.",
+          "link": "https://www.youtube.com/watch?v=qg1FpKYTYtU",
+          "source": "Marcus House",
+          "published": "2026-12-19T12:01:37+00:00"
+        },
+        {
           "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-          "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship…",
+          "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship Flight 16 now fully stacked on Pad 2 at Starbase following the rollout and stacking of Ship 43, while Booster 24 has completed its first tanking test at Launch Complex 39A (LC-39A) in Florida. Booster 23 was lifted onto the Pad 2 launch mount overnight into Friday, and Ship 43 rolled out and was stacked atop the booster early Saturday morning.",
           "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
           "source": "NASASpaceflight",
           "published": "2026-12-19T06:01:22+00:00"
         },
         {
           "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+          "summary": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX rolled Starship's stainless steel Super Heavy booster to Launch Complex 39A in the predawn hours Thursday, then lifted it onto a launching stand for checkouts.",
           "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
           "source": "Ars Technica",
           "published": "2026-12-18T21:06:44+00:00"
+        },
+        {
+          "title": "SpaceX Reveals How It Fixed Starship! One Second Will Decide Flight 16!",
+          "summary": "Starship Flight 16 is go for Sunday, December 20. SpaceX wants to catch Booster 23 on Sunday and Ship 43 on Monday, both with the same tower at Starbase. The FAA license is signed and the window opens at 3 p.m. Central. Plus: Ship 46 is stacked, Ship 45 is at Massey's, and Booster 24 has arrived in Florida.",
+          "link": "https://www.youtube.com/watch?v=AbJI-MDIUNc",
+          "source": "What About It!?",
+          "published": "2026-12-18T13:53:49+00:00"
         }
       ]
     },
@@ -70,31 +98,71 @@
   },
   "displayed": [
     {
-      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-      "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
-      "source": "Space.com",
-      "published": "2026-12-29T13:00:00+00:00",
+      "title": "Starship Flight 16: Starship Reentry & Catch!",
+      "summary": "Starship Flight 16 features a critical double catch attempt at Starbase. See how SpaceX plans to recover both rocket stages. This mission marks a major test of full return capability for the vehicle. We cover the ascent profile, the deorbit burn, and the technical challenges of executing a simultaneous booster tower catch and ship landing at the launch site. Joined by Felix, Stefanie, and Joe Tegtmeyer, we analyze the engineering milestones required to pull off this orbital test flight.",
+      "link": "https://www.youtube.com/watch?v=IwYtjbOY2WQ",
+      "source": "What About It!?",
+      "published": "2026-12-22T22:18:06+00:00",
       "kind": "starship"
     },
     {
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T15:34:47+00:00",
-      "kind": "starship"
-    },
-    {
-      "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-      "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-      "source": "Space.com",
-      "published": "2026-12-23T11:00:00+00:00",
+      "title": "SpaceX Prepares for Starship’s First Florida Launch | Starship Update",
+      "summary": "For the first time ever, SpaceX has successfully caught both stages of Starship on the same mission. And now, the company wants to fly both vehicles again. Starship Flight 16 delivered a historic double catch at Starbase, with Booster 23 overcoming a Raptor engine issue during its landing burn and Ship 43 returning from orbit following the deployment of 24 Starlink satellites.",
+      "link": "https://www.youtube.com/watch?v=iWveneYZ1Vo",
+      "source": "NASASpaceflight",
+      "published": "2026-12-31T01:00:10+00:00",
       "kind": "starship"
     }
   ],
   "feeds": [
+    {
+      "section": "starship",
+      "name": "What About It!?",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1XvxnHFtWruS9egyFasP1Q",
+      "status": "ok (7 items)",
+      "kept": 2,
+      "filtered": 0
+    },
+    {
+      "section": "starship",
+      "name": "CSI Starbase",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy6Q9UCG7Wa-N7nht2BFrHA",
+      "status": "ok (10 items)",
+      "kept": 0,
+      "filtered": 0
+    },
+    {
+      "section": "starship",
+      "name": "NASASpaceflight",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSUu1lih2RifWkKtDOJdsBA",
+      "status": "ok (2 items)",
+      "kept": 1,
+      "filtered": 1
+    },
+    {
+      "section": "starship",
+      "name": "Avid Space (LabPadre)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFwMITSkc1Fms6PoJoh1OUQ",
+      "status": "ok (9 items)",
+      "kept": 2,
+      "filtered": 1
+    },
+    {
+      "section": "starship",
+      "name": "Starship Gazer",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBVnapKtPTNYl4phaGXxYng",
+      "status": "ok (11 items)",
+      "kept": 0,
+      "filtered": 0
+    },
+    {
+      "section": "starship",
+      "name": "Marcus House",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBNHHEoiSF8pcLgqLKVugOw",
+      "status": "ok (15 items)",
+      "kept": 2,
+      "filtered": 0
+    },
     {
       "section": "starship",
       "name": "NASASpaceflight",
@@ -157,7 +225,7 @@
       "url": "https://arstechnica.com/space/feed/",
       "status": "ok (20 items)",
       "kept": 3,
-      "filtered": 13
+      "filtered": 9
     }
   ],
   "agenda": "encrypted"

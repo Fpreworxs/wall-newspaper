@@ -89,13 +89,13 @@ footer.foot {
   .ev .et { min-width: 3em; }
   .day.today { background: #000; color: #fff; padding-left: 0.8vw; padding-right: 0.8vw; }
   .day .none { font-size: clamp(14px, 1.7vmin, 36px); }
-  .news { min-height: 30vh; justify-content: flex-start; display: flex; flex-direction: column; }
+  .news { min-height: 36vh; justify-content: flex-start; display: flex; flex-direction: column; }
   .news-list { flex: 1 1 auto; grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(min-content, 1fr); gap: 0; }
   .news-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; column-gap: 2vw; row-gap: 0.35vh; padding: 0.75vh 0; }
   .news-item + .news-item { border-top: 1px solid #000; }
-  .news-item h3 { grid-column: 1; grid-row: 1; font-size: clamp(18px, 2.25vmin, 46px); }
-  .news-item .summary { grid-column: 1 / -1; grid-row: 2; font-size: clamp(16px, 1.95vmin, 40px); }
-  .news-item .meta { grid-column: 2; grid-row: 1; align-self: baseline; font-size: clamp(12px, 1.25vmin, 26px); }
+  .news-item h3 { grid-column: 1 / -1; grid-row: 2; font-size: clamp(18px, 2.25vmin, 46px); }
+  .news-item .summary { grid-column: 1 / -1; grid-row: 3; font-size: clamp(16px, 1.9vmin, 39px); }
+  .news-item .meta { grid-column: 1 / -1; grid-row: 1; align-self: baseline; font-size: clamp(12px, 1.25vmin, 26px); }
 }
 
 /* Landscape: 7 day columns */
@@ -110,8 +110,8 @@ footer.foot {
   .ev { font-size: clamp(13px, 2.1vmin, 46px); line-height: 1.16; margin-bottom: 0.9vh; padding-bottom: 0.4vh; border-bottom: 0.05vh solid #000; }
   .ev .et, .ev .en { display: block; }
   .day .none { font-size: clamp(12px, 1.5vmin, 32px); }
-  .news { min-height: 27vh; display: flex; flex-direction: column; }
-  .news-list { flex: 1 1 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.6vw; padding: 0.4vh 0; }
+  .news { min-height: 32vh; display: flex; flex-direction: column; }
+  .news-list { flex: 1 1 auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2vw; padding: 0.4vh 0; }
   .news-item { gap: 0.4em; }
   .news-item h3 { font-size: clamp(17px, 2.05vmin, 42px); }
   .news-item .summary { font-size: clamp(16px, 1.8vmin, 38px); }
@@ -161,7 +161,7 @@ footer.foot {
 <div class="page">
 <header class="masthead">
   <h1>De Muurkrant</h1>
-  <div class="mast-line"><span class="date">donderdag 31 december 2026</span><span class="place">Middelburg</span><span class="updated">Bijgewerkt 11:08</span></div>
+  <div class="mast-line"><span class="date">donderdag 31 december 2026</span><span class="place">Middelburg</span><span class="updated">Bijgewerkt 11:19</span></div>
 </header>
 <main class="private">
   <p class="locked-msg">Agenda vergrendeld</p>
@@ -175,14 +175,13 @@ footer.foot {
 <section class="news">
   <h2 class="col-title">Nieuws</h2>
   <div class="news-list">
-<article class="news-item"><h3>What has SpaceX become? How Elon Musk&#x27;s company changed in a transformative 2026</h3><p class="summary">In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.</p><span class="meta">Space.com · gisteren</span></article>
-<article class="news-item"><h3>Starship’s triumph in Texas this week is a victory for NASA, too</h3><p class="summary">Starship may be an absurd lunar lander, but NASA needs it to succeed.</p><span class="meta">Ars Technica · 7 dagen geleden</span></article>
-<article class="news-item"><h3>What&#x27;s next for Starship? SpaceX&#x27;s giant rocket is headed to the historic Space Coast in Florida for next launch</h3><p class="summary">Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.</p><span class="meta">Space.com · 7 dagen geleden</span></article>
+<article class="news-item"><h3>Starship Flight 16: Starship Reentry &amp; Catch!</h3><p class="summary">Starship Flight 16 features a critical double catch attempt at Starbase. See how SpaceX plans to recover both rocket stages. This mission marks a major test of full return capability for the vehicle. We cover the ascent profile, the deorbit burn, and the technical challenges of executing a simultaneous booster tower catch and ship landing at the launch site. Joined by Felix, Stefanie, and Joe Tegtmeyer, we analyze the engineering milestones required to pull off this orbital test flight.</p><span class="meta">VIDEO · What About It!? · 8 dagen geleden</span></article>
+<article class="news-item"><h3>SpaceX Prepares for Starship’s First Florida Launch | Starship Update</h3><p class="summary">For the first time ever, SpaceX has successfully caught both stages of Starship on the same mission. And now, the company wants to fly both vehicles again. Starship Flight 16 delivered a historic double catch at Starbase, with Booster 23 overcoming a Raptor engine issue during its landing burn and Ship 43 returning from orbit following the deployment of 24 Starlink satellites.</p><span class="meta">VIDEO · NASASpaceflight · 9 uur geleden</span></article>
   </div>
 </section>
 <footer class="foot"><span>Nieuws via RSS van de genoemde bronnen</span><span>Agenda alleen zichtbaar met de persoonlijke link</span></footer>
 </div>
-<script type="application/json" id="agenda-enc">{"v":1,"alg":"A256GCM","iv":"DsZlAmCsbZKBtqVM","ct":"FCs4NigLX4XryL0TFgqVk8EbcTiDfWDZS_SVPFTnrxMiQA7kaCBPTte5gInwh3RasPjnSX37kjXSbv8qHrjed0RnNxKu_KJFglxCNDmKnCZJU-c9o4Y7w1Uf8LVFZZK8FMlX7azYX4-OSI1G42W8mubStdtuoZUnwtW7whs6_Mc9fVFyUkEvFqBN7L73750asxh6IxVEQEMpPmMYvsCJQFZaOR-VFhTfxCmGC_QGOcfWs9s3TSUNgJsLcvze1QUPgfsFeCG8HW-UXJhaWNC0tT3eKan8IGoj__at0tA2qlkPNlsea-c9NVlslVdcMkieaxdVMJd_79ZFqeU6q8NgmnDCQRiKstXKt3-qRvl61Azt1wJfZV-vc0Rr70psyWzQQNDFccDks7iYhMhbcQhHpA8qzZW4wE2i-aWCsUWEY3EvTa5ojNhA8sfNsW4uIrzIfKP-1sSjjXwId29LI6NbceECu82C_PkSQe9aVBNodMwY6QF4SnNF6axWugC5AyhUU3zEISW5mlznKmNRwRwOnPbqS132L4YSFEU2RmONh1kICNUQiE8lWFMzBetKAQiYA9kNpXGZKEW6RAWipQxaiM7DmA7nKHLd0zTRjiKUT0VtBa1xzjXJUwZqLUDW7wyolWKRiDTRk4dJGQ3XzipFGVQbcMzD-5RTVrLvDaB-3pT6gH6c-bDNQZ74WwFOhtGBOcMeNOVEghrz0wnP9s3VaXF3G0sJTOYD3EsHO5OjykDzcPkkOosM35807QRW-0_ekb7JUVOz2eRqsLR87d_8ubr6wNzx8wo6rbZxqEFnH3E3CjYy1st8G4yi7I06C8Kic2sgSszbbIiZc3AnAo0i6DMhhe5WaaqAkSVREqIg-kZn8LchZA_-MlwR1_dPWifWSf2PIbKfdH8u4q292Gj1fD-XJOsfD8ql_LRKhADrW-sjNZrMbAe4UCFgAOSHcfHTUqbZa6s4ihDdJZRdaFmtZPd6uw6Nub8znDDBzMHDDswD2y_MqgGumBsbDSVYp9x1SQ0FWw67Ti-DKJo2sG2Lao1Bh3jALeMxbSubPQglJPgydgtaX3VifgmiGHIX6Dc0WNy-uxSXWrPqK0lXM2WNBvP7XccOGjLEDTqWVzZaLpREFl3-eRmFr3PKlwT-fXV-3ZCy11veEd38yWTjmpgCaGks4Y2vGaBZg30ubz87lDFykEWivBM1pUWvfk0EQTwCmGOYzOd06FzUX4OIHX2S0tV0s-k"}</script>
+<script type="application/json" id="agenda-enc">{"v":1,"alg":"A256GCM","iv":"vjrbj1O7sArJMQQj","ct":"7ulWB0v4-26CGHHPg4qbN4bxfmamSmrsZ5e4020JpF5xl3xbiNEnN4CuFagyfsp1nzfqoNJZ-knam1klKs5mebjAMAidS96Pc3oK9g0RLZJp5fEAYvtmz_aiOhi22GpJyLgJKQ7g-KuKPSP0usZQnCc3yGD5X3H0WHuA0mpFseE4LZxo62cqDtMqm_3kC6SUJBYFNzoFSqeowYu4dK54xHCl0roIsPaczWxZSPckATyRkTK85KzuyESt8TfhxBOjaqP5mOgT3Q0AavAdd-LqCzlELj_9UZr6IPF_FR6F-laHd5bn0CE_Si0-8oa4Eq6B8A1iwsjceg1srU0JtuaS2VXlTOYuA_qeiF8cqBSR4zrm62Mg8rNLV2ywwdGqHVjKxE7iZPhPo80mD5dyXpwdDIlzrWQtAs8DXd7PzprR3PChVTO4369Xo74szyPNj5EahDlmIRv0H-0CmYrSsB5xzw9_a4ifI0pwYbNOYKKfppqeUP7-ZaMj0l_xgkaVcLuRsHS9YB1up6Vq-q1OH8N-kfWMJjOoBC_ZgMObPc97ZTrGi42y9muPw2N58xLOrnvVXYES96nRthn9zS9QT8vahL7MgHJKN_3iAOhkOX-NQZM8iuAmBV6EgLSS1m2lRiNU9kNoHs6s0tObngYCt7rOi_ID6r4CohHZKNwkb0Q-EhuIOI3DPqNa5541SncDmUNeBDze9ZqaLa74y2YUVf5KH9ZmFzrM_ojz6NBP-gV-805N-40_klvi7ntVFJmMFnzLEvOmKeqGJedzaUnpnmHLG49R7JLAeckmXGXppeEgzmmlECpDlH5xvCU0c7xRvP59t6ErZ1rk8ZK9pLlIRhyI7v3VQv3MJ5hr_ruKZ4-gikOeGuLDEg5RqCUcF_gJnfQUUPjRSqhJXF_3NJ6l9J-rlbqZ4bGO14GkteWiNVF0md1XfYjET8ePkTGDHr8p01vCufKPpAqc9OUo7eASKsXztjW9Ioi_S1lrZuhU7Mv8QW11SiBUJB4nVcwsHHxU9_wsgj6pDZaPX3PftsJ6NWKCgWU5eTq-K0lNeLKs6QmGYIOI6rRtcW6pRxCGO91AjVE9iCjFrMXtWXIyl5sbQ5k1brqf8_4-a77YL7gplxVMyhn4yYs7vPXZZLhIPU5CT_wELUUKwOCzwYNyf5ERGU4FpYtZzfvGwjq_vF0nmBMpRZ5QuI13sE4d9yUJ0BZBP_EcNE1gRSiGEAKVTC7UYqWOzvZBI_o"}</script>
 <script>
 (function () {
   "use strict";
