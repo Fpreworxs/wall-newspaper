@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-31T06:14:59.530359+00:00",
-  "built_at_local": "2026-12-31T07:14:59.530359+01:00",
+  "built_at": "2026-12-31T07:09:45.338489+00:00",
+  "built_at_local": "2026-12-31T08:09:45.338489+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -95,6 +95,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Sint Philipsland kan weer naar de kroeg, dankzij een rondje van het dorp",
+          "summary": "Sint Philipsland heeft sinds vier jaar weer een café.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19040748/sint-philipsland-kan-weer-naar-de-kroeg-dankzij-een-rondje-van-het-dorp",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-31T05:26:48+00:00"
+        },
+        {
           "title": "Goedemorgen! Carbidschieten, slabberjannen en nieuwe plek voor ambachtscentrum",
           "summary": "Dit is het Zeeuwse nieuws van donderdag 31 december.",
           "link": "https://www.omroepzeeland.nl/nieuws/19073388/goedemorgen-carbidschieten-slabberjannen-en-nieuwe-plek-voor-ambachtscentrum",
@@ -123,46 +130,39 @@
           "published": "2026-12-30T18:59:15+00:00"
         },
         {
+          "title": "Van internationale top in Ritthem tot aardappel in Geersdijk: dit zijn de nieuwe kunstwerken van 2026",
+          "summary": "Deze openbare kunstwerken kwamen er in 2026 in Zeeland bij. Plus één die erbij kwam en weer verdween.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071045/van-internationale-top-in-ritthem-tot-aardappel-in-geersdijk-dit-zijn-de-nieuwe-kunstwerken-van-2026",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T18:00:36+00:00"
+        },
+        {
+          "title": "Politie bereidt zich voor op onrustige oudjaarsnacht: 'We verwachten niet dat het muisstil wordt'",
+          "summary": "Politie draait drukste dienst van het jaar tijdens jaarwisseling.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19054857/politie-bereidt-zich-voor-op-onrustige-oudjaarsnacht-we-verwachten-niet-dat-het-muisstil-wordt",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T17:31:57+00:00"
+        },
+        {
+          "title": "Gewone dolfijn aangespoeld op het strand bij Westkapelle",
+          "summary": "De dolfijn spoelde vanmiddag dood aan op het strand.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19074174/gewone-dolfijn-aangespoeld-op-het-strand-bij-westkapelle",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T16:31:56+00:00"
+        },
+        {
+          "title": "Een culturele plek laagdrempelig maken? 'Een keuken en een tuin, dat is het geheim'",
+          "summary": "Zo'n vijftien kunstenaars werken aan hun projecten in de culturele broedplaats die vorig jaar open ging.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19053543/een-culturele-plek-laagdrempelig-maken-een-keuken-en-een-tuin-dat-is-het-geheim",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T16:18:30+00:00"
+        },
+        {
           "title": "Penningmeester verduistert ruim 30.000 euro, maar betaalt alles terug",
           "summary": "46-jarige vrouw was penningmeester bij Koewacht en stichting Cowcity.",
           "link": "https://www.omroepzeeland.nl/nieuws/19073184/penningmeester-verduistert-ruim-30000-euro-maar-betaalt-alles-terug",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T15:38:29+00:00"
-        },
-        {
-          "title": "Asielopvang, kerncentrales en de bonnetjes van Martin Bos: dit was het politieke jaar in Zeeland",
-          "summary": "Politieke verslaggevers van Omroep Zeeland blikken terug op een bewogen politiek jaar in Zeeland.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073190/asielopvang-kerncentrales-en-de-bonnetjes-van-martin-bos-dit-was-het-politieke-jaar-in-zeeland",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T15:17:50+00:00"
-        },
-        {
-          "title": "Meeste verkeersdoden in Zeeland sinds 2014, de helft was jonger dan dertig",
-          "summary": "Het afgelopen jaar kwamen 24 mensen om in het verkeer in Zeeland, het hoogste aantal doden in twaalf jaar.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19070172/meeste-verkeersdoden-in-zeeland-sinds-2014-de-helft-was-jonger-dan-dertig",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T14:26:15+00:00"
-        },
-        {
-          "title": "Raad van State zet streep door beroep actiegroep; uitbreiding Landal kan doorgaan",
-          "summary": "Beroep niet ontvankelijk verklaard.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073334/raad-van-state-zet-streep-door-beroep-actiegroep-uitbreiding-landal-kan-doorgaan",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T13:50:21+00:00"
-        },
-        {
-          "title": "Seksueel misbruik maakte einde aan Renalds voetbaldroom: 'Ik dacht dat ik de enige was'",
-          "summary": "Oud-voetballer vertelt in videopodcastserie POV over zijn ervaringen met misbruik.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19034331/seksueel-misbruik-maakte-einde-aan-renalds-voetbaldroom-ik-dacht-dat-ik-de-enige-was",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T11:58:44+00:00"
-        },
-        {
-          "title": "Jan Paul van Hecke over zijn bijzondere jaar: WK, toptransfer én een tweeling",
-          "summary": "Jan Paul van Hecke blikt terug op een enerverend 2026, waarin hij een WK speelde, een toptransfer maakte en vader werd van een tweeling",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053990/jan-paul-van-hecke-over-zijn-bijzondere-jaar-wk-toptransfer-en-een-tweeling",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T10:24:46+00:00"
         }
       ]
     }
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 22,
-      "filtered": 18
+      "kept": 21,
+      "filtered": 19
     },
     {
       "section": "local",
