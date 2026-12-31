@@ -1,6 +1,8 @@
 name: Probe YouTube transcripts
 
 on:
+  push:
+    branches: [probe-transcripts]
   workflow_dispatch:
 
 permissions:
