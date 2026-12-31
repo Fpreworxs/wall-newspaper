@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-31T08:11:47.541262+00:00",
-  "built_at_local": "2026-12-31T09:11:47.541262+01:00",
+  "built_at": "2026-12-31T09:09:34.595370+00:00",
+  "built_at_local": "2026-12-31T10:09:34.595370+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-30T10:00:00+00:00"
         },
         {
-          "title": ".Community - Slechtst gelezen 2026: de 521 nieuwsberichten die tweakers links lieten liggen",
-          "summary": "Zelfs de meest nieuwsgierige tweakers slaan weleens een bericht over. Dit zijn de nieuwsberichten die tweakers in 2026 massaal oversloegen.",
-          "link": "https://tweakers.net/reviews/15766/slechtst-gelezen-2026-de-521-nieuwsberichten-die-tweakers-links-lieten-liggen.html",
+          "title": "ASN Bank weigert tijdelijk nieuwe klanten vanwege cyberdreiging",
+          "summary": "ASN Bank neemt tijdelijk geen nieuwe klanten aan die een betaal- of spaarrekening willen openen of een verzekering willen afsluiten. Volgens de Nederlandse bank is deze maatregel nodig omdat er een 'aanhoudende dreiging van cybercriminaliteit' is. De afgelopen week zijn er meerdere cyberincidenten bij Nederlandse en Belgische banken gemeld.",
+          "link": "https://tweakers.net/nieuws/256024/asn-bank-weigert-tijdelijk-nieuwe-klanten-vanwege-cyberdreiging.html",
           "source": "Tweakers",
-          "published": "2026-12-31T05:00:00+00:00"
+          "published": "2026-12-31T08:52:13+00:00"
         },
         {
           "title": "Our top 20 stories of the year",
@@ -95,9 +95,16 @@
       "title": "Zeeland",
       "items": [
         {
-          "title": "Onstuimig afscheid van 2026, nat begin van 2027",
+          "title": "Dit was 2026: een jaar met een zwart randje, sportief succes voor Van Hecke en bezoek van Zelensky",
+          "summary": "Een overzicht van het Zeeuwse nieuws per maand.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033743/dit-was-2026-een-jaar-met-een-zwart-randje-sportief-succes-voor-van-hecke-en-bezoek-van-zelensky",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-31T08:55:44+00:00"
+        },
+        {
+          "title": "Doe je mee aan de nieuwjaarsduik? Dan wil je dit bericht waarschijnlijk niet zien",
           "summary": "Weersvoorspelling voor komende jaarwisseling: het gaat waaien en het wordt wat kouder.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19072593/onstuimig-afscheid-van-2026-nat-begin-van-2027",
+          "link": "https://www.omroepzeeland.nl/nieuws/19072593/doe-je-mee-aan-de-nieuwjaarsduik-dan-wil-je-dit-bericht-waarschijnlijk-niet-zien",
           "source": "Omroep Zeeland",
           "published": "2026-12-31T07:24:47+00:00"
         },
@@ -116,9 +123,9 @@
           "published": "2026-12-31T05:11:13+00:00"
         },
         {
-          "title": "Tientallen deelnemers strijden om titel Koning(in) Slabberjannen 2026 in Oudelande: 'Mijn motto is om heel Nederland te laten Slaberjannen'",
+          "title": "Tientallen deelnemers strijden om titel Koning(in) Slabberjannen 2026 in Oudelande: 'Mijn motto is om heel Nederland te laten Slabberjannen'",
           "summary": "Het doel: een gezellige avond.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073796/tientallen-deelnemers-strijden-om-titel-koningin-slabberjannen-2026-in-oudelande-mijn-motto-is-om-heel-nederland-te-laten-slaberjannen",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073796/tientallen-deelnemers-strijden-om-titel-koningin-slabberjannen-2026-in-oudelande-mijn-motto-is-om-heel-nederland-te-laten-slabberjannen",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T20:46:47+00:00"
         },
@@ -156,13 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19074174/gewone-dolfijn-aangespoeld-op-het-strand-bij-westkapelle",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T16:31:56+00:00"
-        },
-        {
-          "title": "Een culturele plek laagdrempelig maken? 'Een keuken en een tuin, dat is het geheim'",
-          "summary": "Zo'n vijftien kunstenaars werken aan hun projecten in de culturele broedplaats die vorig jaar open ging.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053543/een-culturele-plek-laagdrempelig-maken-een-keuken-en-een-tuin-dat-is-het-geheim",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T16:18:30+00:00"
         }
       ]
     }
