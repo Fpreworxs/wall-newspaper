@@ -1,204 +1,163 @@
 {
-  "built_at": "2026-12-31T09:59:06.986572+00:00",
-  "built_at_local": "2026-12-31T10:59:06.986572+01:00",
+  "built_at": "2026-12-31T10:08:56.068390+00:00",
+  "built_at_local": "2026-12-31T11:08:56.068390+01:00",
   "sections": {
-    "general": {
-      "title": "Algemeen nieuws",
+    "starship": {
+      "title": "Starship",
       "items": [
         {
-          "title": "Enkhuizer Almanak gered: toch nieuwe editie van 432 jaar oude volksencyclopedie",
-          "summary": "Met veel ouderwets handwerk hebben twee journalisten de aloude Enkhuizer Almanak gered. Tegen alle verwachtingen in is toch de 432ste editie van het oudste jaarboekje van Nederland verschenen.",
-          "link": "https://nos.nl/l/2645967",
-          "source": "NOS",
-          "published": "2026-12-31T08:59:39+00:00"
+          "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+          "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+          "source": "Space.com",
+          "published": "2026-12-29T13:00:00+00:00"
         },
         {
-          "title": "Man schiet na racistische berichten negenjarig Roma-meisje dood in Hongarije",
-          "summary": "Een 56-jarige man heeft een negenjarig Roma-meisje doodgeschoten in een dorp in het westen van Hongarije, meldt premier Péter Magyar donderdag op sociale media. De verdachte is opgepakt.",
-          "link": "https://www.nu.nl/buitenland/6421439/man-schiet-na-racistische-berichten-negenjarig-roma-meisje-dood-in-hongarije.html",
-          "source": "NU.nl",
-          "published": "2026-12-31T09:30:21+00:00"
+          "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+          "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+          "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+          "source": "Ars Technica",
+          "published": "2026-12-23T15:34:47+00:00"
         },
         {
-          "title": "‘Dertien schepen getroffen door Iraanse zeemijnen in Straat van Hormuz’",
-          "summary": "De Iraanse krijgsmacht claimt dat dertien schepen ten oosten van de Straat van Hormuz zijn getroffen door zeemijnen. En de Amerikaanse president Donald Trump overweegt ‘serieus’ om opnieuw grootschalige militaire…",
-          "link": "https://www.ad.nl/buitenland/liveblog-oorlog-midden-oosten~ac528ac3/",
-          "source": "AD",
-          "published": "2026-12-31T09:35:00+00:00"
+          "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+          "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+          "source": "Space.com",
+          "published": "2026-12-23T11:00:00+00:00"
         },
         {
-          "title": "Man schiet Roma meisje (9) dood in Hongarije, had mogelijk racistisch motief",
-          "summary": "In het westen van Hongarije is gisteravond een 9-jarige meisje doodgeschoten. Het slachtoffer was volgens premier Magyar afkomstig uit de Roma gemeenschap, de grootste etnische minderheid van het land.",
-          "link": "https://nos.nl/l/2645966",
-          "source": "NOS",
-          "published": "2026-12-31T08:59:23+00:00"
+          "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+          "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275…",
+          "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+          "source": "Spaceflight Now",
+          "published": "2026-12-22T23:26:38+00:00"
         },
         {
-          "title": "Man klaagt Andrea Bocelli aan na diefstal in Toscaanse villa van zanger",
-          "summary": "Een man die verbleef in de Toscaanse villa van Andrea Bocelli, heeft de Italiaanse zanger aangeklaagd. Adam Kenner zegt dat tijdens zijn verblijf persoonlijke bezittingen ter waarde van 500.000 dollar zijn gestolen.",
-          "link": "https://www.nu.nl/achterklap/6421438/man-klaagt-andrea-bocelli-aan-na-diefstal-in-toscaanse-villa-van-zanger.html",
-          "source": "NU.nl",
-          "published": "2026-12-31T08:44:47+00:00"
+          "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+          "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in…",
+          "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+          "source": "NASASpaceflight",
+          "published": "2026-12-22T22:59:33+00:00"
         },
         {
-          "title": "Guterres neemt afscheid van verlamde VN: ‘Onvolmaakt, maar onmisbaar’",
-          "summary": "Tien jaar lang was António Guterres secretaris-generaal van de Verenigde Naties. Welke erfenis laat de Portugees na?",
-          "link": "https://www.ad.nl/buitenland/guterres-neemt-afscheid-van-verlamde-vn-onvolmaakt-maar-onmisbaar~a8f4fdf2/",
-          "source": "AD",
-          "published": "2026-12-31T09:30:05+00:00"
+          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+          "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+          "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+          "source": "Ars Technica",
+          "published": "2026-12-22T03:49:39+00:00"
         },
         {
-          "title": "Tientallen vermisten in Indiaas dorp na lawine, hoop op overlevenden klein",
-          "summary": "In een dorp in het Indiase deel van Kasjmir worden tientallen mensen vermist na een lawine. In het afgelegen dorp Sheikh zijn huizen bedolven onder de sneeuw.",
-          "link": "https://nos.nl/l/2645960",
-          "source": "NOS",
-          "published": "2026-12-31T08:35:43+00:00"
+          "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+          "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship…",
+          "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+          "source": "NASASpaceflight",
+          "published": "2026-12-19T06:01:22+00:00"
         },
         {
-          "title": "Australische supermarktketen loopt honderden miljoenen mis door hack",
-          "summary": "De Australische supermarktketen Woolworths is door de cyberaanval van eerder deze maand omgerekend 605 miljoen euro misgelopen. De grootste keten van het land moest vlak voor de drukke kerstperiode noodgedwongen…",
-          "link": "https://www.nu.nl/economie/6421434/australische-supermarktketen-loopt-honderden-miljoenen-mis-door-hack.html",
-          "source": "NU.nl",
-          "published": "2026-12-31T08:13:20+00:00"
-        },
-        {
-          "title": "Zo voorkom je dat zonnestroom niks oplevert: deze keuzes maken het verschil",
-          "summary": "Zonnepanelen leveren minder op nu de salderingsregeling is gestopt. Wat verandert er, hoe profiteer je nog van zonnepanelen en kun je ze uitzetten?",
-          "link": "https://www.ad.nl/wonen/zo-voorkom-je-dat-zonnestroom-niks-oplevert-deze-keuzes-maken-het-verschil~a5217155/",
-          "source": "AD",
-          "published": "2026-12-31T09:15:00+00:00"
-        },
-        {
-          "title": "Weer 'vuurwerkmitrailleurs' in Floradorp en Schilderswijk? Bewoners weten het niet",
-          "summary": "\"Normaal gesproken moet je hier om 22.00 uur wel weg zijn\". Dat zegt een oliebollenverkoper in de Haagse Transvaal, waar vorig jaar hulpverleners werden bekogeld met zwaar vuurwerk.",
-          "link": "https://nos.nl/l/2645959",
-          "source": "NOS",
-          "published": "2026-12-31T08:34:28+00:00"
-        },
-        {
-          "title": "Trump weert Chinese auto's tot 2042 uit Verenigde Staten",
-          "summary": "President Donald Trump heeft wetgeving ondertekend die Chinese auto's tot ten minste 2042 verbiedt in de Verenigde Staten. Dat heeft een functionaris van het Witte Huis aan persbureau Reuters laten weten.",
-          "link": "https://www.nu.nl/economie/6421430/trump-weert-chinese-autos-tot-2042-uit-verenigde-staten.html",
-          "source": "NU.nl",
-          "published": "2026-12-31T07:25:09+00:00"
-        },
-        {
-          "title": "Cybercrimineel vuurt honderden hackpogingen via één apparaat af, ASN sluit deuren voor nieuwe klanten",
-          "summary": "Honderden hackpogingen achter elkaar, allemaal vanaf één apparaat. Met die agressieve nieuwe methode bestoken cybercriminelen de afgelopen weken de Nederlandse financiële sector.",
-          "link": "https://www.ad.nl/economie/cybercrimineel-vuurt-honderden-hackpogingen-via-een-apparaat-af-asn-sluit-deuren-voor-nieuwe-klanten~ac64339af/",
-          "source": "AD",
-          "published": "2026-12-31T09:01:00+00:00"
+          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "source": "Ars Technica",
+          "published": "2026-12-18T21:06:44+00:00"
         }
       ]
     },
-    "local": {
-      "title": "Zeeland",
-      "items": [
-        {
-          "title": "Van hippie sleep in van één gulden tot roemrucht poppodium: 55 jaar De Piek",
-          "summary": "Documentaire Het Zweet Druipt van de Muren laat zien hoe vrijwilligers De Piek in Vlissingen in leven houden.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033098/van-hippie-sleep-in-van-een-gulden-tot-roemrucht-poppodium-55-jaar-de-piek",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-31T09:52:06+00:00"
-        },
-        {
-          "title": "Doe je mee aan de nieuwjaarsduik? Dan wil je dit bericht waarschijnlijk niet zien",
-          "summary": "Weersvoorspelling voor komende jaarwisseling: het gaat waaien en het wordt wat kouder.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19072593/doe-je-mee-aan-de-nieuwjaarsduik-dan-wil-je-dit-bericht-waarschijnlijk-niet-zien",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-31T07:24:47+00:00"
-        },
-        {
-          "title": "Angela woont met plezier in Fokusappartement, maar toch is er leegstand: 'Ik gun dit geluk iedereen'",
-          "summary": "Zelfstandig blijven wonen, maar met zorg. Angela Maas vindt het ontzettend fijn, toch zijn niet alle appartementen gevuld",
-          "link": "https://www.omroepzeeland.nl/nieuws/19070625/angela-woont-met-plezier-in-fokusappartement-maar-toch-is-er-leegstand-ik-gun-dit-geluk-iedereen",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T19:58:54+00:00"
-        },
-        {
-          "title": "Van internationale top in Ritthem tot aardappel in Geersdijk: dit zijn de nieuwe kunstwerken van 2026",
-          "summary": "Deze openbare kunstwerken kwamen er in 2026 in Zeeland bij. Plus één die erbij kwam en weer verdween.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071045/van-internationale-top-in-ritthem-tot-aardappel-in-geersdijk-dit-zijn-de-nieuwe-kunstwerken-van-2026",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T18:00:36+00:00"
-        },
-        {
-          "title": "Politie bereidt zich voor op onrustige oudjaarsnacht: 'We verwachten niet dat het muisstil wordt'",
-          "summary": "Politie draait drukste dienst van het jaar tijdens jaarwisseling.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19054857/politie-bereidt-zich-voor-op-onrustige-oudjaarsnacht-we-verwachten-niet-dat-het-muisstil-wordt",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T17:31:57+00:00"
-        },
-        {
-          "title": "Een culturele plek laagdrempelig maken? 'Een keuken en een tuin, dat is het geheim'",
-          "summary": "Zo'n vijftien kunstenaars werken aan hun projecten in de culturele broedplaats die vorig jaar open ging.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053543/een-culturele-plek-laagdrempelig-maken-een-keuken-en-een-tuin-dat-is-het-geheim",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T16:18:30+00:00"
-        },
-        {
-          "title": "Penningmeester verduistert ruim 30.000 euro, maar betaalt alles terug",
-          "summary": "46-jarige vrouw was penningmeester bij Koewacht en stichting Cowcity.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073184/penningmeester-verduistert-ruim-30000-euro-maar-betaalt-alles-terug",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T15:38:29+00:00"
-        },
-        {
-          "title": "Asielopvang, kerncentrales en de bonnetjes van Martin Bos: dit was het politieke jaar in Zeeland",
-          "summary": "Politieke verslaggevers van Omroep Zeeland blikken terug op een bewogen politiek jaar in Zeeland.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073190/asielopvang-kerncentrales-en-de-bonnetjes-van-martin-bos-dit-was-het-politieke-jaar-in-zeeland",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T15:17:50+00:00"
-        },
-        {
-          "title": "Meeste verkeersdoden in Zeeland sinds 2014, de helft was jonger dan dertig",
-          "summary": "Het afgelopen jaar kwamen 24 mensen om in het verkeer in Zeeland, het hoogste aantal doden in twaalf jaar.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19070172/meeste-verkeersdoden-in-zeeland-sinds-2014-de-helft-was-jonger-dan-dertig",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T14:26:15+00:00"
-        },
-        {
-          "title": "Broedplaats Nesse in Terneuzen bloeit op, Vlissingen en Borsele moeten nog even wachten",
-          "summary": "Culturele broedplaats Nesse is inmiddels anderhalf jaar open. In Borsele en Vlissingen zijn de broedplaatsen nog in de voorbereidingsfase.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19058850/broedplaats-nesse-in-terneuzen-bloeit-op-vlissingen-en-borsele-moeten-nog-even-wachten",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T13:38:20+00:00"
-        }
-      ]
+    "tech": {
+      "title": "Vooruitgang & techniek",
+      "items": []
     }
   },
+  "displayed": [
+    {
+      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+      "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+      "source": "Space.com",
+      "published": "2026-12-29T13:00:00+00:00",
+      "kind": "starship"
+    },
+    {
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "source": "Ars Technica",
+      "published": "2026-12-23T15:34:47+00:00",
+      "kind": "starship"
+    },
+    {
+      "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+      "summary": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+      "source": "Space.com",
+      "published": "2026-12-23T11:00:00+00:00",
+      "kind": "starship"
+    }
+  ],
   "feeds": [
     {
-      "section": "general",
-      "name": "NOS",
-      "url": "https://feeds.nos.nl/nosnieuwsalgemeen",
-      "status": "ok (20 items)",
-      "kept": 19,
+      "section": "starship",
+      "name": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/feed/",
+      "status": "ok (10 items)",
+      "kept": 3,
+      "filtered": 7
+    },
+    {
+      "section": "starship",
+      "name": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/tag/starship/feed/",
+      "status": "ok (10 items)",
+      "kept": 3,
       "filtered": 1
     },
     {
-      "section": "general",
-      "name": "NU.nl",
-      "url": "https://www.nu.nl/rss/Algemeen",
-      "status": "ok (30 items)",
-      "kept": 29,
-      "filtered": 1
+      "section": "starship",
+      "name": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/feed/",
+      "status": "ok (10 items)",
+      "kept": 1,
+      "filtered": 9
     },
     {
-      "section": "general",
-      "name": "AD",
-      "url": "https://www.ad.nl/home/rss.xml",
-      "status": "ok (30 items)",
-      "kept": 29,
-      "filtered": 1
-    },
-    {
-      "section": "local",
-      "name": "Omroep Zeeland",
-      "url": "https://www.omroepzeeland.nl/rss/nieuws",
+      "section": "starship",
+      "name": "Space.com",
+      "url": "https://www.space.com/feeds/all",
       "status": "ok (50 items)",
-      "kept": 35,
-      "filtered": 15
+      "kept": 2,
+      "filtered": 48
+    },
+    {
+      "section": "starship",
+      "name": "SpaceNews",
+      "url": "https://spacenews.com/feed/",
+      "status": "ok (9 items)",
+      "kept": 0,
+      "filtered": 5
+    },
+    {
+      "section": "starship",
+      "name": "Teslarati",
+      "url": "https://www.teslarati.com/feed/",
+      "status": "ok (10 items)",
+      "kept": 0,
+      "filtered": 10
+    },
+    {
+      "section": "starship",
+      "name": "Teslarati",
+      "url": "https://www.teslarati.com/tag/starship/feed/",
+      "status": "ok (10 items)",
+      "kept": 1,
+      "filtered": 0
+    },
+    {
+      "section": "starship",
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/feed/",
+      "status": "ok (20 items)",
+      "kept": 3,
+      "filtered": 13
     }
   ],
   "agenda": "encrypted"
