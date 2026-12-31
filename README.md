@@ -9,7 +9,7 @@ Top to bottom:
 
 1. Slim masthead with the Dutch date and the time of the last update
 2. **Deze week**: today plus the next 6 days, with agenda items and times (all-day items marked "hele dag")
-3. **Nieuws**: a small strip of 4 headlines (positive tech/progress news and Omroep Zeeland)
+3. **Nieuws**: 3 stories with short summaries (Dutch general news from NOS, NU.nl and AD, plus Omroep Zeeland)
 
 Portrait and landscape are both supported through CSS; portrait is the default design.
 On phones and other narrow screens (up to 700 px wide) the page stacks into one column and scrolls.
@@ -50,7 +50,8 @@ If the calendar can't be fetched, the previous encrypted agenda stays on the pag
 Edit [`feeds.json`](feeds.json):
 
 - `sections[].feeds`: name, RSS/Atom URL and language.
-- `negative_keywords`: headlines dropped from the tech feeds.
+- `negative_keywords`: headlines dropped from sections with `filter_negative` enabled.
+- Items without a useful description are skipped; feeds where fewer than half of the items have useful descriptions are ignored.
 - `skip_title_patterns`: headlines dropped, such as job ads and software-update posts.
 - `max_age_days`: ignore older items.
 

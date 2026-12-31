@@ -104,9 +104,12 @@ def parse_feed(data):
         desc = ""
         for key in ("description", "summary", "subtitle"):
             if fields.get(key):
-                desc = clean_text(fields[key])
-                if desc:
-                    break
+                candidate = clean_summary(fields[key])
+                if candidate:
+                    if not desc or useful_summary(title, candidate):
+                        desc = candidate
+                    if useful_summary(title, candidate):
+                        break
         date = None
         for key in ("pubDate", "published", "updated", "date"):
             if fields.get(key):
@@ -171,10 +174,114 @@ def dutch_date(d):
     return f"{DAYS_NL[d.weekday()]} {d.day} {MONTHS_NL[d.month - 1]} {d.year}"
 
 
+INLINE_TAGS = r"(?:a|abbr|b|bdi|cite|code|em|font|i|mark|q|s|small|span|strong|sub|sup|time|u)"
+
+def clean_summary(s):
+    """Convert an RSS/Atom description into plain text, including escaped HTML."""
+    if not s:
+        return ""
+    for _ in range(4):
+        before = s
+        s = re.sub(r"(?is)<(script|style|figure|figcaption)\b[^>]*>.*?</\1\s*>", " ", s)
+        s = re.sub(r"(?s)<!--.*?-->", " ", s)
+        s = re.sub(r"(?i)</?" + INLINE_TAGS + r"(?:\s[^<>]*?)?\s*/?>", "", s)
+        s = re.sub(r"</?[A-Za-z][^<>]*>", " ", s)
+        s = html.unescape(s)
+        if s == before:
+            break
+    s = s.replace("\u00a0", " ").replace("\u200b", "").replace("\ufeff", "")
+    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s+([,.;:!?])(?=\s|$)", r"\1", s)
+    s = re.sub(r"\s*The post .*?(appeared first|first appeared) on .*?\.?$", "", s)
+    s = re.sub(r"\s*Het bericht .*?verscheen (?:voor het )?eerst op .*?\.?$", "", s, flags=re.I)
+    s = re.sub(r"\s*(?:Read more|Lees meer|Continue reading)\b.*$", "", s, flags=re.I)
+    return s.strip()
+
+
+ABBREVIATIONS = {
+    "mr", "mrs", "ms", "dr", "drs", "dhr", "mevr", "mw", "prof", "ir", "ing",
+    "nr", "st", "bijv", "bv", "ca", "o.a", "o.m", "d.w.z", "e.g", "i.e",
+    "inc", "incl", "resp", "evt", "vs", "jhr", "ds", "a.s", "e.a", "z.s.m",
+}
+
+def sentence_ends(s):
+    ends = []
+    pattern = r'''[.!?]+["'’”’»)\]]*(?=\s|$)'''
+    for m in re.finditer(pattern, s):
+        end = m.end()
+        if m.group().startswith("."):
+            word = re.search(r"(\S+)$", s[:m.start()])
+            token = word.group(1).strip("\"'‘’“”«(").lower() if word else ""
+            if end < len(s) and (token in ABBREVIATIONS or (len(token) == 1 and token.isalpha())):
+                continue
+        rest = s[end:].lstrip()
+        if rest and not (rest[0].isupper() or rest[0].isdigit() or rest[0] in "\"'‘“«("):
+            continue
+        ends.append(end)
+    return ends
+
+
+def summarize(s, n=215):
+    """At most two sentences, ending at a sentence or whole word."""
+    ends = sentence_ends(s)
+    limit_text = s[:ends[1]] if len(ends) >= 2 else s
+    if len(limit_text) <= n:
+        return limit_text
+    fitting = [e for e in ends[:2] if e <= n]
+    # Prefer complete sentences when they already explain enough.
+    if fitting and fitting[-1] >= 130:
+        return s[:fitting[-1]]
+    cut = s[:n - 1]
+    if not s[n - 1].isspace():
+        cut = cut.rsplit(" ", 1)[0] if " " in cut else cut
+    # If a long sentence continues past the limit, prefer a nearby clause break.
+    clauses = [m.start() for m in re.finditer(r"[,;:]\s", cut) if m.start() >= 150]
+    if clauses:
+        cut = cut[:clauses[-1]]
+    cut = cut.rstrip(" ,;:.-–—")
+    # Don't leave dangling articles, prepositions or conjunctions.
+    dangling = {
+        "de", "het", "een", "en", "of", "van", "in", "op", "te", "tot", "voor",
+        "met", "aan", "bij", "door", "om", "dat", "die", "als", "naar", "uit",
+        "the", "a", "an", "and", "or", "of", "to", "for", "with", "by",
+        "zal", "zou", "worden", "werd", "werd", "is", "zijn", "heeft", "hebben",
+    }
+    words = cut.split()
+    while len(words) > 1 and words[-1].lower().rstrip(",;:") in dangling:
+        words.pop()
+    return " ".join(words).rstrip(" ,;:.-–—") + "…"
+
+
+def useful_summary(title, summary):
+    if len(summary) < 60 or len(summary.split()) < 8:
+        return False
+    t, d = norm_title(title), norm_title(summary)
+    if not d or d == t or d in t:
+        return False
+    tw, dw = set(t.split()), set(d.split())
+    return len(dw - tw) >= 3
+
+
+DUP_STOP = set("de het een en of van in op te tot voor met aan bij door om dat die als naar uit is zijn was na nog niet geen meer ook er zich heeft hebben wordt worden werd".split())
+
+def story_words(it):
+    words = set(norm_title(it["title"] + " " + it.get("summary", "")).split())
+    return {w for w in words if len(w) > 2 and w not in DUP_STOP}
+
+def same_story(a, b):
+    ta = {w for w in norm_title(a["title"]).split() if len(w) > 2 and w not in DUP_STOP}
+    tb = {w for w in norm_title(b["title"]).split() if len(w) > 2 and w not in DUP_STOP}
+    common = ta & tb
+    if len(common) >= 3 and len(common) / max(1, min(len(ta), len(tb))) >= 0.5:
+        return True
+    wa, wb = story_words(a), story_words(b)
+    return bool(wa and wb and len(wa & wb) / len(wa | wb) >= 0.45)
+
+
 def collect(section, cfg, now, offline, seen, report):
     neg = compile_keywords(cfg.get("negative_keywords", [])) if section.get("filter_negative") else None
     skip = [p.lower() for p in cfg.get("skip_title_patterns", [])]
-    max_age = dt.timedelta(days=cfg.get("max_age_days", 21))
+    max_age = dt.timedelta(days=section.get("max_age_days", cfg.get("max_age_days", 21)))
     per_feed = []
     for feed in section["feeds"]:
         name, url = feed["name"], feed["url"]
@@ -193,7 +300,17 @@ def collect(section, cfg, now, offline, seen, report):
         report.append({"section": section["id"], "name": name, "url": url, "status": status})
         kept = []
         dropped = 0
+        useful_count = sum(1 for it in items if useful_summary(it["title"], it.get("summary", "")))
+        if items and useful_count < max(1, len(items) / 2):
+            report[-1]["status"] = "skipped (no summaries)"
+            report[-1]["kept"] = 0
+            report[-1]["filtered"] = len(items)
+            per_feed.append([])
+            continue
         for it in items:
+            if not useful_summary(it["title"], it.get("summary", "")):
+                dropped += 1
+                continue
             tl = it["title"].lower()
             if any(p in tl for p in skip):
                 dropped += 1
@@ -204,6 +321,7 @@ def collect(section, cfg, now, offline, seen, report):
                 dropped += 1
                 continue
             it = dict(it)
+            it["summary"] = summarize(it["summary"])
             it["source"] = name
             kept.append(it)
         kept.sort(key=lambda x: x["date"] or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
@@ -300,8 +418,9 @@ body.locked .locked-msg { display: block; }
 .news .col-title { margin-bottom: 0.4vh; }
 .news-list { display: grid; overflow: hidden; }
 .news-item { min-width: 0; overflow: hidden; display: flex; flex-direction: column; gap: 0.15em; }
-.news-item h3 { font-weight: 700; line-height: 1.12; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; word-break: normal; overflow-wrap: break-word; }
-.news-item .meta { display: block; font-family: "Noto Sans", "Liberation Sans", Arial, Helvetica, sans-serif; text-transform: uppercase; letter-spacing: 0.05em; line-height: 1.3; flex: 0 0 auto; }
+.news-item h3 { font-weight: 700; line-height: 1.15; display: block; word-break: normal; overflow-wrap: break-word; color: #000; }
+.news-item .summary { color: #000; font-family: "Noto Sans", "Liberation Sans", Arial, Helvetica, sans-serif; line-height: 1.3; overflow-wrap: break-word; }
+.news-item .meta { color: #000; display: block; font-family: "Noto Sans", "Liberation Sans", Arial, Helvetica, sans-serif; text-transform: uppercase; letter-spacing: 0.05em; line-height: 1.3; flex: 0 0 auto; }
 footer.foot {
   flex: 0 0 auto; padding-top: 0.35vh; margin-top: 0.35vh;
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1em;
@@ -321,10 +440,13 @@ footer.foot {
   .ev .et { min-width: 3em; }
   .day.today { background: #000; color: #fff; padding-left: 0.8vw; padding-right: 0.8vw; }
   .day .none { font-size: clamp(14px, 1.7vmin, 36px); }
-  .news-list { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.5vh 2vw; }
-  .news-item h3 { font-size: clamp(14px, 1.75vmin, 36px); }
-  .news-item .meta { font-size: clamp(10px, 1.15vmin, 24px); }
-  .news-item:nth-child(n+5) { display: none; }
+  .news { min-height: 30vh; justify-content: flex-start; display: flex; flex-direction: column; }
+  .news-list { flex: 1 1 auto; grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(min-content, 1fr); gap: 0; }
+  .news-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; column-gap: 2vw; row-gap: 0.35vh; padding: 0.75vh 0; }
+  .news-item + .news-item { border-top: 1px solid #000; }
+  .news-item h3 { grid-column: 1; grid-row: 1; font-size: clamp(18px, 2.25vmin, 46px); }
+  .news-item .summary { grid-column: 1 / -1; grid-row: 2; font-size: clamp(16px, 1.95vmin, 40px); }
+  .news-item .meta { grid-column: 2; grid-row: 1; align-self: baseline; font-size: clamp(12px, 1.25vmin, 26px); }
 }
 
 /* Landscape: 7 day columns */
@@ -339,9 +461,12 @@ footer.foot {
   .ev { font-size: clamp(13px, 2.1vmin, 46px); line-height: 1.16; margin-bottom: 0.9vh; padding-bottom: 0.4vh; border-bottom: 0.05vh solid #000; }
   .ev .et, .ev .en { display: block; }
   .day .none { font-size: clamp(12px, 1.5vmin, 32px); }
-  .news-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 1.6vw; }
-  .news-item h3 { font-size: clamp(13px, 1.7vmin, 36px); }
-  .news-item .meta { font-size: clamp(9px, 1.1vmin, 24px); }
+  .news { min-height: 27vh; display: flex; flex-direction: column; }
+  .news-list { flex: 1 1 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.6vw; padding: 0.4vh 0; }
+  .news-item { gap: 0.4em; }
+  .news-item h3 { font-size: clamp(17px, 2.05vmin, 42px); }
+  .news-item .summary { font-size: clamp(16px, 1.8vmin, 38px); }
+  .news-item .meta { margin-top: auto; font-size: clamp(12px, 1.2vmin, 26px); }
   .news-item + .news-item { border-left: 0.06vh solid #000; padding-left: 1.2vw; }
 }
 
@@ -371,12 +496,14 @@ footer.foot {
   .ev .et { display: inline-block; flex: 0 0 auto; min-width: 4.3em; }
   .ev .en { display: block; }
   .day .none { font-size: 16px; }
-  .news { overflow: visible; border-top: 3px solid #000; margin-top: 14px; padding-top: 12px; }
-  .news-list { display: block; overflow: visible; }
-  .news-item { overflow: visible; padding: 8px 0; border-bottom: 1px solid #000; }
-  .news-item + .news-item { border-left: 0; padding-left: 0; }
-  .news-item h3 { display: block; -webkit-line-clamp: unset; overflow: visible; font-size: 18px; line-height: 1.2; margin-bottom: 2px; }
-  .news-item .meta { font-size: 12px; }
+  .news { min-height: 0; display: block; overflow: visible; border-top: 3px solid #000; margin-top: 14px; padding-top: 12px; }
+  .news-list { display: block; overflow: visible; padding: 0; }
+  .news-item { display: flex; flex-direction: column; gap: 5px; overflow: visible; padding: 12px 0; border-bottom: 1px solid #000; }
+  .news-item + .news-item { border-left: 0; border-top: 0; padding-left: 0; }
+  .news-item:last-child { border-bottom: 0; }
+  .news-item h3 { display: block; -webkit-line-clamp: unset; overflow: visible; font-size: 20px; line-height: 1.2; margin-bottom: 2px; }
+  .news-item .summary { font-size: 17px; line-height: 1.4; color: #000; }
+  .news-item .meta { margin-top: 2px; font-size: 13px; }
   footer.foot { flex-direction: column; gap: 2px; font-size: 12px; margin-top: 12px; }
 }
 """
@@ -518,29 +645,40 @@ def render_news_item(it, now):
     age = age_label(it["date"], now)
     if age:
         meta += " · " + esc(age)
-    return f'<article class="news-item"><h3>{esc(it["title"])}</h3><span class="meta">{meta}</span></article>'
+    return (f'<article class="news-item"><h3>{esc(it["title"])}</h3>'
+            f'<p class="summary">{esc(it["summary"])}</p>'
+            f'<span class="meta">{meta}</span></article>')
 
 
-def pick_news(sections, n=4):
-    tech = list(sections.get("tech", {}).get("items", []))
+def pick_news(sections, n=3):
+    general = list(sections.get("general", {}).get("items", []))
     local_items = list(sections.get("local", {}).get("items", []))
-    epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
-    tech.sort(key=lambda i: i["date"] or epoch, reverse=True)
+    rest = [it for key, sec in sections.items() if key not in ("general", "local") for it in sec.get("items", [])]
     out = []
-    # 3 recent tech/progress + 1 local, filled up from whichever has more
-    out += tech[:3]
-    out += local_items[:1]
-    for extra in tech[3:] + local_items[1:]:
-        if len(out) >= n:
-            break
-        out.append(extra)
+
+    def add(candidates, count):
+        added = 0
+        for it in candidates:
+            if len(out) >= n or added >= count:
+                break
+            if not useful_summary(it["title"], it.get("summary", "")):
+                continue
+            if any(it is old or similar(norm_title(it["title"]), norm_title(old["title"])) or same_story(it, old) for old in out):
+                continue
+            out.append(it)
+            added += 1
+
+    # Two national stories and one local story; fill gaps from any remaining feed.
+    add(general, min(2, n))
+    add(local_items, 1)
+    add(general + local_items + rest, n)
     return out[:n]
 
 
 def render_html(cfg, sections, now_local, built_iso, blob=None):
     title = cfg.get("title", "De Muurkrant")
     loc = cfg["location"]["name"]
-    news = pick_news(sections, 4)
+    news = pick_news(sections, 3)
     news_html = "\n".join(render_news_item(it, now_local) for it in news) or '<p class="muted">Geen berichten beschikbaar.</p>'
     updated = now_local.strftime("%H:%M")
     blob_json = json.dumps(blob, separators=(",", ":")) if blob else "null"
