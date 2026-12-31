@@ -22,9 +22,53 @@
         "Starships",
         "Super Heavy",
         "Super-Heavy",
+        "Superheavy",
         "Starbase"
       ],
       "feeds": [
+        {
+          "name": "What About It!?",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1XvxnHFtWruS9egyFasP1Q",
+          "lang": "en",
+          "type": "youtube",
+          "channel_id": "UC1XvxnHFtWruS9egyFasP1Q",
+          "priority": true
+        },
+        {
+          "name": "CSI Starbase",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy6Q9UCG7Wa-N7nht2BFrHA",
+          "lang": "en",
+          "type": "youtube",
+          "channel_id": "UCy6Q9UCG7Wa-N7nht2BFrHA"
+        },
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSUu1lih2RifWkKtDOJdsBA",
+          "lang": "en",
+          "type": "youtube",
+          "channel_id": "UCSUu1lih2RifWkKtDOJdsBA"
+        },
+        {
+          "name": "Avid Space (LabPadre)",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFwMITSkc1Fms6PoJoh1OUQ",
+          "lang": "en",
+          "type": "youtube",
+          "channel_id": "UCFwMITSkc1Fms6PoJoh1OUQ"
+        },
+        {
+          "name": "Starship Gazer",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBVnapKtPTNYl4phaGXxYng",
+          "lang": "en",
+          "type": "youtube",
+          "channel_id": "UCBVnapKtPTNYl4phaGXxYng"
+        },
+        {
+          "name": "Marcus House",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBNHHEoiSF8pcLgqLKVugOw",
+          "lang": "en",
+          "type": "youtube",
+          "channel_id": "UCBNHHEoiSF8pcLgqLKVugOw"
+        },
         {
           "name": "NASASpaceflight",
           "url": "https://www.nasaspaceflight.com/feed/",
@@ -65,6 +109,17 @@
           "url": "https://arstechnica.com/space/feed/",
           "lang": "en"
         }
+      ],
+      "detailed": true,
+      "related_keywords": [
+        "Booster",
+        "Boosters",
+        "Ship",
+        "Ships",
+        "flight test",
+        "flight tests",
+        "test flight",
+        "test flights"
       ]
     },
     {
@@ -122,7 +177,8 @@
       ],
       "fallback": true,
       "keep_partial_feeds": true,
-      "max_age_days": 45
+      "max_age_days": 45,
+      "detailed": true
     }
   ],
   "skip_title_patterns": [

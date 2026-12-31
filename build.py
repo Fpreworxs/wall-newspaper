@@ -11,6 +11,7 @@ import html
 import json
 import os
 import re
+import unicodedata
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -117,7 +118,19 @@ def parse_feed(data):
                 if date:
                     break
         if title:
-            items.append({"title": title, "summary": desc, "link": link, "date": date})
+            full = ""
+            media_desc = ""
+            for c in n:
+                if local(c.tag) in ("encoded", "content"):
+                    candidate = c.text if c.text else "".join(c.itertext())
+                    if candidate and len(candidate) > len(full):
+                        full = candidate
+                if local(c.tag) == "group":
+                    for m in c:
+                        if local(m.tag) == "description":
+                            media_desc = m.text or ""
+            items.append({"title": title, "summary": desc, "link": link, "date": date,
+                          "_full": full, "_media_description": media_desc})
     return items
 
 
@@ -318,6 +331,227 @@ def duplicate_story(a, b):
     return False
 
 
+YOUTUBE_PREFIX = "https://www.youtube.com/feeds/videos.xml"
+
+VIDEO_URL = re.compile(r"(?:https?://|www\.)\S+|\b(?:youtu\.be|[\w-]+\.(?:com|net|org|to|de|gg|space|be))/\S*", re.I)
+VIDEO_PROMO = re.compile(
+    r"\b(?:patreon|sponsor(?:ed|ship|s)?|merch(?:andise)?|subscribe|subscription|"
+    r"discount|promo(?:tion)?\s+code|use\s+(?:my\s+)?code|coupon|affiliate|"
+    r"free\s+trial|checkout|surfshark|incogni|deleteme|vpn|discord|"
+    r"instagram|facebook|twitter|tiktok|paypal|venmo|cashapp|bitcoin|"
+    r"become\s+a\s+member|join\s+(?:my|our|this)\s+channel|"
+    r"thanks?\s+for\s+watching|thank\s+you\s+for\s+watching|"
+    r"in\s+the\s+comments|follow\s+(?:me|us)|support\s+(?:me|us)|"
+    r"read\s+full\s+article|read\s+the\s+full\s+article)\b|%\s*off\b",
+    re.I,
+)
+VIDEO_FOOTER = re.compile(
+    r"^(?:support\s+and\s+follow\b|support\s+us\b|sources?(?:\s+for\s+this\s+episode)?\s*:|"
+    r"credits?\s*:?$|music\s+credits?\b|chapters\s*:?$|timestamps?\s*:?$|timecodes\s*:?$|"
+    r"you\s+can\s+support\b|other\s+ways\s+you\s+can\s+support\b|"
+    r"the\s+production\s+crew\b|special\s+thanks\s+to\b|"
+    r"hosted\s+by\b|host\s*(?:[,:&]|:\s*)|editing\s*:|edited\s+by\b|"
+    r"written\s+by\b|produced\s+by\b|photography\s*:|"
+    r"please\s+consider\s+supporting\b|join\s+this\s+channel\b|"
+    r"browse\s+our\s+online\s+stores|follow\s+(?:me|us)\b|"
+    r"from\s+all\s+of\s+us\s+at\b|patreon\b|merch(?:andise)?\b)",
+    re.I,
+)
+
+def strip_symbols(s):
+    return "".join(
+        "" if unicodedata.category(ch) in ("So", "Sk", "Cs") or ch in "\ufe0e\ufe0f\u200d"
+        else ch for ch in s
+    )
+
+
+def split_text(s):
+    parts = []
+    start = 0
+    for end in sentence_ends(s):
+        part = s[start:end].strip()
+        if part:
+            parts.append(part)
+        start = end
+    tail = s[start:].strip()
+    if tail:
+        parts.append(tail)
+    return parts
+
+
+def clean_video_description(raw):
+    """Keep the factual opening text of a YouTube description."""
+    if not raw:
+        return ""
+    raw = html.unescape(raw)
+    lines = []
+    for original in raw.splitlines():
+        line = strip_symbols(original).strip()
+        line = re.sub(r"^[\s\-_•·▪►▶–—*]+", "", line).strip()
+        if not line:
+            continue
+        if re.search(
+            r"^(?:your support helps|become a member|join l2|if you are interested in using footage|"
+            r"intro song|music used|all content copyright|nasaspaceflight \(nsf\) delivers|"
+            r"starship news articles|hardcore starship fans|thanks for watching|"
+            r"if you would like to get involved|l2 boca chica)",
+            line, re.I,
+        ) or re.match(r"^[A-Z0-9]{16}\b", line):
+            break
+        current_len = sum(len(x) for x in lines)
+        if VIDEO_FOOTER.search(line):
+            if current_len >= 120:
+                break
+            continue
+        if re.match(r"^(?:\(\d{1,2}:)?\(?\d{1,2}:\d{2}(?::\d{2})?\)?\s*[-–—]?\s*", line):
+            continue
+        if len(re.findall(r"\b\d{1,2}:\d{2}\b", line)) >= 2 and not re.search(r"[.!?]$", line):
+            continue
+        if re.match(r"^launch\s+time\s*:", line, re.I):
+            # Launch windows are useful; keep them without other stream boilerplate.
+            pass
+        kept = []
+        for sentence in split_text(line):
+            if VIDEO_PROMO.search(sentence):
+                continue
+            if VIDEO_URL.search(sentence):
+                # Remove standalone link labels; retain a sentence only if it is
+                # otherwise substantial and contains no linking label.
+                continue
+            sentence = re.sub(r"(?<!\w)#[\w]+", "", sentence, flags=re.U)
+            sentence = re.sub(r"(?<!\w)@[\w.-]+", "", sentence)
+            sentence = re.sub(r"\s+", " ", sentence).strip(" \t-–—|•")
+            if sentence:
+                kept.append(sentence)
+        line = " ".join(kept).strip()
+        if not line or line.endswith(":"):
+            continue
+        if len(line.split()) < 3:
+            continue
+        if not re.search(r"[.!?…\"'’”)]$", line):
+            line += "."
+        lines.append(line)
+    return re.sub(r"\s+", " ", " ".join(lines)).strip()
+
+
+def article_excerpt(raw):
+    """Extract introductory paragraphs from full RSS/Atom article content."""
+    if not raw:
+        return ""
+    raw = re.sub(r"(?is)<(script|style|figure|figcaption|aside|iframe|header|footer|nav)\b[^>]*>.*?</\1\s*>", " ", raw)
+    raw = re.sub(r"(?is)<h[1-6]\b[^>]*>.*?</h[1-6]\s*>", " ", raw)
+    paragraphs = re.findall(r"(?is)<p\b[^>]*>(.*?)</p\s*>", raw)
+    if not paragraphs:
+        paragraphs = [raw]
+    out = []
+    for p in paragraphs:
+        text = clean_summary(p)
+        if not text:
+            continue
+        text = re.sub(r"\s*(?:Read full article|Read the full article)\b.*$", "", text, flags=re.I).strip()
+        if not text or VIDEO_PROMO.search(text):
+            continue
+        if len(text.split()) < 5:
+            continue
+        text = VIDEO_URL.sub("", text)
+        if out and norm_title(text) == norm_title(out[-1]):
+            continue
+        out.append(text)
+        if sum(len(x) for x in out) >= 1600:
+            break
+    return re.sub(r"\s+", " ", " ".join(out)).strip()
+
+
+def detailed_summary(s, n=500):
+    sentences = split_text(s)
+    factual = [sentence for sentence in sentences if not sentence.rstrip().endswith("?")]
+    if sum(len(x) for x in factual) >= 120:
+        sentences = factual
+    out = ""
+    for idx, sentence in enumerate(sentences[:5]):
+        candidate = (out + " " + sentence).strip()
+        if len(candidate) <= n:
+            out = candidate
+            continue
+        if len(out) >= 330:
+            return trim_transition(out)
+        # Extend into the next sentence at a whole-word boundary.
+        available = n - 1
+        cut = candidate[:available]
+        if not candidate[available].isspace() and " " in cut:
+            cut = cut.rsplit(" ", 1)[0]
+        words = cut.rstrip(" ,;:.-–—").split()
+        dangling = {"the","a","an","and","or","of","to","for","with","by","in","on",
+                    "at","from","that","de","het","een","en","van","met"}
+        while words and words[-1].lower().rstrip(",;:") in dangling:
+            words.pop()
+        return " ".join(words).rstrip(" ,;:.-–—") + "…"
+    return trim_transition(out)
+
+
+def trim_transition(out):
+    parts = split_text(out)
+    if len(parts) > 1:
+        last = parts[-1]
+        if re.match(r"^(?:but|however|meanwhile|and now|still)\b", last, re.I) and len(last) < 70:
+            previous = " ".join(parts[:-1])
+            if len(previous) >= 300:
+                return previous
+    return out
+
+
+def skip_video(title, link, description):
+    if "/shorts/" in link or "/live/" in link:
+        return True
+    if re.search(r"(?:#shorts?\b|\bshorts?\s*$)", title, re.I):
+        return True
+    if re.search(
+        r"\b(?:live|livestream(?:ing)?|replay|scrub(?:bed)?|premiere|premiering|"
+        r"upcoming|starting soon|countdown to launch)\b|24\s*/\s*7|\b(?:rover|web)?cam(?:era)?\b.*\b(?:starbase|live)\b",
+        title, re.I,
+    ):
+        return True
+    # Launch-stream descriptions often retain a pre-launch countdown template.
+    if re.search(r"(?im)^\s*launch\s+time\s*:\s*NET\b", description) and re.search(
+        r"\b(?:attempt|coast phase|return and catch|launches starship)\b", title, re.I
+    ):
+        return True
+    if re.search(r"(?im)^\s*Target\s+T0\s*:", description):
+        return True
+    return False
+
+
+def parse_detailed_feed(data, feed):
+    root = ET.fromstring(data)
+    is_video = feed.get("type") == "youtube"
+    base = parse_feed(data)
+    out = []
+    for it in base:
+        it = dict(it)
+        if is_video:
+            desc = it.get("_media_description", "")
+            if skip_video(it["title"], it.get("link", ""), desc):
+                continue
+            cleaned = clean_video_description(desc)
+            if len(cleaned) < 120:
+                continue
+            it["title"] = re.sub(r"\s+", " ", re.sub(r"(?<!\w)#\w+", "", it["title"])).strip()
+            it["summary"] = cleaned
+            it["video"] = True
+            it["match_text"] = it["title"] + " " + cleaned
+        else:
+            excerpt = article_excerpt(it.get("_full", ""))
+            description = it.get("summary", "")
+            it["match_text"] = it["title"] + " " + description
+            if excerpt and (len(excerpt) > len(description) or not description):
+                it["summary"] = excerpt
+            it["video"] = False
+        it.pop("_full", None)
+        it.pop("_media_description", None)
+        out.append(it)
+    return out
+
+
 def collect(section, cfg, now, offline, seen, report):
     neg = compile_keywords(cfg.get("negative_keywords", [])) if section.get("filter_negative") else None
     skip = [p.lower() for p in cfg.get("skip_title_patterns", [])]
@@ -332,7 +566,7 @@ def collect(section, cfg, now, offline, seen, report):
                     raw = f.read()
             else:
                 raw = fetch(url)
-            items = parse_feed(raw)
+            items = parse_detailed_feed(raw, feed) if section.get("detailed") else parse_feed(raw)
             status = f"ok ({len(items)} items)"
         except Exception as e:
             items = []
@@ -360,8 +594,14 @@ def collect(section, cfg, now, offline, seen, report):
             keywords = section.get("require_keywords")
             if keywords:
                 pattern = r"(?<!\w)(?:" + "|".join(re.escape(k) for k in keywords) + r")(?!\w)"
-                text = it["title"] + " " + it.get("summary", "")
-                if not re.search(pattern, text, re.I):
+                text = it.get("match_text", it["title"] + " " + it.get("summary", ""))
+                matched = bool(re.search(pattern, text, re.I))
+                related = section.get("related_keywords", [])
+                if not matched and related:
+                    related_pattern = r"(?<!\w)(?:" + "|".join(re.escape(k) for k in related) + r")(?!\w)"
+                    title = it["title"]
+                    matched = bool(re.search(related_pattern, title, re.I) and re.search(r"\bSpaceX\b", text, re.I))
+                if not matched:
                     dropped += 1
                     continue
                 # Primary stories must have a known publication date.
@@ -372,8 +612,10 @@ def collect(section, cfg, now, offline, seen, report):
                 dropped += 1
                 continue
             it = dict(it)
-            it["summary"] = summarize(it["summary"])
+            it.pop("match_text", None)
+            it["summary"] = detailed_summary(it["summary"]) if section.get("detailed") else summarize(it["summary"])
             it["source"] = name
+            it["priority"] = bool(feed.get("priority"))
             kept.append(it)
         kept.sort(key=lambda x: x["date"] or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
         report[-1]["kept"] = len(kept)
@@ -384,6 +626,10 @@ def collect(section, cfg, now, offline, seen, report):
         merged = [it for feed_items in per_feed for it in feed_items]
         epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
         merged.sort(key=lambda x: x["date"] or epoch, reverse=True)
+        favourite = next((it for it in merged if it.get("priority")), None)
+        if favourite is not None:
+            merged.remove(favourite)
+            merged.insert(0, favourite)
         chosen = []
         for it in merged:
             if any(duplicate_story(it, old) for old in chosen):
@@ -505,13 +751,13 @@ footer.foot {
   .ev .et { min-width: 3em; }
   .day.today { background: #000; color: #fff; padding-left: 0.8vw; padding-right: 0.8vw; }
   .day .none { font-size: clamp(14px, 1.7vmin, 36px); }
-  .news { min-height: 30vh; justify-content: flex-start; display: flex; flex-direction: column; }
+  .news { min-height: 36vh; justify-content: flex-start; display: flex; flex-direction: column; }
   .news-list { flex: 1 1 auto; grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(min-content, 1fr); gap: 0; }
   .news-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; column-gap: 2vw; row-gap: 0.35vh; padding: 0.75vh 0; }
   .news-item + .news-item { border-top: 1px solid #000; }
-  .news-item h3 { grid-column: 1; grid-row: 1; font-size: clamp(18px, 2.25vmin, 46px); }
-  .news-item .summary { grid-column: 1 / -1; grid-row: 2; font-size: clamp(16px, 1.95vmin, 40px); }
-  .news-item .meta { grid-column: 2; grid-row: 1; align-self: baseline; font-size: clamp(12px, 1.25vmin, 26px); }
+  .news-item h3 { grid-column: 1 / -1; grid-row: 2; font-size: clamp(18px, 2.25vmin, 46px); }
+  .news-item .summary { grid-column: 1 / -1; grid-row: 3; font-size: clamp(16px, 1.9vmin, 39px); }
+  .news-item .meta { grid-column: 1 / -1; grid-row: 1; align-self: baseline; font-size: clamp(12px, 1.25vmin, 26px); }
 }
 
 /* Landscape: 7 day columns */
@@ -526,8 +772,8 @@ footer.foot {
   .ev { font-size: clamp(13px, 2.1vmin, 46px); line-height: 1.16; margin-bottom: 0.9vh; padding-bottom: 0.4vh; border-bottom: 0.05vh solid #000; }
   .ev .et, .ev .en { display: block; }
   .day .none { font-size: clamp(12px, 1.5vmin, 32px); }
-  .news { min-height: 27vh; display: flex; flex-direction: column; }
-  .news-list { flex: 1 1 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.6vw; padding: 0.4vh 0; }
+  .news { min-height: 32vh; display: flex; flex-direction: column; }
+  .news-list { flex: 1 1 auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2vw; padding: 0.4vh 0; }
   .news-item { gap: 0.4em; }
   .news-item h3 { font-size: clamp(17px, 2.05vmin, 42px); }
   .news-item .summary { font-size: clamp(16px, 1.8vmin, 38px); }
@@ -706,7 +952,7 @@ JS = r"""
 
 
 def render_news_item(it, now):
-    meta = esc(it["source"])
+    meta = ("VIDEO · " if it.get("video") else "") + esc(it["source"])
     age = age_label(it["date"], now)
     if age:
         meta += " · " + esc(age)
@@ -715,10 +961,14 @@ def render_news_item(it, now):
             f'<span class="meta">{meta}</span></article>')
 
 
-def pick_news(sections, n=3):
+def pick_news(sections, n=2):
     epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
     starship = sorted(sections.get("starship", {}).get("items", []),
                       key=lambda i: i["date"] or epoch, reverse=True)
+    favourite = next((it for it in starship if it.get("priority")), None)
+    if favourite is not None:
+        starship.remove(favourite)
+        starship.insert(0, favourite)
     tech = sorted(sections.get("tech", {}).get("items", []),
                   key=lambda i: i["date"] or epoch, reverse=True)
     out = []
@@ -739,7 +989,7 @@ def pick_news(sections, n=3):
 def render_html(cfg, sections, now_local, built_iso, blob=None):
     title = cfg.get("title", "De Muurkrant")
     loc = cfg["location"]["name"]
-    news = pick_news(sections, 3)
+    news = pick_news(sections, 2)
     news_html = "\n".join(render_news_item(it, now_local) for it in news) or '<p class="muted">Geen berichten beschikbaar.</p>'
     updated = now_local.strftime("%H:%M")
     blob_json = json.dumps(blob, separators=(",", ":")) if blob else "null"
@@ -801,7 +1051,7 @@ def main():
 
     report, seen, sections = [], [], {}
     for section in cfg["sections"]:
-        if section.get("fallback") and len(pick_news(sections, 3)) >= 3:
+        if section.get("fallback") and len(pick_news(sections, 2)) >= 2:
             items = []
         else:
             items = collect(section, cfg, now_utc, args.offline, seen, report)
@@ -831,7 +1081,7 @@ def main():
         }
 
     displayed = []
-    for it in pick_news(sections, 3):
+    for it in pick_news(sections, 2):
         entry = ser(it)
         entry["kind"] = it["kind"]
         displayed.append(entry)
