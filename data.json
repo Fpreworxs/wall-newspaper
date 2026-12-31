@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T21:08:10.785696+00:00",
-  "built_at_local": "2026-12-30T22:08:10.785696+01:00",
+  "built_at": "2026-12-31T05:09:41.146502+00:00",
+  "built_at_local": "2026-12-31T06:09:41.146502+01:00",
   "sections": {
     "tech": {
       "title": "Vooruitgang & techniek",
@@ -62,11 +62,11 @@
           "published": "2026-12-30T10:00:00+00:00"
         },
         {
-          "title": ".Geek - Onderzoeker vindt verloren gewaande broncode van beruchte Morris-worm uit 1988",
-          "summary": "Een onderzoeker zegt dat hij de originele broncode van de befaamde Morris-worm heeft achterhaald. De Morris-worm wordt gezien als een van de eerste wormen op het internet. In 1988 legde de zelfreplicerende worm een groot deel van het toenmalige internet plat. Ondanks die legendarische status was de oorspronkelijke broncode in de loop der tijd verlorengegaan. Tot nu.",
-          "link": "https://tweakers.net/geek/256022/onderzoeker-vindt-verloren-gewaande-broncode-van-beruchte-morris-worm-uit-1988.html",
+          "title": ".Community - Slechtst gelezen 2026: de 521 nieuwsberichten die tweakers links lieten liggen",
+          "summary": "Zelfs de meest nieuwsgierige tweakers slaan weleens een bericht over. Dit zijn de nieuwsberichten die tweakers in 2026 massaal oversloegen.",
+          "link": "https://tweakers.net/reviews/15766/slechtst-gelezen-2026-de-521-nieuwsberichten-die-tweakers-links-lieten-liggen.html",
           "source": "Tweakers",
-          "published": "2026-12-30T14:21:03+00:00"
+          "published": "2026-12-31T05:00:00+00:00"
         },
         {
           "title": "Our top 20 stories of the year",
@@ -95,6 +95,13 @@
       "title": "Zeeland",
       "items": [
         {
+          "title": "Tientallen deelnemers strijden om titel Koning(in) Slabberjannen 2026 in Oudelande: 'Mijn motto is om heel Nederland te laten Slaberjannen'",
+          "summary": "Het doel: een gezellige avond.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073796/tientallen-deelnemers-strijden-om-titel-koningin-slabberjannen-2026-in-oudelande-mijn-motto-is-om-heel-nederland-te-laten-slaberjannen",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T20:46:47+00:00"
+        },
+        {
           "title": "Angela woont met plezier in Fokusappartement, maar toch is er leegstand: 'Ik gun dit geluk iedereen'",
           "summary": "Zelfstandig blijven wonen, maar met zorg. Angela Maas vindt het ontzettend fijn, toch zijn niet alle appartementen gevuld",
           "link": "https://www.omroepzeeland.nl/nieuws/19070625/angela-woont-met-plezier-in-fokusappartement-maar-toch-is-er-leegstand-ik-gun-dit-geluk-iedereen",
@@ -109,6 +116,41 @@
           "published": "2026-12-30T18:59:15+00:00"
         },
         {
+          "title": "Van internationale top in Ritthem tot aardappel in Geersdijk: dit zijn de nieuwe kunstwerken van 2026",
+          "summary": "Deze openbare kunstwerken kwamen er in 2026 in Zeeland bij. Plus één die erbij kwam en weer verdween.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071045/van-internationale-top-in-ritthem-tot-aardappel-in-geersdijk-dit-zijn-de-nieuwe-kunstwerken-van-2026",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T18:00:36+00:00"
+        },
+        {
+          "title": "Politie bereidt zich voor op onrustige oudjaarsnacht: 'We verwachten niet dat het muisstil wordt'",
+          "summary": "Politie draait drukste dienst van het jaar tijdens jaarwisseling.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19054857/politie-bereidt-zich-voor-op-onrustige-oudjaarsnacht-we-verwachten-niet-dat-het-muisstil-wordt",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T17:31:57+00:00"
+        },
+        {
+          "title": "Gewone dolfijn aangespoeld op het strand bij Westkapelle",
+          "summary": "De dolfijn spoelde vanmiddag dood aan op het strand.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19074174/gewone-dolfijn-aangespoeld-op-het-strand-bij-westkapelle",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T16:31:56+00:00"
+        },
+        {
+          "title": "Een culturele plek laagdrempelig maken? 'Een keuken en een tuin, dat is het geheim'",
+          "summary": "Zo'n vijftien kunstenaars werken aan hun projecten in de culturele broedplaats die vorig jaar open ging.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19053543/een-culturele-plek-laagdrempelig-maken-een-keuken-en-een-tuin-dat-is-het-geheim",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T16:18:30+00:00"
+        },
+        {
+          "title": "Penningmeester verduistert ruim 30.000 euro, maar betaalt alles terug",
+          "summary": "46-jarige vrouw was penningmeester bij Koewacht en stichting Cowcity.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073184/penningmeester-verduistert-ruim-30000-euro-maar-betaalt-alles-terug",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T15:38:29+00:00"
+        },
+        {
           "title": "Asielopvang, kerncentrales en de bonnetjes van Martin Bos: dit was het politieke jaar in Zeeland",
           "summary": "Politieke verslaggevers van Omroep Zeeland blikken terug op een bewogen politiek jaar in Zeeland.",
           "link": "https://www.omroepzeeland.nl/nieuws/19073190/asielopvang-kerncentrales-en-de-bonnetjes-van-martin-bos-dit-was-het-politieke-jaar-in-zeeland",
@@ -121,48 +163,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19070172/meeste-verkeersdoden-in-zeeland-sinds-2014-de-helft-was-jonger-dan-dertig",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T14:26:15+00:00"
-        },
-        {
-          "title": "Raad van State zet streep door beroep actiegroep; uitbreiding Landal kan doorgaan",
-          "summary": "Beroep niet ontvankelijk verklaard.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073334/raad-van-state-zet-streep-door-beroep-actiegroep-uitbreiding-landal-kan-doorgaan",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T13:50:21+00:00"
-        },
-        {
-          "title": "Seksueel misbruik maakte einde aan Renalds voetbaldroom: 'Ik dacht dat ik de enige was'",
-          "summary": "Oud-voetballer vertelt in videopodcastserie POV over zijn ervaringen met misbruik.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19034331/seksueel-misbruik-maakte-einde-aan-renalds-voetbaldroom-ik-dacht-dat-ik-de-enige-was",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T11:58:44+00:00"
-        },
-        {
-          "title": "Jan Paul van Hecke over zijn bijzondere jaar: WK, toptransfer én een tweeling",
-          "summary": "Jan Paul van Hecke blikt terug op een enerverend 2026, waarin hij een WK speelde, een toptransfer maakte en vader werd van een tweeling",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053990/jan-paul-van-hecke-over-zijn-bijzondere-jaar-wk-toptransfer-en-een-tweeling",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T10:24:46+00:00"
-        },
-        {
-          "title": "'Alles mag en alles kan': bij De Kaai maken kunstenaars al 30 jaar eigen kunst",
-          "summary": "De documentaire De Kaai geeft een kijkje in de wereld van Outsider Art",
-          "link": "https://www.omroepzeeland.nl/nieuws/19044519/alles-mag-en-alles-kan-bij-de-kaai-maken-kunstenaars-al-30-jaar-eigen-kunst",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T09:00:51+00:00"
-        },
-        {
-          "title": "Arieke maakte documentaire over de eieren van haar kippen die vol zitten met pfas: 'Niemand wilde ze nog eten'",
-          "summary": "De eieren van haar kippen zitten vol pfas: Arieke maakte er een documentaire over",
-          "link": "https://www.omroepzeeland.nl/nieuws/19041330/arieke-maakte-documentaire-over-de-eieren-van-haar-kippen-die-vol-zitten-met-pfas-niemand-wilde-ze-nog-eten",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T08:56:17+00:00"
-        },
-        {
-          "title": "Goedemorgen! Carbidschieten, kampioenschap Slabberjan en open dag sterrenwacht",
-          "summary": "Dit is het nieuws van woensdag 30 december.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071069/goedemorgen-carbidschieten-kampioenschap-slabberjan-en-open-dag-sterrenwacht",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-30T05:04:59+00:00"
         }
       ]
     }
@@ -205,7 +205,7 @@
       "name": "Our World in Data",
       "url": "https://ourworldindata.org/atom.xml",
       "status": "ok (10 items)",
-      "kept": 5,
+      "kept": 4,
       "filtered": 2
     },
     {
@@ -221,8 +221,8 @@
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "status": "ok (20 items)",
-      "kept": 20,
-      "filtered": 0
+      "kept": 19,
+      "filtered": 1
     },
     {
       "section": "tech",
@@ -237,8 +237,8 @@
       "name": "Tweakers",
       "url": "https://tweakers.net/feeds/mixed.xml",
       "status": "ok (40 items)",
-      "kept": 21,
-      "filtered": 19
+      "kept": 22,
+      "filtered": 18
     },
     {
       "section": "local",
