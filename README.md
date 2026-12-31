@@ -9,7 +9,7 @@ Top to bottom:
 
 1. Slim masthead with the Dutch date and the time of the last update
 2. **Deze week**: today plus the next 6 days, with agenda items and times (all-day items marked "hele dag")
-3. **Nieuws**: 3 stories with short summaries (Dutch general news from NOS, NU.nl and AD, plus Omroep Zeeland)
+3. **Nieuws**: 3 stories with short summaries: the newest SpaceX Starship development news from the last 14 days, filled up with positive tech/progress news when needed
 
 Portrait and landscape are both supported through CSS; portrait is the default design.
 On phones and other narrow screens (up to 700 px wide) the page stacks into one column and scrolls.

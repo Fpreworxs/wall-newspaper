@@ -7,45 +7,122 @@
     "longitude": 3.6136,
     "timezone": "Europe/Amsterdam"
   },
-  "max_age_days": 3,
+  "max_age_days": 45,
   "sections": [
     {
-      "id": "general",
-      "title": "Algemeen nieuws",
+      "id": "starship",
+      "title": "Starship",
       "max_items": 12,
-      "max_per_feed": 4,
+      "max_per_feed": 20,
+      "max_age_days": 14,
       "filter_negative": false,
+      "sort": "newest",
+      "require_keywords": [
+        "Starship",
+        "Starships",
+        "Super Heavy",
+        "Super-Heavy",
+        "Starbase"
+      ],
       "feeds": [
         {
-          "name": "NOS",
-          "url": "https://feeds.nos.nl/nosnieuwsalgemeen",
-          "lang": "nl"
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/feed/",
+          "lang": "en"
         },
         {
-          "name": "NU.nl",
-          "url": "https://www.nu.nl/rss/Algemeen",
-          "lang": "nl"
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/tag/starship/feed/",
+          "lang": "en"
         },
         {
-          "name": "AD",
-          "url": "https://www.ad.nl/home/rss.xml",
-          "lang": "nl"
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/feed/",
+          "lang": "en"
+        },
+        {
+          "name": "Space.com",
+          "url": "https://www.space.com/feeds/all",
+          "lang": "en"
+        },
+        {
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/feed/",
+          "lang": "en"
+        },
+        {
+          "name": "Teslarati",
+          "url": "https://www.teslarati.com/feed/",
+          "lang": "en"
+        },
+        {
+          "name": "Teslarati",
+          "url": "https://www.teslarati.com/tag/starship/feed/",
+          "lang": "en"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/feed/",
+          "lang": "en"
         }
       ]
     },
     {
-      "id": "local",
-      "title": "Zeeland",
-      "max_items": 10,
-      "max_per_feed": 10,
-      "filter_negative": false,
+      "id": "tech",
+      "title": "Vooruitgang & techniek",
+      "max_items": 12,
+      "max_per_feed": 2,
+      "filter_negative": true,
       "feeds": [
         {
-          "name": "Omroep Zeeland",
-          "url": "https://www.omroepzeeland.nl/rss/nieuws",
+          "name": "Fix The News",
+          "url": "https://www.fixthenews.com/feed",
+          "lang": "en"
+        },
+        {
+          "name": "Works in Progress",
+          "url": "https://www.worksinprogress.news/feed",
+          "lang": "en"
+        },
+        {
+          "name": "Construction Physics",
+          "url": "https://www.construction-physics.com/feed",
+          "lang": "en"
+        },
+        {
+          "name": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/feed/",
+          "lang": "en"
+        },
+        {
+          "name": "Our World in Data",
+          "url": "https://ourworldindata.org/atom.xml",
+          "lang": "en"
+        },
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/feed/",
+          "lang": "en"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://feeds.arstechnica.com/arstechnica/index",
+          "lang": "en"
+        },
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/feed/",
+          "lang": "en"
+        },
+        {
+          "name": "Tweakers",
+          "url": "https://tweakers.net/feeds/mixed.xml",
           "lang": "nl"
         }
-      ]
+      ],
+      "fallback": true,
+      "keep_partial_feeds": true,
+      "max_age_days": 45
     }
   ],
   "skip_title_patterns": [
@@ -66,9 +143,7 @@
     "video:",
     "what we're reading",
     "what we’re reading",
-    "korting",
-    "video |",
-    "liveblog |"
+    "korting"
   ],
   "negative_keywords": [
     "killed",

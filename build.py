@@ -278,6 +278,46 @@ def same_story(a, b):
     return bool(wa and wb and len(wa & wb) / len(wa | wb) >= 0.45)
 
 
+STARSHIP_COMMON = set("""
+a an and are as at be been by for from has have in into is it its of on or that the
+their this to was were will with after new how what why spacex space x starship
+starships starbase super heavy rocket rockets elon musk says
+""".split())
+
+def starship_words(text):
+    words = set(norm_title(text.replace("’", "'")).split())
+    return {w for w in words if len(w) > 2 and w not in STARSHIP_COMMON and w not in DUP_STOP}
+
+def duplicate_story(a, b):
+    if a.get("link") and a.get("link") == b.get("link"):
+        return True
+    ta, tb = norm_title(a["title"]), norm_title(b["title"])
+    if ta == tb or similar(ta, tb):
+        return True
+    x, y = starship_words(a["title"]), starship_words(b["title"])
+    common = x & y
+    if len(common) >= 3 and len(common) / max(1, min(len(x), len(y))) >= 0.6:
+        return True
+    # Reports from different outlets often describe the same milestone differently.
+    dates_close = False
+    if a.get("date") and b.get("date"):
+        dates_close = abs(a["date"] - b["date"]) <= dt.timedelta(days=4)
+    if dates_close:
+        fx = starship_words(a["title"] + " " + a.get("summary", ""))
+        fy = starship_words(b["title"] + " " + b.get("summary", ""))
+        overlap = fx & fy
+        if len(overlap) >= 5 and len(overlap) / max(1, min(len(fx), len(fy))) >= 0.5:
+            return True
+        # Two articles both leading with the same distinctive event.
+        for phrase in ("double catch", "first catch"):
+            if phrase in (a["title"] + " " + a.get("summary", "")).lower() and phrase in (b["title"] + " " + b.get("summary", "")).lower():
+                # Only treat as duplicates when the headlines themselves cover the event.
+                event = {"catch", "catches", "caught", "double"}
+                if (x & event) and (y & event):
+                    return True
+    return False
+
+
 def collect(section, cfg, now, offline, seen, report):
     neg = compile_keywords(cfg.get("negative_keywords", [])) if section.get("filter_negative") else None
     skip = [p.lower() for p in cfg.get("skip_title_patterns", [])]
@@ -301,7 +341,7 @@ def collect(section, cfg, now, offline, seen, report):
         kept = []
         dropped = 0
         useful_count = sum(1 for it in items if useful_summary(it["title"], it.get("summary", "")))
-        if items and useful_count < max(1, len(items) / 2):
+        if items and not section.get("keep_partial_feeds") and useful_count < max(1, len(items) / 2):
             report[-1]["status"] = "skipped (no summaries)"
             report[-1]["kept"] = 0
             report[-1]["filtered"] = len(items)
@@ -317,6 +357,17 @@ def collect(section, cfg, now, offline, seen, report):
                 continue
             if it["date"] and now - it["date"] > max_age:
                 continue
+            keywords = section.get("require_keywords")
+            if keywords:
+                pattern = r"(?<!\w)(?:" + "|".join(re.escape(k) for k in keywords) + r")(?!\w)"
+                text = it["title"] + " " + it.get("summary", "")
+                if not re.search(pattern, text, re.I):
+                    dropped += 1
+                    continue
+                # Primary stories must have a known publication date.
+                if not it["date"]:
+                    dropped += 1
+                    continue
             if neg and neg.search(it["title"]):
                 dropped += 1
                 continue
@@ -328,6 +379,20 @@ def collect(section, cfg, now, offline, seen, report):
         report[-1]["kept"] = len(kept)
         report[-1]["filtered"] = dropped
         per_feed.append(kept[: max(section.get("max_per_feed", 3) * 3, 10)])
+
+    if section.get("sort") == "newest":
+        merged = [it for feed_items in per_feed for it in feed_items]
+        epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+        merged.sort(key=lambda x: x["date"] or epoch, reverse=True)
+        chosen = []
+        for it in merged:
+            if any(duplicate_story(it, old) for old in chosen):
+                continue
+            chosen.append(it)
+            seen.append(norm_title(it["title"]))
+            if len(chosen) >= section.get("max_items", 12):
+                break
+        return chosen
 
     # Round-robin across feeds, newest first within each feed, capped per feed.
     chosen = []
@@ -651,28 +716,24 @@ def render_news_item(it, now):
 
 
 def pick_news(sections, n=3):
-    general = list(sections.get("general", {}).get("items", []))
-    local_items = list(sections.get("local", {}).get("items", []))
-    rest = [it for key, sec in sections.items() if key not in ("general", "local") for it in sec.get("items", [])]
+    epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+    starship = sorted(sections.get("starship", {}).get("items", []),
+                      key=lambda i: i["date"] or epoch, reverse=True)
+    tech = sorted(sections.get("tech", {}).get("items", []),
+                  key=lambda i: i["date"] or epoch, reverse=True)
     out = []
-
-    def add(candidates, count):
-        added = 0
+    for kind, candidates in (("starship", starship), ("tech", tech)):
         for it in candidates:
-            if len(out) >= n or added >= count:
-                break
+            if len(out) >= n:
+                return out
             if not useful_summary(it["title"], it.get("summary", "")):
                 continue
-            if any(it is old or similar(norm_title(it["title"]), norm_title(old["title"])) or same_story(it, old) for old in out):
+            if any(duplicate_story(it, old) for old in out):
                 continue
-            out.append(it)
-            added += 1
-
-    # Two national stories and one local story; fill gaps from any remaining feed.
-    add(general, min(2, n))
-    add(local_items, 1)
-    add(general + local_items + rest, n)
-    return out[:n]
+            chosen = dict(it)
+            chosen["kind"] = kind
+            out.append(chosen)
+    return out
 
 
 def render_html(cfg, sections, now_local, built_iso, blob=None):
@@ -740,7 +801,10 @@ def main():
 
     report, seen, sections = [], [], {}
     for section in cfg["sections"]:
-        items = collect(section, cfg, now_utc, args.offline, seen, report)
+        if section.get("fallback") and len(pick_news(sections, 3)) >= 3:
+            items = []
+        else:
+            items = collect(section, cfg, now_utc, args.offline, seen, report)
         sections[section["id"]] = {"title": section["title"], "items": items}
 
     for r in report:
@@ -765,11 +829,18 @@ def main():
             "source": it["source"],
             "published": it["date"].astimezone(dt.timezone.utc).isoformat() if it["date"] else None,
         }
+
+    displayed = []
+    for it in pick_news(sections, 3):
+        entry = ser(it)
+        entry["kind"] = it["kind"]
+        displayed.append(entry)
     # data.json holds only public data (news). The agenda is never written here.
     data = {
         "built_at": now_utc.isoformat(),
         "built_at_local": now_local.isoformat(),
         "sections": {k: {"title": v["title"], "items": [ser(i) for i in v["items"]]} for k, v in sections.items()},
+        "displayed": displayed,
         "feeds": report,
         "agenda": "encrypted" if blob else "unavailable",
     }
