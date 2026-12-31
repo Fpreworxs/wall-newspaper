@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-31T15:08:18.385687+00:00",
-  "built_at_local": "2026-12-31T16:08:18.385687+01:00",
+  "built_at": "2026-12-31T16:09:42.705015+00:00",
+  "built_at_local": "2026-12-31T17:09:42.705015+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
@@ -25,13 +25,6 @@
           "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
           "source": "Ars Technica",
           "published": "2026-12-23T15:34:47+00:00"
-        },
-        {
-          "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-          "summary": "STARBASE, Texas — Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to Florida, where the company's next megarocket is being prepared for its first Space Coast liftoff in early 2027. SpaceX launched Starship Flight 16 from Pad 2, here at Starbase, on Tuesday (Dec. 21), and pulled off a double tower catch that began with a recovery of the giant rocket's Super Heavy booster (minutes after liftoff) and ended with a similar feat less than 24…",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-          "source": "Space.com",
-          "published": "2026-12-23T11:00:00+00:00"
         },
         {
           "title": "Starship Flight 16 conducts first double catch mission",
@@ -74,18 +67,32 @@
       "title": "Middelburg",
       "items": [
         {
-          "title": "Brandjes in Arnemuiden • Scouting Hulst bakt oliebollen",
-          "summary": "De jaarwisseling in Zeeland 2026-2027: Hier houden we je op de hoogte van oudjaarsdag en de jaarwisseling. Het is voor het eerst verboden om vuurwerk af te steken…",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073979/brandjes-in-arnemuiden-scouting-hulst-bakt-oliebollen",
+          "title": "Haal de zomer in huis tijdens Oud en Nieuw: heel de nacht Concert at SEA en Vestrock bij Omroep Zeeland",
+          "summary": "De hele nacht geniet je afwisselend van de beste registraties van twee Zeeuwse festivaltoppers: Concert at SEA en Vestrock.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19061916/haal-de-zomer-in-huis-tijdens-oud-en-nieuw-heel-de-nacht-concert-at-sea-en-vestrock-bij-omroep-zeeland",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T14:16:17+00:00"
+          "published": "2026-12-31T16:03:32+00:00"
         },
         {
-          "title": "Danny Huibregtse prolongeert zege in Tankloop, Simone Cornelisse pakt tweede overwinning in twee dagen",
-          "summary": "Danny Huibregtse won vorig jaar de Tankloop en deed dat donderdag opnieuw. Simone Cornelisse had na winst in de Snertloop in Arnemuiden twee dagen geleden nog voldoende energie over om in Westkapelle de Tankloop…",
-          "link": "https://www.pzc.nl/sport-in-zeeland/danny-huibregtse-prolongeert-zege-in-tankloop-simone-cornelisse-pakt-tweede-overwinning-in-twee-dagen~a70dfaaa/",
+          "title": "Live jaarwisseling Zeeland | Eerste jaarwisseling met landelijk vuurwerkverbod",
+          "summary": "2026 zit erop en we luiden met z’n allen het nieuwe jaar in. Dit jaar is vuurwerk tijdens de jaarwisseling voor het eerst verboden.",
+          "link": "https://www.pzc.nl/middelburg/live-jaarwisseling-zeeland-eerste-jaarwisseling-met-landelijk-vuurwerkverbod~a672b3ea/",
           "source": "PZC",
-          "published": "2026-12-31T14:57:16+00:00"
+          "published": "2026-12-31T16:00:48+00:00"
+        },
+        {
+          "title": "Carbidschieten in Serooskerke • In de rij voor oliebollen",
+          "summary": "De jaarwisseling in Zeeland 2026-2027: Hier houden we je op de hoogte van oudjaarsdag en de jaarwisseling. Het is voor het eerst verboden om vuurwerk af te steken…",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073979/carbidschieten-in-serooskerke-in-de-rij-voor-oliebollen",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-31T15:25:34+00:00"
+        },
+        {
+          "title": "Geert-Jan Raateland beschikt over paarden met kwaliteit: ‘Iwan moet je stimuleren, Gladiator doet zijn naam eer aan’",
+          "summary": "Dressuurruiter Geert-Jan Raateland was tijdens het driedaagse Oudejaarsconcours in Nieuwland goed op dreef in de selectiewedstrijd kadervorming en uitzending.",
+          "link": "https://www.pzc.nl/sport-in-zeeland/geert-jan-raateland-beschikt-over-paarden-met-kwaliteit-iwan-moet-je-stimuleren-gladiator-doet-zijn-naam-eer-aan~ac022efa/",
+          "source": "PZC",
+          "published": "2026-12-31T15:56:32+00:00"
         },
         {
           "title": "Huibregtse volgt zichzelf op in Tankloop, Cornelisse voert compleet nieuw podium aan",
@@ -95,11 +102,11 @@
           "published": "2026-12-31T13:46:04+00:00"
         },
         {
-          "title": "Leuntje zoekt namen bij oude Zeeuwse portretten: ‘Op Facebook dan maar, dacht ik’",
-          "summary": "Het roodfluwelen album had zomaar in de vuilcontainer kunnen belanden, maar Leuntje Aarnoutse redde het op het nippertje. De ruim tachtig portretten van onbekende Zeeuwen zijn prachtig…",
-          "link": "https://www.pzc.nl/veere/leuntje-zoekt-namen-bij-oude-zeeuwse-portretten-op-facebook-dan-maar-dacht-ik~a73246e7d/",
+          "title": "Jammer voor fatbike-bezitters: Harms Rijwielcentrale sluit",
+          "summary": "Sinds zijn pensioen zegt hij het elk jaar tegen zijn klanten, maar nu is het toch echt waar: Harm van Limbergen stopt met zijn Rijwielcentrale.",
+          "link": "https://www.pzc.nl/vlissingen/jammer-voor-fatbike-bezitters-harms-rijwielcentrale-sluit~a095e9c1/",
           "source": "PZC",
-          "published": "2026-12-31T14:00:24+00:00"
+          "published": "2026-12-31T15:30:24+00:00"
         },
         {
           "title": "DELTA kampt met grote storing bij interactieve televisie, duizenden klanten ervaren problemen",
@@ -109,11 +116,11 @@
           "published": "2026-12-31T12:30:09+00:00"
         },
         {
-          "title": "Klok van stadhuis Middelburg blijft overdag stil tijdens restauratie",
-          "summary": "De klok van het stadhuis in Middelburg is vanaf 5 januari overdag niet meer te horen. Om 7.00 uur klinkt de laatste klokslag en vanaf 18.00 uur slaat de klok weer.",
-          "link": "https://www.pzc.nl/middelburg/klok-van-stadhuis-middelburg-blijft-overdag-stil-tijdens-restauratie~a8b1de1b/",
+          "title": "17-jarige aangehouden na schietincident in Vlissingen",
+          "summary": "De politie heeft een 17-jarige jongen uit Vlissingen aangehouden op verdenking van betrokkenheid bij een schietincident op kerstavond. Het onderzoek loopt nog.",
+          "link": "https://www.pzc.nl/vlissingen/17-jarige-aangehouden-na-schietincident-in-vlissingen~ad4048b1/",
           "source": "PZC",
-          "published": "2026-12-31T12:20:59+00:00"
+          "published": "2026-12-31T15:13:23+00:00"
         },
         {
           "title": "Gegevens van tientallen sollicitanten buitgemaakt bij datalek gemeente Veere",
@@ -123,11 +130,11 @@
           "published": "2026-12-31T12:01:42+00:00"
         },
         {
-          "title": "Datalek treft gemeente Veere: gegevens van tachtig sollicitanten gestolen, mogelijk ook cv’s",
-          "summary": "Bij een datalek zijn de gegevens gestolen van tachtig mensen die gesolliciteerd hebben bij de gemeente Veere. Het gaat om persoons- en contactgegevens, maar ook om inhoudelijke gegevens over de sollicitatie.",
-          "link": "https://www.pzc.nl/veere/datalek-treft-gemeente-veere-gegevens-van-tachtig-sollicitanten-gestolen-mogelijk-ook-cvs~a4485518/",
+          "title": "Danny Huibregtse prolongeert zege in Tankloop, Simone Cornelisse pakt tweede overwinning in twee dagen",
+          "summary": "Danny Huibregtse won vorig jaar de Tankloop en deed dat donderdag opnieuw. Simone Cornelisse had na winst in de Snertloop in Arnemuiden twee dagen geleden nog voldoende energie over om in Westkapelle de Tankloop…",
+          "link": "https://www.pzc.nl/sport-in-zeeland/danny-huibregtse-prolongeert-zege-in-tankloop-simone-cornelisse-pakt-tweede-overwinning-in-twee-dagen~a70dfaaa/",
           "source": "PZC",
-          "published": "2026-12-31T11:04:00+00:00"
+          "published": "2026-12-31T14:57:16+00:00"
         },
         {
           "title": "Directeur Westerscheldetunnel over tunnelsluiting: 'We zijn op alle scenario's voorbereid'",
@@ -137,11 +144,11 @@
           "published": "2026-12-31T10:38:45+00:00"
         },
         {
-          "title": "Dit hield Zeeland in zijn greep: de tien best gelezen verhalen van 2026",
-          "summary": "Welk nieuws werd in 2026 massaal gelezen en welke verhalen hielden Zeeland bezig? Van het indrukwekkende verkeersdrama bij Vogelwaarde tot een nachtelijke stunt in Domburg…",
-          "link": "https://www.pzc.nl/middelburg/dit-hield-zeeland-in-zijn-greep-de-tien-best-gelezen-verhalen-van-2026~a96de2e4/",
+          "title": "Leuntje zoekt namen bij oude Zeeuwse portretten: ‘Op Facebook dan maar, dacht ik’",
+          "summary": "Het roodfluwelen album had zomaar in de vuilcontainer kunnen belanden, maar Leuntje Aarnoutse redde het op het nippertje. De ruim tachtig portretten van onbekende Zeeuwen zijn prachtig…",
+          "link": "https://www.pzc.nl/veere/leuntje-zoekt-namen-bij-oude-zeeuwse-portretten-op-facebook-dan-maar-dacht-ik~a73246e7d/",
           "source": "PZC",
-          "published": "2026-12-31T11:00:00+00:00"
+          "published": "2026-12-31T14:00:24+00:00"
         },
         {
           "title": "Willem van Hanegem in top drie lijst favoriete eredivisiespelers",
@@ -151,11 +158,11 @@
           "published": "2026-12-31T10:12:56+00:00"
         },
         {
-          "title": "Dit zijn de data van de schoolvakanties en vrije dagen in 2027 in Middelburg",
-          "summary": "Een nieuw jaar betekent nieuwe plannen, vakanties en vrije dagen! Benieuwd wanneer de schoolvakanties en feestdagen in 2027 vallen?",
-          "link": "https://www.pzc.nl/middelburg/vakantiedata-2027-middelburg~a4291112/",
+          "title": "Klok van stadhuis Middelburg blijft overdag stil tijdens restauratie",
+          "summary": "De klok van het stadhuis in Middelburg is vanaf 5 januari overdag niet meer te horen. Om 7.00 uur klinkt de laatste klokslag en vanaf 18.00 uur slaat de klok weer.",
+          "link": "https://www.pzc.nl/middelburg/klok-van-stadhuis-middelburg-blijft-overdag-stil-tijdens-restauratie~a8b1de1b/",
           "source": "PZC",
-          "published": "2026-12-31T09:00:00+00:00"
+          "published": "2026-12-31T12:20:59+00:00"
         },
         {
           "title": "Van slaapplek voor hippies tot poppodium: 55 jaar De Piek",
@@ -165,11 +172,11 @@
           "published": "2026-12-31T09:52:06+00:00"
         },
         {
-          "title": "16 jaar dakloos, maar geen jaar was zo krankzinnig als 2026",
-          "summary": "Van zijn hele leven is Dominique Schrooten al zestien jaar dakloos. Maar geen jaar was zo krankzinnig als het laatste.",
-          "link": "https://www.pzc.nl/vlissingen/16-jaar-dakloos-maar-geen-jaar-was-zo-krankzinnig-als-2026~ab755883/",
+          "title": "Datalek treft gemeente Veere: gegevens van tachtig sollicitanten gestolen, mogelijk ook cv’s",
+          "summary": "Bij een datalek zijn de gegevens gestolen van tachtig mensen die gesolliciteerd hebben bij de gemeente Veere. Het gaat om persoons- en contactgegevens, maar ook om inhoudelijke gegevens over de sollicitatie.",
+          "link": "https://www.pzc.nl/veere/datalek-treft-gemeente-veere-gegevens-van-tachtig-sollicitanten-gestolen-mogelijk-ook-cvs~a4485518/",
           "source": "PZC",
-          "published": "2026-12-31T08:00:00+00:00"
+          "published": "2026-12-31T11:04:00+00:00"
         },
         {
           "title": "Dit was 2026: een jaar met een zwart randje, sportief succes voor Van Hecke en bezoek van Zelensky",
@@ -179,11 +186,11 @@
           "published": "2026-12-31T08:55:44+00:00"
         },
         {
-          "title": "Deze Zeeuwse stad pakt landelijk warmterecord én is opnieuw de allerzonnigste plek",
-          "summary": "Het weer heeft in 2026 opnieuw records gebroken. Vlissingen heeft zelfs het warmste jaar beleefd dat tot nu toe in Nederland is gemeten.",
-          "link": "https://www.pzc.nl/vlissingen/deze-zeeuwse-stad-pakt-landelijk-warmterecord-en-is-opnieuw-de-allerzonnigste-plek~ad2eb789/",
+          "title": "Dit hield Zeeland in zijn greep: de tien best gelezen verhalen van 2026",
+          "summary": "Welk nieuws werd in 2026 massaal gelezen en welke verhalen hielden Zeeland bezig? Van het indrukwekkende verkeersdrama bij Vogelwaarde tot een nachtelijke stunt in Domburg…",
+          "link": "https://www.pzc.nl/middelburg/dit-hield-zeeland-in-zijn-greep-de-tien-best-gelezen-verhalen-van-2026~a96de2e4/",
           "source": "PZC",
-          "published": "2026-12-31T07:00:32+00:00"
+          "published": "2026-12-31T11:00:00+00:00"
         },
         {
           "title": "Sint Philipsland kan weer naar de kroeg, dankzij een rondje van het dorp",
@@ -193,11 +200,11 @@
           "published": "2026-12-31T05:26:48+00:00"
         },
         {
-          "title": "Zwaar bewolkt met wat lichte regen in Middelburg in de middag",
-          "summary": "Het zal licht wisselvallig zijn met veel bewolking in Middelburg, af en toe wat zon en soms wat regen. Het wordt een graad of 7.",
-          "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
+          "title": "Dit zijn de data van de schoolvakanties en vrije dagen in 2027 in Middelburg",
+          "summary": "Een nieuw jaar betekent nieuwe plannen, vakanties en vrije dagen! Benieuwd wanneer de schoolvakanties en feestdagen in 2027 vallen?",
+          "link": "https://www.pzc.nl/middelburg/vakantiedata-2027-middelburg~a4291112/",
           "source": "PZC",
-          "published": "2026-12-31T00:04:00+00:00"
+          "published": "2026-12-31T09:00:00+00:00"
         },
         {
           "title": "Goedemorgen! Carbidschieten, slabberjannen en nieuwe plek voor ambachtscentrum",
@@ -207,11 +214,11 @@
           "published": "2026-12-31T05:11:13+00:00"
         },
         {
-          "title": "Dode dolfijn aangespoeld op strand Westkapelle",
-          "summary": "Op het strand van Westkapelle, ter hoogte van strandpaviljoen Zuiderduin, is woensdagmiddag een dolfijn aangespoeld. Het betreft een delphinus delphis, oftewel een gewone dolfijn.",
-          "link": "https://www.pzc.nl/veere/dode-dolfijn-aangespoeld-op-strand-westkapelle~a1d8e224/",
+          "title": "16 jaar dakloos, maar geen jaar was zo krankzinnig als 2026",
+          "summary": "Van zijn hele leven is Dominique Schrooten al zestien jaar dakloos. Maar geen jaar was zo krankzinnig als het laatste.",
+          "link": "https://www.pzc.nl/vlissingen/16-jaar-dakloos-maar-geen-jaar-was-zo-krankzinnig-als-2026~ab755883/",
           "source": "PZC",
-          "published": "2026-12-30T18:52:00+00:00"
+          "published": "2026-12-31T08:00:00+00:00"
         },
         {
           "title": "Tientallen deelnemers strijden om titel Koning(in) Slabberjannen 2026 in Oudelande: 'Mijn motto is om heel Nederland te laten Slabberjannen'",
@@ -221,11 +228,11 @@
           "published": "2026-12-30T20:46:47+00:00"
         },
         {
-          "title": "Werd hier soms het spektakelstuk van Heather uit Heel Holland Bakt verkocht?",
-          "summary": "Ik dacht even dat we weer in een coronacrisis terecht waren gekomen of dat er een Zeeuwse hongersnood dreigde, maar uit navraag bleek dat iedereen ‘slechts’ zijn kerstinkopen aan het doen was.",
-          "link": "https://www.pzc.nl/praat-mee/werd-hier-soms-het-spektakelstuk-van-heather-uit-heel-holland-bakt-verkocht~af3bf6ba/",
+          "title": "Deze Zeeuwse stad pakt landelijk warmterecord én is opnieuw de allerzonnigste plek",
+          "summary": "Het weer heeft in 2026 opnieuw records gebroken. Vlissingen heeft zelfs het warmste jaar beleefd dat tot nu toe in Nederland is gemeten.",
+          "link": "https://www.pzc.nl/vlissingen/deze-zeeuwse-stad-pakt-landelijk-warmterecord-en-is-opnieuw-de-allerzonnigste-plek~ad2eb789/",
           "source": "PZC",
-          "published": "2026-12-30T18:00:00+00:00"
+          "published": "2026-12-31T07:00:32+00:00"
         },
         {
           "title": "Angela woont met plezier in Fokusappartement, maar toch is er leegstand: 'Ik gun dit geluk iedereen'",
@@ -235,11 +242,11 @@
           "published": "2026-12-30T19:58:54+00:00"
         },
         {
-          "title": "Vernielers schaatsbaan Oostkapelle op gemeentehuis voor ‘stevig gesprek’ met loco-burgemeester",
-          "summary": "De jongeren die eerder deze maand werden aangehouden voor vernielingen aan de schaatsbaan in Oostkapelle, waren woensdag op het gemeentehuis om met loco-burgemeester René de Visser in gesprek te gaan.",
-          "link": "https://www.pzc.nl/veere/vernielers-schaatsbaan-oostkapelle-op-gemeentehuis-voor-stevig-gesprek-met-loco-burgemeester~a54fc253/",
+          "title": "Zwaar bewolkt met wat lichte regen in Middelburg in de middag",
+          "summary": "Het is afwisselend bewolkt met enkele buitjes in Middelburg. Het wordt een graad of 7.",
+          "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
           "source": "PZC",
-          "published": "2026-12-30T17:30:49+00:00"
+          "published": "2026-12-31T00:04:00+00:00"
         },
         {
           "title": "Van internationale top in Ritthem tot aardappel in Geersdijk: dit zijn de nieuwe kunstwerken van 2026",
@@ -249,11 +256,11 @@
           "published": "2026-12-30T18:00:36+00:00"
         },
         {
-          "title": "Hondenpensions in Zeeland zitten vol: ‘Baasjes hebben nog weinig vertrouwen in een jaarwisseling zonder knallen’",
-          "summary": "Er mag dan een vuurwerkverbod zijn, veel baasjes in Zeeland brengen hun bange viervoeters toch naar een dierenpension, zodat ze daar de jaarwisseling rustig kunnen doorkomen.",
-          "link": "https://www.pzc.nl/borsele/hondenpensions-in-zeeland-zitten-vol-baasjes-hebben-nog-weinig-vertrouwen-in-een-jaarwisseling-zonder-knallen~a6b0f272/",
+          "title": "Dode dolfijn aangespoeld op strand Westkapelle",
+          "summary": "Op het strand van Westkapelle, ter hoogte van strandpaviljoen Zuiderduin, is woensdagmiddag een dolfijn aangespoeld. Het betreft een delphinus delphis, oftewel een gewone dolfijn.",
+          "link": "https://www.pzc.nl/veere/dode-dolfijn-aangespoeld-op-strand-westkapelle~a1d8e224/",
           "source": "PZC",
-          "published": "2026-12-30T17:00:29+00:00"
+          "published": "2026-12-30T18:52:00+00:00"
         },
         {
           "title": "Politie bereidt zich voor op onrustige oudjaarsnacht: 'We verwachten niet dat het muisstil wordt'",
@@ -263,11 +270,11 @@
           "published": "2026-12-30T17:31:57+00:00"
         },
         {
-          "title": "Vlissingen laat meer herdenkingsmonumentjes toe, van bankjes tot bomen en bloembollen",
-          "summary": "Drie jaar na zijn overlijden staat voor André Houwing eindelijk een herdenkingsbankje in zijn geliefde Nollebos. Andere nabestaanden hoeven niet meer zo lang te wachten om een geliefde te gedenken met een bankje…",
-          "link": "https://www.pzc.nl/vlissingen/vlissingen-laat-meer-herdenkingsmonumentjes-toe-van-bankjes-tot-bomen-en-bloembollen~a1106f1c/",
+          "title": "Werd hier soms het spektakelstuk van Heather uit Heel Holland Bakt verkocht?",
+          "summary": "Ik dacht even dat we weer in een coronacrisis terecht waren gekomen of dat er een Zeeuwse hongersnood dreigde, maar uit navraag bleek dat iedereen ‘slechts’ zijn kerstinkopen aan het doen was.",
+          "link": "https://www.pzc.nl/praat-mee/werd-hier-soms-het-spektakelstuk-van-heather-uit-heel-holland-bakt-verkocht~af3bf6ba/",
           "source": "PZC",
-          "published": "2026-12-30T16:30:50+00:00"
+          "published": "2026-12-30T18:00:00+00:00"
         },
         {
           "title": "Gewone dolfijn aangespoeld op het strand bij Westkapelle",
@@ -277,11 +284,11 @@
           "published": "2026-12-30T16:31:56+00:00"
         },
         {
-          "title": "Woningcorporaties slopen voor het tweede jaar op rij meer sociale huurwoningen in Middelburg dan ze er bouwen",
-          "summary": "Woningcorporaties hebben vorig jaar in Middelburg meer sociale huurwoningen gesloopt dan gebouwd, blijkt uit cijfers van het ministerie van Binnenlandse Zaken over 2025. Dat is voor het tweede jaar op rij.",
-          "link": "https://www.pzc.nl/middelburg/woningcorporaties-slopen-voor-het-tweede-jaar-op-rij-meer-sociale-huurwoningen-in-middelburg-dan-ze-er-bouwen~a181f9ac/",
+          "title": "Vernielers schaatsbaan Oostkapelle op gemeentehuis voor ‘stevig gesprek’ met loco-burgemeester",
+          "summary": "De jongeren die eerder deze maand werden aangehouden voor vernielingen aan de schaatsbaan in Oostkapelle, waren woensdag op het gemeentehuis om met loco-burgemeester René de Visser in gesprek te gaan.",
+          "link": "https://www.pzc.nl/veere/vernielers-schaatsbaan-oostkapelle-op-gemeentehuis-voor-stevig-gesprek-met-loco-burgemeester~a54fc253/",
           "source": "PZC",
-          "published": "2026-12-30T16:30:00+00:00"
+          "published": "2026-12-30T17:30:49+00:00"
         },
         {
           "title": "Een culturele plek laagdrempelig maken? 'Een keuken en een tuin, dat is het geheim'",
@@ -291,11 +298,11 @@
           "published": "2026-12-30T16:18:30+00:00"
         },
         {
-          "title": "Verkoop suites OneVilla in Domburg nog niet rond, planning voor bouw voorlopig ongewijzigd",
-          "summary": "De onderhandse verkoop van suites in het nog te bouwen hotel OneVilla in Domburg blijft achter bij de verwachtingen van projectontwikkelaar VG-D. „Maar de planning is onveranderd”, zegt Ko van Garderen van VG-D.",
-          "link": "https://www.pzc.nl/veere/verkoop-suites-onevilla-in-domburg-nog-niet-rond-planning-voor-bouw-voorlopig-ongewijzigd~a5972c78/",
+          "title": "Hondenpensions in Zeeland zitten vol: ‘Baasjes hebben nog weinig vertrouwen in een jaarwisseling zonder knallen’",
+          "summary": "Er mag dan een vuurwerkverbod zijn, veel baasjes in Zeeland brengen hun bange viervoeters toch naar een dierenpension, zodat ze daar de jaarwisseling rustig kunnen doorkomen.",
+          "link": "https://www.pzc.nl/borsele/hondenpensions-in-zeeland-zitten-vol-baasjes-hebben-nog-weinig-vertrouwen-in-een-jaarwisseling-zonder-knallen~a6b0f272/",
           "source": "PZC",
-          "published": "2026-12-30T15:16:27+00:00"
+          "published": "2026-12-30T17:00:29+00:00"
         },
         {
           "title": "Penningmeester verduistert ruim 30.000 euro, maar betaalt alles terug",
@@ -305,11 +312,11 @@
           "published": "2026-12-30T15:38:29+00:00"
         },
         {
-          "title": "Iets leuks doen tijdens de koude dagen? Deze indoor uitjes vind je in Middelburg",
-          "summary": "Brrr, is het buiten guur en koud? Dat betekent niet dat je binnen hoeft te blijven zitten.",
-          "link": "https://www.pzc.nl/middelburg/indoor-uitjes-in-middelburg~ab8694f5/",
+          "title": "Vlissingen laat meer herdenkingsmonumentjes toe, van bankjes tot bomen en bloembollen",
+          "summary": "Drie jaar na zijn overlijden staat voor André Houwing eindelijk een herdenkingsbankje in zijn geliefde Nollebos. Andere nabestaanden hoeven niet meer zo lang te wachten om een geliefde te gedenken met een bankje…",
+          "link": "https://www.pzc.nl/vlissingen/vlissingen-laat-meer-herdenkingsmonumentjes-toe-van-bankjes-tot-bomen-en-bloembollen~a1106f1c/",
           "source": "PZC",
-          "published": "2026-12-30T15:00:00+00:00"
+          "published": "2026-12-30T16:30:50+00:00"
         },
         {
           "title": "Asielopvang, kerncentrales en de bonnetjes van Martin Bos: dit was het politieke jaar in Zeeland",
@@ -319,11 +326,11 @@
           "published": "2026-12-30T15:17:50+00:00"
         },
         {
-          "title": "Ook ver buiten Walcheren blijft de vriendengroep van Rudi (51) hecht verbonden door slabberjan",
-          "summary": "Slabberjan is voor bepaalde Walcherse families onlosmakelijk verbonden met deze tijd van het jaar. De 51-jarige Rudi Boone is ook opgegroeid met het spel…",
-          "link": "https://www.pzc.nl/middelburg/ook-ver-buiten-walcheren-blijft-de-vriendengroep-van-rudi-51-hecht-verbonden-door-slabberjan~ab2d3f3d/",
+          "title": "Woningcorporaties slopen voor het tweede jaar op rij meer sociale huurwoningen in Middelburg dan ze er bouwen",
+          "summary": "Woningcorporaties hebben vorig jaar in Middelburg meer sociale huurwoningen gesloopt dan gebouwd, blijkt uit cijfers van het ministerie van Binnenlandse Zaken over 2025. Dat is voor het tweede jaar op rij.",
+          "link": "https://www.pzc.nl/middelburg/woningcorporaties-slopen-voor-het-tweede-jaar-op-rij-meer-sociale-huurwoningen-in-middelburg-dan-ze-er-bouwen~a181f9ac/",
           "source": "PZC",
-          "published": "2026-12-30T14:30:34+00:00"
+          "published": "2026-12-30T16:30:00+00:00"
         },
         {
           "title": "Meeste verkeersdoden in Zeeland sinds 2014, de helft was jonger dan dertig",
@@ -333,11 +340,11 @@
           "published": "2026-12-30T14:26:15+00:00"
         },
         {
-          "title": "Cinema Middelburg vertoont voorproefje van IFFR met film Tender Loving Care",
-          "summary": "Cinema Middelburg toont een voorproefje van het International Film Festival Rotterdam (IFFR) met de film Tender Loving Care van Mike Leigh. De vertoning is 8 januari om 20.00 uur in Cinema Middelburg.",
-          "link": "https://www.pzc.nl/middelburg/cinema-middelburg-vertoont-voorproefje-van-iffr-met-film-tender-loving-care~aa9b796c/",
+          "title": "Verkoop suites OneVilla in Domburg nog niet rond, planning voor bouw voorlopig ongewijzigd",
+          "summary": "De onderhandse verkoop van suites in het nog te bouwen hotel OneVilla in Domburg blijft achter bij de verwachtingen van projectontwikkelaar VG-D. „Maar de planning is onveranderd”, zegt Ko van Garderen van VG-D.",
+          "link": "https://www.pzc.nl/veere/verkoop-suites-onevilla-in-domburg-nog-niet-rond-planning-voor-bouw-voorlopig-ongewijzigd~a5972c78/",
           "source": "PZC",
-          "published": "2026-12-30T13:59:02+00:00"
+          "published": "2026-12-30T15:16:27+00:00"
         },
         {
           "title": "Raad van State zet streep door beroep actiegroep; uitbreiding Landal kan doorgaan",
@@ -347,11 +354,11 @@
           "published": "2026-12-30T13:50:21+00:00"
         },
         {
-          "title": "Bent u voorbereid op een bankstoring en heeft u cash geld in huis?",
-          "summary": "Cyberproblemen bij meerdere banken zorgen ervoor dat sommige klanten tijdelijk niet bij hun rekening kunnen. Ook ondervinden gemeenten hinder bij het uitbetalen van uitkeringen en leefgeld.",
-          "link": "https://www.pzc.nl/praat-mee/bent-u-voorbereid-op-een-bankstoring-en-heeft-u-cash-geld-in-huis~a963657c/",
+          "title": "Iets leuks doen tijdens de koude dagen? Deze indoor uitjes vind je in Middelburg",
+          "summary": "Brrr, is het buiten guur en koud? Dat betekent niet dat je binnen hoeft te blijven zitten.",
+          "link": "https://www.pzc.nl/middelburg/indoor-uitjes-in-middelburg~ab8694f5/",
           "source": "PZC",
-          "published": "2026-12-30T10:55:05+00:00"
+          "published": "2026-12-30T15:00:00+00:00"
         },
         {
           "title": "Broedplaats Nesse in Terneuzen bloeit op, Vlissingen en Borsele moeten nog even wachten",
@@ -361,11 +368,11 @@
           "published": "2026-12-30T13:38:20+00:00"
         },
         {
-          "title": "Afgelopen week 17 meldingen van de gemeente over onder meer bouw in Middelburg",
-          "summary": "In de afgelopen week heeft de gemeente Middelburg in totaal zeventien vergunningaanvragen verwerkt, waarvan in ieder geval dertien voor Middelburg, één voor Nieuw- en Sint Joosland en één voor Arnemuiden.",
-          "link": "https://www.pzc.nl/middelburg/afgelopen-week-17-meldingen-van-de-gemeente-over-onder-meer-bouw-in-middelburg~ae647537/",
+          "title": "Ook ver buiten Walcheren blijft de vriendengroep van Rudi (51) hecht verbonden door slabberjan",
+          "summary": "Slabberjan is voor bepaalde Walcherse families onlosmakelijk verbonden met deze tijd van het jaar. De 51-jarige Rudi Boone is ook opgegroeid met het spel…",
+          "link": "https://www.pzc.nl/middelburg/ook-ver-buiten-walcheren-blijft-de-vriendengroep-van-rudi-51-hecht-verbonden-door-slabberjan~ab2d3f3d/",
           "source": "PZC",
-          "published": "2026-12-30T10:05:06+00:00"
+          "published": "2026-12-30T14:30:34+00:00"
         },
         {
           "title": "Seksueel misbruik maakte einde aan Renalds voetbaldroom: 'Ik dacht dat ik de enige was'",
@@ -375,11 +382,11 @@
           "published": "2026-12-30T11:58:44+00:00"
         },
         {
-          "title": "Magisch! Bij deze kastelen op rijafstand van Middelburg kun je overnachten",
-          "summary": "Wie droomde er vroeger nou niet van om prinses of ridder te worden? Die kinderdroom kan een beetje werkelijkheid worden door een nachtje bij een kasteel te slapen.",
-          "link": "https://www.pzc.nl/middelburg/overnachten-kastelen-regio-middelburg~a20eadab/",
+          "title": "Cinema Middelburg vertoont voorproefje van IFFR met film Tender Loving Care",
+          "summary": "Cinema Middelburg toont een voorproefje van het International Film Festival Rotterdam (IFFR) met de film Tender Loving Care van Mike Leigh. De vertoning is 8 januari om 20.00 uur in Cinema Middelburg.",
+          "link": "https://www.pzc.nl/middelburg/cinema-middelburg-vertoont-voorproefje-van-iffr-met-film-tender-loving-care~aa9b796c/",
           "source": "PZC",
-          "published": "2026-12-30T09:00:00+00:00"
+          "published": "2026-12-30T13:59:02+00:00"
         },
         {
           "title": "Jan Paul van Hecke over zijn bijzondere jaar: WK, toptransfer én een tweeling",
@@ -389,11 +396,11 @@
           "published": "2026-12-30T10:24:46+00:00"
         },
         {
-          "title": "Broers Van Hecke springen elkaar tijdens het WK op de tribune in de armen: ‘Heel bijzonder dat we dat samen mee mochten maken’",
-          "summary": "Het jaar 2026 telde talloze hoogtepunten voor de Van Heckes: de start van hun Van Hecke Academy, Jan Paul werd vader van een tweeling, zijn transfer naar Tottenham Hotspur…",
-          "link": "https://www.pzc.nl/zeeuws-voetbal/broers-van-hecke-springen-elkaar-tijdens-het-wk-op-de-tribune-in-de-armen-heel-bijzonder-dat-we-dat-samen-mee-mochten-maken~ae1fc1f4/",
+          "title": "Bent u voorbereid op een bankstoring en heeft u cash geld in huis?",
+          "summary": "Cyberproblemen bij meerdere banken zorgen ervoor dat sommige klanten tijdelijk niet bij hun rekening kunnen. Ook ondervinden gemeenten hinder bij het uitbetalen van uitkeringen en leefgeld.",
+          "link": "https://www.pzc.nl/praat-mee/bent-u-voorbereid-op-een-bankstoring-en-heeft-u-cash-geld-in-huis~a963657c/",
           "source": "PZC",
-          "published": "2026-12-30T08:00:16+00:00"
+          "published": "2026-12-30T10:55:05+00:00"
         },
         {
           "title": "'Alles mag en alles kan': bij De Kaai maken kunstenaars al 30 jaar eigen kunst",
@@ -403,11 +410,11 @@
           "published": "2026-12-30T09:00:51+00:00"
         },
         {
-          "title": "Zonnepanelen zijn nog steeds een slimme investering, zegt Delta-directeur",
-          "summary": "Nog een paar dagen en dan is het zover: per 1 januari stopt de salderingsregeling. Met persoonlijke mails en een speciale app helpt Delta Energie Zeeuwen met zonnepanelen zich voor te bereiden. „Het is geen leuke…",
-          "link": "https://www.pzc.nl/middelburg/zonnepanelen-zijn-nog-steeds-een-slimme-investering-zegt-delta-directeur~ab8b1b55/",
+          "title": "Afgelopen week 17 meldingen van de gemeente over onder meer bouw in Middelburg",
+          "summary": "In de afgelopen week heeft de gemeente Middelburg in totaal zeventien vergunningaanvragen verwerkt, waarvan in ieder geval dertien voor Middelburg, één voor Nieuw- en Sint Joosland en één voor Arnemuiden.",
+          "link": "https://www.pzc.nl/middelburg/afgelopen-week-17-meldingen-van-de-gemeente-over-onder-meer-bouw-in-middelburg~ae647537/",
           "source": "PZC",
-          "published": "2026-12-30T07:00:00+00:00"
+          "published": "2026-12-30T10:05:06+00:00"
         },
         {
           "title": "Arieke maakte documentaire over de eieren van haar kippen die vol zitten met pfas: 'Niemand wilde ze nog eten'",
@@ -417,11 +424,11 @@
           "published": "2026-12-30T08:56:17+00:00"
         },
         {
-          "title": "Hugo de Jonge werkt ‘70 tot 80 uur per week’ aan Zeeland, maar heeft daarbuiten ook genoeg op zijn bordje",
-          "summary": "Naast bomvolle werkweken vergadert hij ook nog voor een fietsbond, de Sociale Verzekeringsbank en binnenkort het CBR. Aan de hand van vijf vragen legt Hugo de Jonge uit waarom zijn nevenfuncties geen afleiding…",
-          "link": "https://www.pzc.nl/middelburg/hugo-de-jonge-werkt-70-tot-80-uur-per-week-aan-zeeland-maar-heeft-daarbuiten-ook-genoeg-op-zijn-bordje~a29241a7/",
+          "title": "Magisch! Bij deze kastelen op rijafstand van Middelburg kun je overnachten",
+          "summary": "Wie droomde er vroeger nou niet van om prinses of ridder te worden? Die kinderdroom kan een beetje werkelijkheid worden door een nachtje bij een kasteel te slapen.",
+          "link": "https://www.pzc.nl/middelburg/overnachten-kastelen-regio-middelburg~a20eadab/",
           "source": "PZC",
-          "published": "2026-12-29T18:30:00+00:00"
+          "published": "2026-12-30T09:00:00+00:00"
         },
         {
           "title": "Hij bouwde in vier uur een noodzender en redde daarmee levens bij de Watersnoodramp: Peter Hossfeld (100) overleden",
@@ -431,11 +438,11 @@
           "published": "2026-12-30T05:54:09+00:00"
         },
         {
-          "title": "Op het nippertje gered: ruim 4100 Walcherse uitkeringen alsnog betaald ondanks bankstoring",
-          "summary": "Ondanks de storing bij BNG Bank krijgen 4127 uitkeringsgerechtigden op Walcheren woensdag alsnog geld overgemaakt. Sociale dienst Orionis Walcheren vond dinsdag een uitweg via een andere bankrekening.",
-          "link": "https://www.pzc.nl/middelburg/op-het-nippertje-gered-ruim-4100-walcherse-uitkeringen-alsnog-betaald-ondanks-bankstoring~ad3e01d1/",
+          "title": "Broers Van Hecke springen elkaar tijdens het WK op de tribune in de armen: ‘Heel bijzonder dat we dat samen mee mochten maken’",
+          "summary": "Het jaar 2026 telde talloze hoogtepunten voor de Van Heckes: de start van hun Van Hecke Academy, Jan Paul werd vader van een tweeling, zijn transfer naar Tottenham Hotspur…",
+          "link": "https://www.pzc.nl/zeeuws-voetbal/broers-van-hecke-springen-elkaar-tijdens-het-wk-op-de-tribune-in-de-armen-heel-bijzonder-dat-we-dat-samen-mee-mochten-maken~ae1fc1f4/",
           "source": "PZC",
-          "published": "2026-12-29T17:55:00+00:00"
+          "published": "2026-12-30T08:00:16+00:00"
         },
         {
           "title": "Undercoverexpert Sophie Naber: 'Zaak rond BTZ is een heel belangrijke zaak voor de opsporing'",
@@ -445,11 +452,11 @@
           "published": "2026-12-30T05:37:17+00:00"
         },
         {
-          "title": "Het lijkt erop dat er meer datacenters naar de provincie kunnen komen, wat hebben we daaraan?",
-          "summary": "In de discussie over kerncentrales in de Paulinapolder komt het woord vaak langs. Regelmatig wordt het uitgesproken alsof het een vloek is.",
-          "link": "https://www.pzc.nl/terneuzen/het-lijkt-erop-dat-er-meer-datacenters-naar-de-provincie-kunnen-komen-wat-hebben-we-daaraan~af3b62f5/",
+          "title": "Zonnepanelen zijn nog steeds een slimme investering, zegt Delta-directeur",
+          "summary": "Nog een paar dagen en dan is het zover: per 1 januari stopt de salderingsregeling. Met persoonlijke mails en een speciale app helpt Delta Energie Zeeuwen met zonnepanelen zich voor te bereiden. „Het is geen leuke…",
+          "link": "https://www.pzc.nl/middelburg/zonnepanelen-zijn-nog-steeds-een-slimme-investering-zegt-delta-directeur~ab8b1b55/",
           "source": "PZC",
-          "published": "2026-12-29T17:01:00+00:00"
+          "published": "2026-12-30T07:00:00+00:00"
         },
         {
           "title": "Goedemorgen! Carbidschieten, kampioenschap Slabberjan en open dag sterrenwacht",
@@ -459,11 +466,11 @@
           "published": "2026-12-30T05:04:59+00:00"
         },
         {
-          "title": "Oliebollen, vuurwerk en daarna feesten: dit zijn de mogelijkheden met oud en nieuw in Zeeland",
-          "summary": "Waar vroeger duizenden jongeren naar grote nieuwjaarsfeesten in Zeeland trokken, is het aanbod nu anders. Evenementen als NYX in de Zeelandhallen en New Years Xperience in Terneuzen zijn al jaren verdwenen.",
-          "link": "https://www.pzc.nl/middelburg/oliebollen-vuurwerk-en-daarna-feesten-dit-zijn-de-mogelijkheden-met-oud-en-nieuw-in-zeeland~af8035c9/",
+          "title": "Hugo de Jonge werkt ‘70 tot 80 uur per week’ aan Zeeland, maar heeft daarbuiten ook genoeg op zijn bordje",
+          "summary": "Naast bomvolle werkweken vergadert hij ook nog voor een fietsbond, de Sociale Verzekeringsbank en binnenkort het CBR. Aan de hand van vijf vragen legt Hugo de Jonge uit waarom zijn nevenfuncties geen afleiding…",
+          "link": "https://www.pzc.nl/middelburg/hugo-de-jonge-werkt-70-tot-80-uur-per-week-aan-zeeland-maar-heeft-daarbuiten-ook-genoeg-op-zijn-bordje~a29241a7/",
           "source": "PZC",
-          "published": "2026-12-29T14:00:00+00:00"
+          "published": "2026-12-29T18:30:00+00:00"
         },
         {
           "title": "Winter Wonder Wandeling krijgt dankzij jonge organisatoren een tweede leven",
@@ -473,11 +480,11 @@
           "published": "2026-12-29T20:17:35+00:00"
         },
         {
-          "title": "Winkeliersvereniging vreest voor Oost-Souburg: ‘Als klanten moeten betalen, gaat ons dorp ter ziele’",
-          "summary": "Betaald parkeren in Oost-Souburg? De winkeliersvereniging snapt niet waarom dat nodig zou zijn. „Er is helemaal geen parkeerprobleem.”",
-          "link": "https://www.pzc.nl/vlissingen/winkeliersvereniging-vreest-voor-oost-souburg-als-klanten-moeten-betalen-gaat-ons-dorp-ter-ziele~ab76638c/",
+          "title": "Op het nippertje gered: ruim 4100 Walcherse uitkeringen alsnog betaald ondanks bankstoring",
+          "summary": "Ondanks de storing bij BNG Bank krijgen 4127 uitkeringsgerechtigden op Walcheren woensdag alsnog geld overgemaakt. Sociale dienst Orionis Walcheren vond dinsdag een uitweg via een andere bankrekening.",
+          "link": "https://www.pzc.nl/middelburg/op-het-nippertje-gered-ruim-4100-walcherse-uitkeringen-alsnog-betaald-ondanks-bankstoring~ad3e01d1/",
           "source": "PZC",
-          "published": "2026-12-29T12:00:50+00:00"
+          "published": "2026-12-29T17:55:00+00:00"
         },
         {
           "title": "Wie denkt slim te zijn om vuurwerk net over de grens af te steken, riskeert een boete",
@@ -485,13 +492,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19060389/wie-denkt-slim-te-zijn-om-vuurwerk-net-over-de-grens-af-te-steken-riskeert-een-boete",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T19:04:19+00:00"
-        },
-        {
-          "title": "Winterwijkmarkt in Middelburg laat bezoekers kennismaken met vrijwilligerswerk",
-          "summary": "Vijftien organisaties presenteren vrijwilligerswerk tijdens de Winterwijkmarkt in Het Getij in Middelburg. Donderdag 4 februari is de markt van 14.00 tot 16.30 uur aan de Oosterscheldestraat 18A.",
-          "link": "https://www.pzc.nl/middelburg/winterwijkmarkt-in-middelburg-laat-bezoekers-kennismaken-met-vrijwilligerswerk~aa3da4ea/",
-          "source": "PZC",
-          "published": "2026-12-29T11:33:36+00:00"
         },
         {
           "title": "Deze sieraden heeft de brandweer in het water van Tholen opgedoken",
@@ -625,13 +625,6 @@
           "link": "https://www.omroepzeeland.nl/zeeuwse-top-40/19045380/het-windorgel-fred-van-norden-bekboon-farid",
           "source": "Omroep Zeeland",
           "published": "2026-12-28T17:14:06+00:00"
-        },
-        {
-          "title": "Bianca ziet bakspullen uit haar winkel terug bij Heel Holland Bakt",
-          "summary": "Deelname van Heather Thomaes aan Heel Holland Bakt wakkert de baklust aan. Dat merkt een kookwinkel in Oostburg.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19068777/bianca-ziet-bakspullen-uit-haar-winkel-terug-bij-heel-holland-bakt",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-28T16:59:10+00:00"
         }
       ]
     },
@@ -692,16 +685,16 @@
       "name": "Space.com",
       "url": "https://www.space.com/feeds/all",
       "status": "ok (50 items)",
-      "kept": 2,
-      "filtered": 48
+      "kept": 1,
+      "filtered": 49
     },
     {
       "section": "starship",
       "name": "SpaceNews",
       "url": "https://spacenews.com/feed/",
-      "status": "ok (9 items)",
+      "status": "ok (8 items)",
       "kept": 0,
-      "filtered": 5
+      "filtered": 3
     },
     {
       "section": "starship",
