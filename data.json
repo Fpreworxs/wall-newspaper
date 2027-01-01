@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-01T20:08:32.455736+00:00",
-  "built_at_local": "2027-01-01T21:08:32.455736+01:00",
+  "built_at": "2027-01-01T21:07:20.627474+00:00",
+  "built_at_local": "2027-01-01T22:07:20.627474+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
@@ -95,13 +95,6 @@
           "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
           "source": "NASASpaceflight",
           "published": "2026-12-19T06:01:22+00:00"
-        },
-        {
-          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "summary": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX rolled Starship's stainless steel Super Heavy booster to Launch Complex 39A in the predawn hours Thursday, then lifted it onto a launching stand for checkouts.",
-          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "source": "Ars Technica",
-          "published": "2026-12-18T21:06:44+00:00"
         }
       ]
     },
@@ -752,7 +745,7 @@
       "name": "Ars Technica",
       "url": "https://arstechnica.com/space/feed/",
       "status": "ok (20 items)",
-      "kept": 5,
+      "kept": 4,
       "filtered": 5
     },
     {
