@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-01T12:12:36.704161+00:00",
-  "built_at_local": "2027-01-01T13:12:36.704161+01:00",
+  "built_at": "2027-01-01T13:08:30.864746+00:00",
+  "built_at_local": "2027-01-01T14:08:30.864746+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
@@ -158,9 +158,9 @@
           "published": "2027-01-01T09:00:00+00:00"
         },
         {
-          "title": "Gewonde bij schietincident in Vlissingen, verdachte aangehouden",
-          "summary": "De politie heeft direct een verdachte aangehouden.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19078500/gewonde-bij-schietincident-in-vlissingen-verdachte-aangehouden",
+          "title": "Vrouw gewond bij schietincident in Vlissingen, verdachte aangehouden",
+          "summary": "De politie heeft direct een verdachte man aangehouden.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19078500/vrouw-gewond-bij-schietincident-in-vlissingen-verdachte-aangehouden",
           "source": "Omroep Zeeland",
           "published": "2027-01-01T05:27:05+00:00"
         },
@@ -194,7 +194,7 @@
         },
         {
           "title": "Zwaar bewolkt met lichte sneeuwval in Middelburg in de middag",
-          "summary": "Een regenachtig dagje in Middelburg. De maxima liggen rond 6 graden.",
+          "summary": "Het is wisselvallig weer in Middelburg. De maximumtemperatuur ligt rond de 6 graden.",
           "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
           "source": "PZC",
           "published": "2027-01-01T00:04:00+00:00"
@@ -235,9 +235,9 @@
           "published": "2026-12-31T13:46:22+00:00"
         },
         {
-          "title": "Veel vuurwerk in Zeeland ondanks verbod, schietpartij in Vlissingen en ME ingezet in Arnemuiden en Goes",
+          "title": "Onrustige jaarwisseling in Zeeland: ME ingezet, tientallen branden en zes vuurwerkslachtoffers",
           "summary": "2026 zit erop en we luiden met z’n allen het nieuwe jaar in. Dit jaar is vuurwerk tijdens de jaarwisseling voor het eerst verboden.",
-          "link": "https://www.pzc.nl/middelburg/veel-vuurwerk-in-zeeland-ondanks-verbod-schietpartij-in-vlissingen-en-me-ingezet-in-arnemuiden-en-goes~a672b3ea/",
+          "link": "https://www.pzc.nl/middelburg/onrustige-jaarwisseling-in-zeeland-me-ingezet-tientallen-branden-en-zes-vuurwerkslachtoffers~a672b3ea/",
           "source": "PZC",
           "published": "2026-12-31T16:00:00+00:00"
         },
