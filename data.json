@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-01T05:09:37.737753+00:00",
-  "built_at_local": "2027-01-01T06:09:37.737753+01:00",
+  "built_at": "2027-01-01T06:15:36.195461+00:00",
+  "built_at_local": "2027-01-01T07:15:36.195461+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
@@ -67,25 +67,39 @@
       "title": "Middelburg",
       "items": [
         {
-          "title": "Veel vuurwerk en vooral kleine buitenbrandjes, zo verliep de jaarwisseling in Zeeland",
-          "summary": "De jaarwisseling in Zeeland 2026-2027: Deze jaarwisseling was de eerste met een algeheel vuurwerkverbod. Veel vuurwerk ondanks verbod; brandweer druk met kleine buitenbrandjes.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073979/veel-vuurwerk-en-vooral-kleine-buitenbrandjes-zo-verliep-de-jaarwisseling-in-zeeland",
+          "title": "Begin het nieuwe jaar goed met muziek van Johann Strauss",
+          "summary": "Op 1 januari zendt Omroep Zeeland een Nieuwjaarsconcert uit van Philzuid.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19036638/begin-het-nieuwe-jaar-goed-met-muziek-van-johann-strauss",
           "source": "Omroep Zeeland",
-          "published": "2027-01-01T02:57:00+00:00"
+          "published": "2027-01-01T05:54:45+00:00"
+        },
+        {
+          "title": "Blokrijden door de tunnel, wéér naar de stembus en Bryan Adams: dit staat Zeeland in 2027 te wachten",
+          "summary": "Dag 2026, welkom 2027. Niet alles laat zich voorspellen, maar het is wel het moment om vooruit te kijken.",
+          "link": "https://www.pzc.nl/terneuzen/blokrijden-door-de-tunnel-weer-naar-de-stembus-en-bryan-adams-dit-staat-zeeland-in-2027-te-wachten~a16e9d4f/",
+          "source": "PZC",
+          "published": "2027-01-01T05:15:28+00:00"
+        },
+        {
+          "title": "Gewonde bij schietincident in Vlissingen, verdachte aangehouden",
+          "summary": "De politie heeft direct een verdachte aangehouden.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19078500/gewonde-bij-schietincident-in-vlissingen-verdachte-aangehouden",
+          "source": "Omroep Zeeland",
+          "published": "2027-01-01T05:27:05+00:00"
         },
         {
           "title": "Mix van opklaringen en wolken in Middelburg in de nacht",
-          "summary": "Regen, regen en (natte) sneeuw in Middelburg. De maxima liggen rond 6 graden.",
+          "summary": "Bewolkt, regen en wat (natte) sneeuw in Middelburg. De maximumtemperatuur ligt rond de 6 graden.",
           "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
           "source": "PZC",
           "published": "2027-01-01T00:04:00+00:00"
         },
         {
-          "title": "Haal de zomer in huis tijdens Oud en Nieuw: heel de nacht Concert at SEA en Vestrock bij Omroep Zeeland",
-          "summary": "De hele nacht geniet je afwisselend van de beste registraties van twee Zeeuwse festivaltoppers: Concert at SEA en Vestrock.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19061916/haal-de-zomer-in-huis-tijdens-oud-en-nieuw-heel-de-nacht-concert-at-sea-en-vestrock-bij-omroep-zeeland",
+          "title": "Veel vuurwerk en vooral kleine buitenbrandjes, zo verliep de jaarwisseling in Zeeland",
+          "summary": "De jaarwisseling in Zeeland 2026-2027: Deze jaarwisseling was de eerste met een algeheel vuurwerkverbod. Veel vuurwerk ondanks verbod; brandweer druk met kleine buitenbrandjes.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073979/veel-vuurwerk-en-vooral-kleine-buitenbrandjes-zo-verliep-de-jaarwisseling-in-zeeland",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T16:03:32+00:00"
+          "published": "2027-01-01T02:57:00+00:00"
         },
         {
           "title": "Het jaar van onze fotografen",
@@ -95,11 +109,11 @@
           "published": "2026-12-31T17:00:30+00:00"
         },
         {
-          "title": "Je hond of kat bang voor vuurwerk? Dit moet je vooral wel en niet doen",
-          "summary": "Tips om je huisdier de jaarwisseling door te helpen.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19075146/je-hond-of-kat-bang-voor-vuurwerk-dit-moet-je-vooral-wel-en-niet-doen",
+          "title": "Haal de zomer in huis tijdens Oud en Nieuw: heel de nacht Concert at SEA en Vestrock bij Omroep Zeeland",
+          "summary": "De hele nacht geniet je afwisselend van de beste registraties van twee Zeeuwse festivaltoppers: Concert at SEA en Vestrock.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19061916/haal-de-zomer-in-huis-tijdens-oud-en-nieuw-heel-de-nacht-concert-at-sea-en-vestrock-bij-omroep-zeeland",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T15:19:12+00:00"
+          "published": "2026-12-31T16:03:32+00:00"
         },
         {
           "title": "Weekendtips: deze dingen doe je in Vlissingen (1-3 januari)",
@@ -109,11 +123,11 @@
           "published": "2026-12-31T16:30:08+00:00"
         },
         {
-          "title": "17-jarige jongen aangehouden voor schietincident op kerstavond",
-          "summary": "Daarbij raakte een 23-jarige man uit Vlissingen gewond.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19077282/17-jarige-jongen-aangehouden-voor-schietincident-op-kerstavond",
+          "title": "Je hond of kat bang voor vuurwerk? Dit moet je vooral wel en niet doen",
+          "summary": "Tips om je huisdier de jaarwisseling door te helpen.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19075146/je-hond-of-kat-bang-voor-vuurwerk-dit-moet-je-vooral-wel-en-niet-doen",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T15:01:12+00:00"
+          "published": "2026-12-31T15:19:12+00:00"
         },
         {
           "title": "Veel vuurwerk in Zeeland ondanks verbod, autobrand in Dreischor en caravan op het vuur in Krabbendijke",
@@ -123,11 +137,11 @@
           "published": "2026-12-31T16:00:00+00:00"
         },
         {
-          "title": "Twee doden door geweld dit jaar: in Goes en Vlissingen",
-          "summary": "Dodelijk geweld in Zeeland: in dit overzicht zie je alle zaken sinds 2011",
-          "link": "https://www.omroepzeeland.nl/nieuws/19046424/twee-doden-door-geweld-dit-jaar-in-goes-en-vlissingen",
+          "title": "17-jarige jongen aangehouden voor schietincident op kerstavond",
+          "summary": "Daarbij raakte een 23-jarige man uit Vlissingen gewond.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19077282/17-jarige-jongen-aangehouden-voor-schietincident-op-kerstavond",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T13:46:22+00:00"
+          "published": "2026-12-31T15:01:12+00:00"
         },
         {
           "title": "Geert-Jan Raateland beschikt over paarden met kwaliteit: ‘Iwan moet je stimuleren, Gladiator doet zijn naam eer aan’",
@@ -137,11 +151,11 @@
           "published": "2026-12-31T15:56:32+00:00"
         },
         {
-          "title": "Huibregtse volgt zichzelf op in Tankloop, Cornelisse voert compleet nieuw podium aan",
-          "summary": "Westkapellenaar wint in eigen huis, Simone Cornelisse klopt zussen Iris en Julia Geschiere.",
-          "link": "https://www.omroepzeeland.nl/sport/19076586/huibregtse-volgt-zichzelf-op-in-tankloop-cornelisse-voert-compleet-nieuw-podium-aan",
+          "title": "Twee doden door geweld dit jaar: in Goes en Vlissingen",
+          "summary": "Dodelijk geweld in Zeeland: in dit overzicht zie je alle zaken sinds 2011",
+          "link": "https://www.omroepzeeland.nl/nieuws/19046424/twee-doden-door-geweld-dit-jaar-in-goes-en-vlissingen",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T13:46:04+00:00"
+          "published": "2026-12-31T13:46:22+00:00"
         },
         {
           "title": "Jammer voor fatbike-bezitters: Harms Rijwielcentrale sluit",
@@ -151,11 +165,11 @@
           "published": "2026-12-31T15:30:24+00:00"
         },
         {
-          "title": "DELTA kampt met grote storing bij interactieve televisie, duizenden klanten ervaren problemen",
-          "summary": "DELTA zegt te begrijpen dat de storing erg vervelend is en dat er hard gewerkt wordt aan een oplossing.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19076367/delta-kampt-met-grote-storing-bij-interactieve-televisie-duizenden-klanten-ervaren-problemen",
+          "title": "Huibregtse volgt zichzelf op in Tankloop, Cornelisse voert compleet nieuw podium aan",
+          "summary": "Westkapellenaar wint in eigen huis, Simone Cornelisse klopt zussen Iris en Julia Geschiere.",
+          "link": "https://www.omroepzeeland.nl/sport/19076586/huibregtse-volgt-zichzelf-op-in-tankloop-cornelisse-voert-compleet-nieuw-podium-aan",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T12:30:09+00:00"
+          "published": "2026-12-31T13:46:04+00:00"
         },
         {
           "title": "17-jarige aangehouden na schietincident in Vlissingen",
@@ -165,11 +179,11 @@
           "published": "2026-12-31T15:13:23+00:00"
         },
         {
-          "title": "Gegevens van tientallen sollicitanten buitgemaakt bij datalek gemeente Veere",
-          "summary": "Hackers hebben de gegevens van zo'n tachtig sollicitanten buitgemaakt.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19076058/gegevens-van-tientallen-sollicitanten-buitgemaakt-bij-datalek-gemeente-veere",
+          "title": "DELTA kampt met grote storing bij interactieve televisie, duizenden klanten ervaren problemen",
+          "summary": "DELTA zegt te begrijpen dat de storing erg vervelend is en dat er hard gewerkt wordt aan een oplossing.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19076367/delta-kampt-met-grote-storing-bij-interactieve-televisie-duizenden-klanten-ervaren-problemen",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T12:01:42+00:00"
+          "published": "2026-12-31T12:30:09+00:00"
         },
         {
           "title": "Danny Huibregtse prolongeert zege in Tankloop, Simone Cornelisse pakt tweede overwinning in twee dagen",
@@ -179,11 +193,11 @@
           "published": "2026-12-31T14:57:16+00:00"
         },
         {
-          "title": "GOES-verdediger Alp Aslantas op stage bij betaald voetbalclub",
-          "summary": "De voetballer traint komende week mee met de beloften van de Limburgse eredivisionist.",
-          "link": "https://www.omroepzeeland.nl/sport/19076046/goes-verdediger-alp-aslantas-op-stage-bij-betaald-voetbalclub",
+          "title": "Gegevens van tientallen sollicitanten buitgemaakt bij datalek gemeente Veere",
+          "summary": "Hackers hebben de gegevens van zo'n tachtig sollicitanten buitgemaakt.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19076058/gegevens-van-tientallen-sollicitanten-buitgemaakt-bij-datalek-gemeente-veere",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T11:45:46+00:00"
+          "published": "2026-12-31T12:01:42+00:00"
         },
         {
           "title": "Leuntje zoekt namen bij oude Zeeuwse portretten: ‘Op Facebook dan maar, dacht ik’",
@@ -193,11 +207,11 @@
           "published": "2026-12-31T14:00:24+00:00"
         },
         {
-          "title": "Directeur Westerscheldetunnel over tunnelsluiting: 'We zijn op alle scenario's voorbereid'",
-          "summary": "Hulpdiensten kunnen volledig hun werk blijven doen tijdens reparatie scheur in westerscheldetunnel.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19001631/directeur-westerscheldetunnel-over-tunnelsluiting-we-zijn-op-alle-scenarios-voorbereid",
+          "title": "GOES-verdediger Alp Aslantas op stage bij betaald voetbalclub",
+          "summary": "De voetballer traint komende week mee met de beloften van de Limburgse eredivisionist.",
+          "link": "https://www.omroepzeeland.nl/sport/19076046/goes-verdediger-alp-aslantas-op-stage-bij-betaald-voetbalclub",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T10:38:45+00:00"
+          "published": "2026-12-31T11:45:46+00:00"
         },
         {
           "title": "Klok van stadhuis Middelburg blijft overdag stil tijdens restauratie",
@@ -207,11 +221,11 @@
           "published": "2026-12-31T12:20:59+00:00"
         },
         {
-          "title": "Willem van Hanegem in top drie lijst favoriete eredivisiespelers",
-          "summary": "Bressiaander moet alleen meerdere erkennen in Johan Cruijff en Marco van Basten.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19058823/willem-van-hanegem-in-top-drie-lijst-favoriete-eredivisiespelers",
+          "title": "Directeur Westerscheldetunnel over tunnelsluiting: 'We zijn op alle scenario's voorbereid'",
+          "summary": "Hulpdiensten kunnen volledig hun werk blijven doen tijdens reparatie scheur in westerscheldetunnel.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19001631/directeur-westerscheldetunnel-over-tunnelsluiting-we-zijn-op-alle-scenarios-voorbereid",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T10:12:56+00:00"
+          "published": "2026-12-31T10:38:45+00:00"
         },
         {
           "title": "Datalek treft gemeente Veere: gegevens van tachtig sollicitanten gestolen, mogelijk ook cv’s",
@@ -221,11 +235,11 @@
           "published": "2026-12-31T11:04:00+00:00"
         },
         {
-          "title": "Van slaapplek voor hippies tot poppodium: 55 jaar De Piek",
-          "summary": "Documentaire Het Zweet Druipt van de Muren laat zien hoe vrijwilligers De Piek in Vlissingen in leven houden.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033098/van-slaapplek-voor-hippies-tot-poppodium-55-jaar-de-piek",
+          "title": "Willem van Hanegem in top drie lijst favoriete eredivisiespelers",
+          "summary": "Bressiaander moet alleen meerdere erkennen in Johan Cruijff en Marco van Basten.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19058823/willem-van-hanegem-in-top-drie-lijst-favoriete-eredivisiespelers",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T09:52:06+00:00"
+          "published": "2026-12-31T10:12:56+00:00"
         },
         {
           "title": "Dit hield Zeeland in zijn greep: de tien best gelezen verhalen van 2026",
@@ -235,11 +249,11 @@
           "published": "2026-12-31T11:00:00+00:00"
         },
         {
-          "title": "Dit was 2026: een jaar met een zwart randje, sportief succes voor Van Hecke en bezoek van Zelensky",
-          "summary": "Een overzicht van het Zeeuwse nieuws per maand.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19033743/dit-was-2026-een-jaar-met-een-zwart-randje-sportief-succes-voor-van-hecke-en-bezoek-van-zelensky",
+          "title": "Van slaapplek voor hippies tot poppodium: 55 jaar De Piek",
+          "summary": "Documentaire Het Zweet Druipt van de Muren laat zien hoe vrijwilligers De Piek in Vlissingen in leven houden.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033098/van-slaapplek-voor-hippies-tot-poppodium-55-jaar-de-piek",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T08:55:44+00:00"
+          "published": "2026-12-31T09:52:06+00:00"
         },
         {
           "title": "Dit zijn de data van de schoolvakanties en vrije dagen in 2027 in Middelburg",
@@ -249,11 +263,11 @@
           "published": "2026-12-31T09:00:00+00:00"
         },
         {
-          "title": "Doe je mee aan de nieuwjaarsduik? Dan wil je dit bericht waarschijnlijk niet zien",
-          "summary": "Weersvoorspelling voor komende jaarwisseling: het gaat waaien en het wordt wat kouder.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19072593/doe-je-mee-aan-de-nieuwjaarsduik-dan-wil-je-dit-bericht-waarschijnlijk-niet-zien",
+          "title": "Dit was 2026: een jaar met een zwart randje, sportief succes voor Van Hecke en bezoek van Zelensky",
+          "summary": "Een overzicht van het Zeeuwse nieuws per maand.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19033743/dit-was-2026-een-jaar-met-een-zwart-randje-sportief-succes-voor-van-hecke-en-bezoek-van-zelensky",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T07:24:47+00:00"
+          "published": "2026-12-31T08:55:44+00:00"
         },
         {
           "title": "16 jaar dakloos, maar geen jaar was zo krankzinnig als 2026",
@@ -263,11 +277,11 @@
           "published": "2026-12-31T08:00:00+00:00"
         },
         {
-          "title": "Sint Philipsland kan weer naar de kroeg, dankzij een rondje van het dorp",
-          "summary": "Sint Philipsland heeft sinds vier jaar weer een café.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19040748/sint-philipsland-kan-weer-naar-de-kroeg-dankzij-een-rondje-van-het-dorp",
+          "title": "Doe je mee aan de nieuwjaarsduik? Dan wil je dit bericht waarschijnlijk niet zien",
+          "summary": "Weersvoorspelling voor komende jaarwisseling: het gaat waaien en het wordt wat kouder.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19072593/doe-je-mee-aan-de-nieuwjaarsduik-dan-wil-je-dit-bericht-waarschijnlijk-niet-zien",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T05:26:48+00:00"
+          "published": "2026-12-31T07:24:47+00:00"
         },
         {
           "title": "Deze Zeeuwse stad pakt landelijk warmterecord én is opnieuw de allerzonnigste plek",
@@ -277,11 +291,11 @@
           "published": "2026-12-31T07:00:32+00:00"
         },
         {
-          "title": "Goedemorgen! Carbidschieten, slabberjannen en nieuwe plek voor ambachtscentrum",
-          "summary": "Dit is het Zeeuwse nieuws van donderdag 31 december.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073388/goedemorgen-carbidschieten-slabberjannen-en-nieuwe-plek-voor-ambachtscentrum",
+          "title": "Sint Philipsland kan weer naar de kroeg, dankzij een rondje van het dorp",
+          "summary": "Sint Philipsland heeft sinds vier jaar weer een café.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19040748/sint-philipsland-kan-weer-naar-de-kroeg-dankzij-een-rondje-van-het-dorp",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T05:11:13+00:00"
+          "published": "2026-12-31T05:26:48+00:00"
         },
         {
           "title": "Dode dolfijn aangespoeld op strand Westkapelle",
@@ -291,11 +305,11 @@
           "published": "2026-12-30T18:52:00+00:00"
         },
         {
-          "title": "Tientallen deelnemers strijden om titel Koning(in) Slabberjannen 2026 in Oudelande: 'Mijn motto is om heel Nederland te laten Slabberjannen'",
-          "summary": "Het doel: een gezellige avond.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073796/tientallen-deelnemers-strijden-om-titel-koningin-slabberjannen-2026-in-oudelande-mijn-motto-is-om-heel-nederland-te-laten-slabberjannen",
+          "title": "Goedemorgen! Carbidschieten, slabberjannen en nieuwe plek voor ambachtscentrum",
+          "summary": "Dit is het Zeeuwse nieuws van donderdag 31 december.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073388/goedemorgen-carbidschieten-slabberjannen-en-nieuwe-plek-voor-ambachtscentrum",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T20:46:47+00:00"
+          "published": "2026-12-31T05:11:13+00:00"
         },
         {
           "title": "Werd hier soms het spektakelstuk van Heather uit Heel Holland Bakt verkocht?",
@@ -305,11 +319,11 @@
           "published": "2026-12-30T18:00:00+00:00"
         },
         {
-          "title": "Angela woont met plezier in Fokusappartement, maar toch is er leegstand: 'Ik gun dit geluk iedereen'",
-          "summary": "Zelfstandig blijven wonen, maar met zorg. Angela Maas vindt het ontzettend fijn, toch zijn niet alle appartementen gevuld",
-          "link": "https://www.omroepzeeland.nl/nieuws/19070625/angela-woont-met-plezier-in-fokusappartement-maar-toch-is-er-leegstand-ik-gun-dit-geluk-iedereen",
+          "title": "Tientallen deelnemers strijden om titel Koning(in) Slabberjannen 2026 in Oudelande: 'Mijn motto is om heel Nederland te laten Slabberjannen'",
+          "summary": "Het doel: een gezellige avond.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073796/tientallen-deelnemers-strijden-om-titel-koningin-slabberjannen-2026-in-oudelande-mijn-motto-is-om-heel-nederland-te-laten-slabberjannen",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T19:58:54+00:00"
+          "published": "2026-12-30T20:46:47+00:00"
         },
         {
           "title": "Vernielers schaatsbaan Oostkapelle op gemeentehuis voor ‘stevig gesprek’ met loco-burgemeester",
@@ -319,11 +333,11 @@
           "published": "2026-12-30T17:30:49+00:00"
         },
         {
-          "title": "Grote Geelstaart spreidt vleugels uit: 'Pukkelpop en Werchter zou wel heel erg mooi zijn'",
-          "summary": "Noise-punkband uit Kapelle maakt zich op voor Britse tour.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19072236/grote-geelstaart-spreidt-vleugels-uit-pukkelpop-en-werchter-zou-wel-heel-erg-mooi-zijn",
+          "title": "Angela woont met plezier in Fokusappartement, maar toch is er leegstand: 'Ik gun dit geluk iedereen'",
+          "summary": "Zelfstandig blijven wonen, maar met zorg. Angela Maas vindt het ontzettend fijn, toch zijn niet alle appartementen gevuld",
+          "link": "https://www.omroepzeeland.nl/nieuws/19070625/angela-woont-met-plezier-in-fokusappartement-maar-toch-is-er-leegstand-ik-gun-dit-geluk-iedereen",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T18:59:15+00:00"
+          "published": "2026-12-30T19:58:54+00:00"
         },
         {
           "title": "Hondenpensions in Zeeland zitten vol: ‘Baasjes hebben nog weinig vertrouwen in een jaarwisseling zonder knallen’",
@@ -333,11 +347,11 @@
           "published": "2026-12-30T17:00:29+00:00"
         },
         {
-          "title": "Van internationale top in Ritthem tot aardappel in Geersdijk: dit zijn de nieuwe kunstwerken van 2026",
-          "summary": "Deze openbare kunstwerken kwamen er in 2026 in Zeeland bij. Plus één die erbij kwam en weer verdween.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19071045/van-internationale-top-in-ritthem-tot-aardappel-in-geersdijk-dit-zijn-de-nieuwe-kunstwerken-van-2026",
+          "title": "Grote Geelstaart spreidt vleugels uit: 'Pukkelpop en Werchter zou wel heel erg mooi zijn'",
+          "summary": "Noise-punkband uit Kapelle maakt zich op voor Britse tour.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19072236/grote-geelstaart-spreidt-vleugels-uit-pukkelpop-en-werchter-zou-wel-heel-erg-mooi-zijn",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T18:00:36+00:00"
+          "published": "2026-12-30T18:59:15+00:00"
         },
         {
           "title": "Vlissingen laat meer herdenkingsmonumentjes toe, van bankjes tot bomen en bloembollen",
@@ -347,11 +361,11 @@
           "published": "2026-12-30T16:30:50+00:00"
         },
         {
-          "title": "Politie bereidt zich voor op onrustige oudjaarsnacht: 'We verwachten niet dat het muisstil wordt'",
-          "summary": "Politie draait drukste dienst van het jaar tijdens jaarwisseling.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19054857/politie-bereidt-zich-voor-op-onrustige-oudjaarsnacht-we-verwachten-niet-dat-het-muisstil-wordt",
+          "title": "Van internationale top in Ritthem tot aardappel in Geersdijk: dit zijn de nieuwe kunstwerken van 2026",
+          "summary": "Deze openbare kunstwerken kwamen er in 2026 in Zeeland bij. Plus één die erbij kwam en weer verdween.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19071045/van-internationale-top-in-ritthem-tot-aardappel-in-geersdijk-dit-zijn-de-nieuwe-kunstwerken-van-2026",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T17:31:57+00:00"
+          "published": "2026-12-30T18:00:36+00:00"
         },
         {
           "title": "Woningcorporaties slopen voor het tweede jaar op rij meer sociale huurwoningen in Middelburg dan ze er bouwen",
@@ -361,11 +375,11 @@
           "published": "2026-12-30T16:30:00+00:00"
         },
         {
-          "title": "Gewone dolfijn aangespoeld op het strand bij Westkapelle",
-          "summary": "De dolfijn spoelde vanmiddag dood aan op het strand.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19074174/gewone-dolfijn-aangespoeld-op-het-strand-bij-westkapelle",
+          "title": "Politie bereidt zich voor op onrustige oudjaarsnacht: 'We verwachten niet dat het muisstil wordt'",
+          "summary": "Politie draait drukste dienst van het jaar tijdens jaarwisseling.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19054857/politie-bereidt-zich-voor-op-onrustige-oudjaarsnacht-we-verwachten-niet-dat-het-muisstil-wordt",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T16:31:56+00:00"
+          "published": "2026-12-30T17:31:57+00:00"
         },
         {
           "title": "Verkoop suites OneVilla in Domburg nog niet rond, planning voor bouw voorlopig ongewijzigd",
@@ -375,11 +389,11 @@
           "published": "2026-12-30T15:16:27+00:00"
         },
         {
-          "title": "Een culturele plek laagdrempelig maken? 'Een keuken en een tuin, dat is het geheim'",
-          "summary": "Zo'n vijftien kunstenaars werken aan hun projecten in de culturele broedplaats die vorig jaar open ging.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19053543/een-culturele-plek-laagdrempelig-maken-een-keuken-en-een-tuin-dat-is-het-geheim",
+          "title": "Gewone dolfijn aangespoeld op het strand bij Westkapelle",
+          "summary": "De dolfijn spoelde vanmiddag dood aan op het strand.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19074174/gewone-dolfijn-aangespoeld-op-het-strand-bij-westkapelle",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T16:18:30+00:00"
+          "published": "2026-12-30T16:31:56+00:00"
         },
         {
           "title": "Iets leuks doen tijdens de koude dagen? Deze indoor uitjes vind je in Middelburg",
@@ -389,11 +403,11 @@
           "published": "2026-12-30T15:00:00+00:00"
         },
         {
-          "title": "Penningmeester verduistert ruim 30.000 euro, maar betaalt alles terug",
-          "summary": "46-jarige vrouw was penningmeester bij Koewacht en stichting Cowcity.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073184/penningmeester-verduistert-ruim-30000-euro-maar-betaalt-alles-terug",
+          "title": "Een culturele plek laagdrempelig maken? 'Een keuken en een tuin, dat is het geheim'",
+          "summary": "Zo'n vijftien kunstenaars werken aan hun projecten in de culturele broedplaats die vorig jaar open ging.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19053543/een-culturele-plek-laagdrempelig-maken-een-keuken-en-een-tuin-dat-is-het-geheim",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T15:38:29+00:00"
+          "published": "2026-12-30T16:18:30+00:00"
         },
         {
           "title": "Ook ver buiten Walcheren blijft de vriendengroep van Rudi (51) hecht verbonden door slabberjan",
@@ -403,11 +417,11 @@
           "published": "2026-12-30T14:30:34+00:00"
         },
         {
-          "title": "Asielopvang, kerncentrales en de bonnetjes van Martin Bos: dit was het politieke jaar in Zeeland",
-          "summary": "Politieke verslaggevers van Omroep Zeeland blikken terug op een bewogen politiek jaar in Zeeland.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073190/asielopvang-kerncentrales-en-de-bonnetjes-van-martin-bos-dit-was-het-politieke-jaar-in-zeeland",
+          "title": "Penningmeester verduistert ruim 30.000 euro, maar betaalt alles terug",
+          "summary": "46-jarige vrouw was penningmeester bij Koewacht en stichting Cowcity.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073184/penningmeester-verduistert-ruim-30000-euro-maar-betaalt-alles-terug",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T15:17:50+00:00"
+          "published": "2026-12-30T15:38:29+00:00"
         },
         {
           "title": "Cinema Middelburg vertoont voorproefje van IFFR met film Tender Loving Care",
@@ -417,11 +431,11 @@
           "published": "2026-12-30T13:59:02+00:00"
         },
         {
-          "title": "Meeste verkeersdoden in Zeeland sinds 2014, de helft was jonger dan dertig",
-          "summary": "Het afgelopen jaar kwamen 24 mensen om in het verkeer in Zeeland, het hoogste aantal doden in twaalf jaar.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19070172/meeste-verkeersdoden-in-zeeland-sinds-2014-de-helft-was-jonger-dan-dertig",
+          "title": "Asielopvang, kerncentrales en de bonnetjes van Martin Bos: dit was het politieke jaar in Zeeland",
+          "summary": "Politieke verslaggevers van Omroep Zeeland blikken terug op een bewogen politiek jaar in Zeeland.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073190/asielopvang-kerncentrales-en-de-bonnetjes-van-martin-bos-dit-was-het-politieke-jaar-in-zeeland",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T14:26:15+00:00"
+          "published": "2026-12-30T15:17:50+00:00"
         },
         {
           "title": "Bent u voorbereid op een bankstoring en heeft u cash geld in huis?",
@@ -431,11 +445,11 @@
           "published": "2026-12-30T10:55:05+00:00"
         },
         {
-          "title": "Raad van State zet streep door beroep actiegroep; uitbreiding Landal kan doorgaan",
-          "summary": "Beroep niet ontvankelijk verklaard.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073334/raad-van-state-zet-streep-door-beroep-actiegroep-uitbreiding-landal-kan-doorgaan",
+          "title": "Meeste verkeersdoden in Zeeland sinds 2014, de helft was jonger dan dertig",
+          "summary": "Het afgelopen jaar kwamen 24 mensen om in het verkeer in Zeeland, het hoogste aantal doden in twaalf jaar.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19070172/meeste-verkeersdoden-in-zeeland-sinds-2014-de-helft-was-jonger-dan-dertig",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T13:50:21+00:00"
+          "published": "2026-12-30T14:26:15+00:00"
         },
         {
           "title": "Afgelopen week 17 meldingen van de gemeente over onder meer bouw in Middelburg",
@@ -445,11 +459,11 @@
           "published": "2026-12-30T10:05:06+00:00"
         },
         {
-          "title": "Broedplaats Nesse in Terneuzen bloeit op, Vlissingen en Borsele moeten nog even wachten",
-          "summary": "Culturele broedplaats Nesse is inmiddels anderhalf jaar open. In Borsele en Vlissingen zijn de broedplaatsen nog in de voorbereidingsfase.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19058850/broedplaats-nesse-in-terneuzen-bloeit-op-vlissingen-en-borsele-moeten-nog-even-wachten",
+          "title": "Raad van State zet streep door beroep actiegroep; uitbreiding Landal kan doorgaan",
+          "summary": "Beroep niet ontvankelijk verklaard.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073334/raad-van-state-zet-streep-door-beroep-actiegroep-uitbreiding-landal-kan-doorgaan",
           "source": "Omroep Zeeland",
-          "published": "2026-12-30T13:38:20+00:00"
+          "published": "2026-12-30T13:50:21+00:00"
         },
         {
           "title": "Magisch! Bij deze kastelen op rijafstand van Middelburg kun je overnachten",
@@ -459,18 +473,18 @@
           "published": "2026-12-30T09:00:00+00:00"
         },
         {
+          "title": "Broedplaats Nesse in Terneuzen bloeit op, Vlissingen en Borsele moeten nog even wachten",
+          "summary": "Culturele broedplaats Nesse is inmiddels anderhalf jaar open. In Borsele en Vlissingen zijn de broedplaatsen nog in de voorbereidingsfase.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19058850/broedplaats-nesse-in-terneuzen-bloeit-op-vlissingen-en-borsele-moeten-nog-even-wachten",
+          "source": "Omroep Zeeland",
+          "published": "2026-12-30T13:38:20+00:00"
+        },
+        {
           "title": "Seksueel misbruik maakte einde aan Renalds voetbaldroom: 'Ik dacht dat ik de enige was'",
           "summary": "Oud-voetballer vertelt in videopodcastserie POV over zijn ervaringen met misbruik.",
           "link": "https://www.omroepzeeland.nl/nieuws/19034331/seksueel-misbruik-maakte-einde-aan-renalds-voetbaldroom-ik-dacht-dat-ik-de-enige-was",
           "source": "Omroep Zeeland",
           "published": "2026-12-30T11:58:44+00:00"
-        },
-        {
-          "title": "Broers Van Hecke springen elkaar tijdens het WK op de tribune in de armen: ‘Heel bijzonder dat we dat samen mee mochten maken’",
-          "summary": "Het jaar 2026 telde talloze hoogtepunten voor de Van Heckes: de start van hun Van Hecke Academy, Jan Paul werd vader van een tweeling, zijn transfer naar Tottenham Hotspur…",
-          "link": "https://www.pzc.nl/zeeuws-voetbal/broers-van-hecke-springen-elkaar-tijdens-het-wk-op-de-tribune-in-de-armen-heel-bijzonder-dat-we-dat-samen-mee-mochten-maken~ae1fc1f4/",
-          "source": "PZC",
-          "published": "2026-12-30T08:00:16+00:00"
         },
         {
           "title": "Jan Paul van Hecke over zijn bijzondere jaar: WK, toptransfer én een tweeling",
@@ -604,20 +618,6 @@
           "link": "https://www.omroepzeeland.nl/nieuws/19032972/van-cadeautje-tot-schandalig-zeeuwse-raadsleden-verdeeld-over-142-miljoen-euro-aan-opvanggeld",
           "source": "Omroep Zeeland",
           "published": "2026-12-29T11:32:24+00:00"
-        },
-        {
-          "title": "Theo wil heft in eigen hand nemen en reizigers van spoor 2 bij station Middelburg afzetten en ophalen",
-          "summary": "Buurtbuschauffeurs willen reizigers helpen bij omleiding station Middelburg.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19069773/theo-wil-heft-in-eigen-hand-nemen-en-reizigers-van-spoor-2-bij-station-middelburg-afzetten-en-ophalen",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T10:25:55+00:00"
-        },
-        {
-          "title": "Van 'Tung Tung Sahur' tot TikTokmoeder: deze Zeeuwen werden afgelopen jaar beroemd op social media",
-          "summary": "Deze video's waren het populairst op onze socials.",
-          "link": "https://www.omroepzeeland.nl/nieuws/19058754/van-tung-tung-sahur-tot-tiktokmoeder-deze-zeeuwen-werden-afgelopen-jaar-beroemd-op-social-media",
-          "source": "Omroep Zeeland",
-          "published": "2026-12-29T07:28:16+00:00"
         }
       ]
     },
