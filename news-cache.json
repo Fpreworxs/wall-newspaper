@@ -18,6 +18,15 @@
    "source": "Spaceflight Now",
    "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher"
   },
+  "url:https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/": {
+   "briefing": "In 2026, SpaceX completed 139 orbital flights, which included three orbital flights of its Starship-Super Heavy rockets. This total fell short of the 2025 record due to an intentional ramping down of Falcon 9 operations as the company pivots more toward Starship. SpaceX also stated that Starlink missions out of Florida will fly on Starship from now on. Meanwhile, Starlink 15-21 flew on Dec. 26 to close out the year's Falcon 9 launch schedule. A planned Falcon 9 launch for the U.S. Space Force on Dec. 29 was scrubbed due to poor weather.",
+   "created": "2027-01-01T11:58:38+00:00",
+   "headline": "SpaceX 2026 total includes three Starship-Super Heavy orbital flights",
+   "method": "gemini-article-rss-content",
+   "model": "gemini-3.5-flash-lite",
+   "source": "Spaceflight Now",
+   "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force"
+  },
   "url:https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/": {
    "briefing": "During Starship Flight 16 on December 21, 2026, SpaceX successfully launched and caught both Booster 23 and Ship 43 at Starbase Pad 2. Booster 23 completed a full boostback burn with all 33 engines and was caught by the tower's chopsticks despite a single landing engine out. Ship 43 deployed 24 Starlink V3 satellites, completed a 22-hour orbital trip, and was subsequently caught and rolled back to Mega Bay 2. Both vehicles are currently undergoing refurbishment in their bays for a planned second flight. SpaceX aims to achieve rapid reusability and plans further missions from Florida's LC-39A in early 2027 using Booster 24 and Ship 44.",
    "created": "2026-12-31T10:56:43+00:00",
@@ -71,6 +80,15 @@
    "model": "gemini-3.5-flash-lite",
    "source": "Omroep Zeeland",
    "title": "Zaalvoetbal als alternatief voor afsteken van vuurwerk: 'Normaal zou ik al wel vuurwerk afsteken, maar ik vind dit toch leuker'"
+  },
+  "url:https://www.omroepzeeland.nl/nieuws/19073979/veel-vuurwerk-en-vooral-kleine-buitenbrandjes-zo-verliep-de-jaarwisseling-in-zeeland": {
+   "briefing": "Tijdens de nieuwjaarsnacht is de brandweer in Middelburg uitgerukt naar de Kalverstraat voor een brand in een ondergrondse parkeergarage, waar een bakfiets en accu vlam hadden gevat. Het vuur in de garage is geblust en de ruimte is geventileerd. Eerder op oudejaarsavond moest de brandweer in Middelburg al twee kleine afvalbrandjes blussen op de Heerlijkheidsweg en de Westerscheldestraat. Ondanks het landelijke vuurwerkverbod was er in de provincie alsnog vuurwerk te horen. Later vandaag komt de driehoek van Zeeland met een eerste beeld van de jaarwisseling.",
+   "created": "2027-01-01T11:58:38+00:00",
+   "headline": "Bakfietsbrand en afvalbrandjes in Middelburg tijdens jaarwisseling",
+   "method": "gemini-article-rss-content",
+   "model": "gemini-3.5-flash-lite",
+   "source": "Omroep Zeeland",
+   "title": "Veel vuurwerk en vooral kleine buitenbrandjes, zo verliep de jaarwisseling in Zeeland"
   },
   "url:https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026": {
    "briefing": "SpaceX made crucial breakthroughs with its Starship megarocket in late 2026, advancing toward full reusability. Flight 14 in September saw Starship enter orbit for the first time, and Flight 15 featured the first-ever catch of the upper stage. Flight 16 launched from Texas on Dec. 21, successfully catching the Super Heavy booster and snagging the upper stage a day later for the first full recovery of an orbital rocket. Next steps for Starship include proving reflight, demonstrating reliability and in-orbit propellant transfer, and ramping up the launch cadence. SpaceX also fueled a Super Heavy booster at NASA's Kennedy Space Center as part of its infrastructure expansion.",
