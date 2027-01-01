@@ -545,7 +545,7 @@ def parse_detailed_feed(data, feed):
             excerpt = article_excerpt(it.get("_full", ""))
             description = it.get("summary", "")
             it["match_text"] = it["title"] + " " + description
-            it["_body_match"] = (it.get("_full") or "")[:6000]
+            it["_body_match"] = it.get("_full") or ""
             if excerpt and (len(excerpt) > len(description) or not description):
                 it["summary"] = excerpt
             it["video"] = False
@@ -649,7 +649,7 @@ def collect(section, cfg, now, offline, seen, report):
                 pattern = r"(?<!\w)(?:" + "|".join(re.escape(k) for k in keywords) + r")(?!\w)"
                 text = it.get("match_text", it["title"] + " " + it.get("summary", ""))
                 matched = bool(re.search(pattern, text, re.I))
-                if not matched and feed.get("match_body") and re.search(pattern, it.get("_body_match") or "", re.I):
+                if not matched and (section.get("id") == "starship" or feed.get("match_body")) and re.search(pattern, clean_text(it.get("_body_match") or ""), re.I):
                     matched = True
                 related = section.get("related_keywords", [])
                 if not matched and related:
@@ -667,7 +667,7 @@ def collect(section, cfg, now, offline, seen, report):
                 dropped += 1
                 continue
             it = dict(it)
-            it.pop("match_text", None)
+            it["_match"] = it.pop("match_text", it["title"] + " " + it.get("summary", ""))
             it["summary"] = detailed_summary(it["summary"]) if section.get("detailed") else summarize(it["summary"])
             it["source"] = name
             it["priority"] = bool(feed.get("priority"))
@@ -681,20 +681,22 @@ def collect(section, cfg, now, offline, seen, report):
         merged = [it for feed_items in per_feed for it in feed_items]
         epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
         merged.sort(key=lambda x: x["date"] or epoch, reverse=True)
-        favourite = next((it for it in merged if it.get("priority")), None)
-        if favourite is not None:
-            merged.remove(favourite)
-            merged.insert(0, favourite)
         chosen = []
+        is_starship = section.get("id") == "starship"
+        if is_starship:
+            # Filter out stubs and non-reports before deduplicating, so they cannot
+            # hide a usable report of the same story.
+            merged = prepare_starship(merged, now, allow_network=not offline)
+        limit = section.get("max_items", 12)
+        if is_starship:
+            limit = max(limit, 40)
         for it in merged:
             dup = next((old for old in chosen if duplicate_story(it, old)), None)
             if dup is not None:
-                if section.get("id") == "starship" and starship_detail_score(it) > starship_detail_score(dup) + 1:
-                    chosen[chosen.index(dup)] = it
                 continue
             chosen.append(it)
             seen.append(norm_title(it["title"]))
-            if len(chosen) >= section.get("max_items", 12):
+            if len(chosen) >= limit:
                 break
         return chosen
 
@@ -1023,72 +1025,207 @@ def render_news_item(it, now):
 
 
 LOCAL_SKIP = re.compile(
-    r"^(goedemorgen|dit was|video|podcast)\b|weersverwachting|het weer|weerbericht|\bweer (in|voor)\b|"
+    r"^(goedemorgen|dit was|video|podcast|weekendtips)\b|weersverwachting|weersvoorspelling|het weer|weerbericht|\bweer (in|voor)\b|"
     r"\b(bewolkt|zonnigste|weercijfers)\b|schoolvakanties|dit zijn de data|uitjes|overnachten",
     re.I)
 WALCHEREN = re.compile(r"\b(walcheren|walcherse|vlissingen|veere|westkapelle|domburg|oostkapelle|zoutelande|koudekerke|souburg|arnemuiden|nieuw- en sint joosland)\b", re.I)
+STARSHIP_TERMS = re.compile(r"(?<!\w)(?:starships?|super[ -]?heavy|starbase)(?!\w)", re.I)
+STARSHIP_SKIP = re.compile(
+    r"\b(how to watch|where to watch|ways to watch|watch live|watch the|live stream|livestream|opinion|op-ed|editorial|commentary|predictions?|column)\b|"
+    r"^(analysis|perspective)\s*[:—-]|\b(best .*photos|photos of|photo gallery|in photos|trailer)\b|^what has spacex become\b",
+    re.I)
+MIN_STARSHIP_CHARS = 800
 
 
-DETAIL_TITLE = re.compile(
-    r"\b(flight\s*\d+|flight test|double catch|catch|static fire|tanking|pad \d|booster\s*\d+|ship\s*\d+|starbase|roundup|report|testing|test campaign|vehicle)\b",
-    re.I)
-WEAK_TITLE = re.compile(
-    r"\b(opinion|prediction|predictions|how to watch|launch preview|victory for nasa|what has spacex become|best spaceflight photos|roadmap)\b|\?",
-    re.I)
+def item_text(it):
+    full = "\n".join(html_to_paragraphs(it.get("_full", "") or ""))
+    return full
+
+
+def item_length(it):
+    return max(len(item_text(it)), len(it.get("summary") or ""))
+
+
+def starship_tier(it, now):
+    d = it.get("date")
+    if not d:
+        return None
+    age = now - d
+    if age < -dt.timedelta(hours=1):
+        return None
+    if age <= dt.timedelta(hours=72):
+        return 0
+    if age <= dt.timedelta(days=7):
+        return 1
+    if age <= dt.timedelta(days=14):
+        return 2
+    return None
+
+
+def starship_relevant(it):
+    title = it.get("title") or ""
+    if STARSHIP_SKIP.search(title) or "/opinion/" in (it.get("link") or "").lower():
+        return False
+    head = it.get("_match") or (title + " " + (it.get("summary") or ""))
+    body = item_text(it)
+    # Lower-case plural "starships" usually means generic or fictional spacecraft.
+    def mentions(text):
+        return [m.group(0) for m in STARSHIP_TERMS.finditer(text) if m.group(0) != "starships"]
+    if mentions(head):
+        return True
+    found = mentions(body)
+    if len(found) >= 2:
+        return True
+    related = re.search(r"\b(booster|ship)\s*\d+\b", title, re.I)
+    return bool(found or (related and re.search(r"\bSpaceX\b", head + " " + body))) and bool(
+        found or len(mentions(title + " " + body)) >= 1)
+
+
+def starship_eligible(it, now, check_length=True):
+    if starship_tier(it, now) is None or it.get("video"):
+        return False
+    if not useful_summary(it["title"], it.get("summary", "")):
+        return False
+    if not starship_relevant(it):
+        return False
+    if check_length and item_length(it) < MIN_STARSHIP_CHARS:
+        return False
+    return True
 
 
 def starship_detail_score(it):
-    """Prefer detailed flight reports and vehicle-status articles over opinion or previews."""
-    title = it.get("title") or ""
-    full = "\n".join(html_to_paragraphs(it.get("_full", "") or ""))
-    length = len(full) if full else len(it.get("summary") or "")
-    score = min(length, 30000) / 1000.0
-    if DETAIL_TITLE.search(title):
-        score += 8
-    if WEAK_TITLE.search(title):
-        score -= 12
-    if re.search(r"launch preview", title, re.I):
-        score -= 10
-    if (it.get("source") or "") == "NASASpaceflight" and length >= 8000:
-        score += 4
-    if (it.get("source") or "") == "SpaceX" and length >= 2000:
-        score += 3
-    # Mild recency: newer detailed pieces edge out older ones of similar depth.
-    if it.get("date"):
-        age_days = max(0.0, (dt.datetime.now(dt.timezone.utc) - it["date"]).total_seconds() / 86400)
-        score -= min(age_days, 21) * 0.45
-    return score
+    """Tiebreaker only: prefer longer articles, then reports about flights and vehicles."""
+    return item_length(it)
+
+
+def starship_rank(it, now):
+    tier = starship_tier(it, now)
+    d = it.get("date") or dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+    return (-(tier if tier is not None else 99), d, starship_detail_score(it))
+
+
+def set_full_text(it, text):
+    it["_full"] = "".join("<p>" + html.escape(x.strip()) + "</p>" for x in re.split(r"\n+", text) if x.strip())
+
+
+def fetch_item_pages(items, workers=8):
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(it):
+        try:
+            page = fetch(it["link"], timeout=12).decode("utf-8", "replace")
+            return it, extract_page_text(page)
+        except Exception as e:
+            print(f"article page unavailable for {it.get('source', '')}: {type(e).__name__}")
+            return it, ""
+
+    results = []
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for it, text in pool.map(one, items):
+            if text and len(text) > len(item_text(it)):
+                set_full_text(it, text)
+                results.append(it)
+    return results
+
+
+def prepare_starship(merged, now, allow_network=True):
+    """Keep qualifying reports, newest first; fetch pages when a feed only has a short teaser."""
+    candidates = [it for it in merged if starship_eligible(it, now, check_length=False)]
+    candidates.sort(key=lambda it: starship_rank(it, now), reverse=True)
+    if allow_network:
+        long_enough = [it for it in candidates if item_length(it) >= MIN_STARSHIP_CHARS]
+        # Only short feed items that could outrank the two best full articles matter.
+        cutoff = long_enough[1]["date"] if len(long_enough) >= 2 else None
+        short = [it for it in candidates if item_length(it) < MIN_STARSHIP_CHARS
+                 and (it.get("link") or "").startswith("http")
+                 and (cutoff is None or it["date"] >= cutoff)]
+        fetch_item_pages(short[:6])
+    eligible = [it for it in candidates if item_length(it) >= MIN_STARSHIP_CHARS]
+    # Within the same time tier, use the more detailed report when two outlets
+    # cover the same story; otherwise keep the newest report.
+    chosen = []
+    for it in eligible:
+        dup_idx = next((n for n, old in enumerate(chosen) if duplicate_story(it, old)), None)
+        if dup_idx is None:
+            chosen.append(it)
+        else:
+            old = chosen[dup_idx]
+            if starship_tier(it, now) == starship_tier(old, now) and it.get("link") != old.get("link") \
+                    and starship_detail_score(it) > starship_detail_score(old) and not it.get("_same_url"):
+                # Keep the group's position, which is determined by its newest report.
+                replacement = dict(it)
+                replacement["_group_date"] = old.get("_group_date") or old["date"]
+                replacement["_same_url"] = False
+                chosen[dup_idx] = replacement
+    chosen.sort(key=lambda it: (
+        -starship_tier(it, now),
+        it.get("_group_date") or it["date"],
+        starship_detail_score(it)), reverse=True)
+    return chosen
+
+
+def final_starship_rank(it, now):
+    return (-starship_tier(it, now), it.get("_group_date") or it["date"], starship_detail_score(it))
 
 
 def pick_local(items, now_utc):
     epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
-    items = sorted(items, key=lambda i: i["date"] or epoch, reverse=True)
-    recent = [i for i in items if i.get("date") and now_utc - i["date"] <= dt.timedelta(days=7)
-              and not LOCAL_SKIP.search(i["title"])]
+    ordered = sorted(items, key=lambda i: i.get("date") or epoch, reverse=True)
+    recent = []
+    for i in ordered:
+        if not i.get("date") or now_utc - i["date"] > dt.timedelta(days=7):
+            continue
+        if i["date"] - now_utc > dt.timedelta(hours=1) or LOCAL_SKIP.search(i["title"]):
+            continue
+        if any((i.get("link") and i.get("link") == old.get("link")) or norm_title(i["title"]) == norm_title(old["title"])
+               for old in recent):
+            continue
+        recent.append(i)
+
     def text(i):
-        return i["title"] + " " + i.get("summary", "") + " " + "\n".join(html_to_paragraphs(i.get("_full", "") or ""))[:3000]
+        return i["title"] + " " + i.get("summary", "") + " " + item_text(i)
+
+    def marked(i, label):
+        c = dict(i)
+        c["kind"] = "local"
+        c["local_label"] = label
+        return c
+
     matches = [i for i in recent if re.search(r"\bmiddelburg", text(i), re.I)]
-    # PZC article pages sit behind a consent gate, so prefer Omroep Zeeland, whose articles are readable.
-    preferred = [i for i in matches if "omroepzeeland" in (i.get("link") or "")]
-    for i in preferred + matches:
-        c = dict(i); c["kind"] = "local"; c["local_label"] = "Middelburg"
-        return c
-    for i in recent:
-        if WALCHEREN.search(text(i)):
-            c = dict(i); c["kind"] = "local"; c["local_label"] = "Walcheren"
-            return c
+    for hours in (48, 7 * 24):
+        for i in matches:
+            if now_utc - i["date"] <= dt.timedelta(hours=hours):
+                return marked(i, "Middelburg")
     if recent:
-        c = dict(recent[0]); c["kind"] = "local"; c["local_label"] = "Zeeland"
-        return c
+        i = recent[0]
+        lead = i["title"] + " " + i.get("summary", "")
+        return marked(i, "Walcheren" if WALCHEREN.search(lead) else "Zeeland")
     return None
 
 
+def enrich_local(sections, now):
+    """Read newer Omroep Zeeland articles, whose RSS entries omit the full text, to find Middelburg mentions."""
+    items = sections.get("local", {}).get("items", [])
+    current = pick_local(items, now)
+    cutoff = current["date"] if current and current.get("local_label") == "Middelburg" else now - dt.timedelta(days=7)
+    pending = []
+    for i in sorted(items, key=lambda x: x.get("date") or now, reverse=True):
+        if not i.get("date") or i["date"] <= cutoff or now - i["date"] > dt.timedelta(days=7):
+            continue
+        if "omroepzeeland.nl" not in (i.get("link") or "") or LOCAL_SKIP.search(i["title"]):
+            continue
+        if not item_text(i):
+            pending.append(i)
+    if pending:
+        fetch_item_pages(pending[:40])
+
+
 def pick_news(sections, cfg=None, now_utc=None):
-    """Two items: top Starship briefing, then the local Middelburg story (or next Starship)."""
+    """Two items: newest qualifying Starship briefing, then the newest local Middelburg story (or next Starship)."""
     now_utc = now_utc or dt.datetime.now(dt.timezone.utc)
     epoch = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
-    starship = sorted(sections.get("starship", {}).get("items", []),
-                      key=lambda i: (starship_detail_score(i), i["date"] or epoch), reverse=True)
+    starship = [it for it in sections.get("starship", {}).get("items", []) if starship_eligible(it, now_utc)]
+    starship.sort(key=lambda i: final_starship_rank(i, now_utc), reverse=True)
     tech = sorted(sections.get("tech", {}).get("items", []),
                   key=lambda i: i["date"] or epoch, reverse=True)
     picked = []
@@ -1111,15 +1248,7 @@ def pick_news(sections, cfg=None, now_utc=None):
     if local:
         picked.append(local)
     else:
-        lead = next((it for it in picked if it.get("kind") == "starship"), None)
-        rest = starship
-        if lead is not None:
-            flights = set(re.findall(r"flight\s*(\d+)", " ".join([lead.get("title") or "", lead.get("summary") or "", lead.get("_full") or ""]), re.I))
-            if flights:
-                distinct = [it for it in starship if not (flights & set(re.findall(r"flight\s*(\d+)", " ".join([it.get("title") or "", it.get("summary") or "", it.get("_full") or ""]), re.I)))]
-                if distinct and max(starship_detail_score(it) for it in distinct) >= 6:
-                    rest = distinct
-        if not add(rest, "starship") and not add(starship, "starship"):
+        if not add(starship, "starship"):
             add(tech, "tech")
     return picked[:2]
 
@@ -1186,6 +1315,7 @@ Gebruik UITSLUITEND het bronmateriaal en schrijf een feitelijk bericht in het Ne
 Regels:
 - 4 tot 6 zinnen, samen ongeveer 500 tot 700 tekens.
 - Noem concrete details uit de bron: wie, wat, waar (bij voorkeur Middelburg of Walcheren), wanneer, aantallen, besluiten en wat er hierna gebeurt.
+- Als een regionaal artikel ook nieuws over Middelburg bevat, neem dan de belangrijkste details over Middelburg op.
 - Geen sensatie, geen mening, geen vragen, geen "in dit artikel".
 - Voeg geen feiten toe die niet in de bron staan.
 - Schrijf ook een scherpere kop (maximaal 90 tekens) die het nieuws weergeeft, zonder clickbait.
@@ -1199,7 +1329,7 @@ Gepubliceerd: {published}
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
 GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 BRIEFING_VERSION = 1
-MAX_GEMINI_CALLS_PER_RUN = 2
+MAX_GEMINI_CALLS_PER_RUN = 3
 RETRY_FAILED_AFTER = dt.timedelta(hours=12)
 CACHE_KEEP_DAYS = 60
 
@@ -1447,19 +1577,31 @@ def apply_briefings(news, cache_path, now_utc, allow_network=True):
         result = None
         err = ""
         tokens = None
-        try:
-            raw, usage = gemini_generate(parts, key)
-            result = parse_briefing(raw)
-            if result is None:
-                err = "unusable response"
-            tokens = usage.get("totalTokenCount")
-        except urllib.error.HTTPError as e:
-            body = e.read().decode("utf-8", "replace")[:400]
-            err = f"HTTP {e.code}"
-            if e.code in (429, 403):
-                stop = True
-        except Exception as e:
-            err = type(e).__name__
+        for attempt in range(2):
+            retryable = False
+            try:
+                raw, usage = gemini_generate(parts, key)
+                result = parse_briefing(raw)
+                if result is None:
+                    err = "unusable response"
+                    retryable = True
+                tokens = usage.get("totalTokenCount")
+            except urllib.error.HTTPError as e:
+                body = e.read().decode("utf-8", "replace")[:400]
+                err = f"HTTP {e.code}"
+                if e.code in (429, 403):
+                    stop = True
+                retryable = e.code >= 500
+            except Exception as e:
+                err = type(e).__name__
+                retryable = True
+            # Reserve calls for the other displayed items before using a spare retry.
+            pending = sum(1 for other in news[news.index(it) + 1:]
+                          if not (items.get(item_key(other)) or {}).get("briefing"))
+            if result or not retryable or attempt == 1 or calls + pending >= MAX_GEMINI_CALLS_PER_RUN:
+                break
+            print(f"briefing: retrying {k} after {err}")
+            calls += 1
         if result:
             items[k] = {
                 "headline": result["headline"],
@@ -1529,7 +1671,13 @@ def main():
         sys.exit(1)
 
     index_path = os.path.join(args.out, "index.html")
+    if not args.offline:
+        enrich_local(sections, now_utc)
     news = pick_news(sections, cfg, now_utc)
+    for n, it in enumerate(news, 1):
+        published = it["date"].astimezone(tz).isoformat() if it.get("date") else "unknown"
+        label = f" / {it['local_label']}" if it.get("local_label") else ""
+        print(f"chosen {n}: {it['kind']} | {it['source']}{label} | published {published} | {it['title']} | {it.get('link', '')}")
     cache_path = os.path.join(args.out, "news-cache.json")
     repo_cache = os.path.join(os.path.dirname(os.path.abspath(__file__)), "news-cache.json")
     os.makedirs(args.out, exist_ok=True)
@@ -1537,6 +1685,8 @@ def main():
         import shutil
         shutil.copy(repo_cache, cache_path)
     apply_briefings(news, cache_path, now_utc, allow_network=not args.offline or bool(os.environ.get("BRIEFINGS_ONLINE")))
+    for n, it in enumerate(news, 1):
+        print(f"published item {n}: {it['source']} | {it['title']} | briefing={it.get('briefing', 'description')}")
     blob, agenda_status = agenda.make_blob(now_local, index_path)
     print(agenda_status)
 
