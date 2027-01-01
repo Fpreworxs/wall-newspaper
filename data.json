@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-31T21:08:10.575645+00:00",
-  "built_at_local": "2026-12-31T22:08:10.575645+01:00",
+  "built_at": "2027-01-01T05:09:37.737753+00:00",
+  "built_at_local": "2027-01-01T06:09:37.737753+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
@@ -13,6 +13,13 @@
           "published": "2026-12-29T13:00:00+00:00"
         },
         {
+          "title": "Humanity now has its first Fully Recoverable Rocket",
+          "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class rocket. After launching on Dec. 21, Booster 23 and Ship 43 are back in their respective bays undergoing refurbishment for another flight. Starship Flight 16 / Starlink Group 31-3 lifted off from Pad 2 at Starbase on Dec. 21 at 3:13:56 p.m.",
+          "link": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+          "source": "NASASpaceflight",
+          "published": "2026-12-23T22:36:15+00:00"
+        },
+        {
           "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
           "summary": "SpaceX took another key step this week toward full and rapid reusability with the safe return of both the first and second stages of its massive Starship rocket. Now nearly a quarter of a century old, SpaceX has spent every year bending its every effort toward this goal. And what an effort it has been. Seeking to build not just the most powerful rocket in the world but to optimize it to launch, land, and launch again in short order is akin to taking the steepest path up the tallest mountain.",
           "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
@@ -20,11 +27,18 @@
           "published": "2026-12-23T15:34:47+00:00"
         },
         {
-          "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-          "summary": "What goes up must come down, and on Starship’s 16th test flight, for the first time, all of the rocket came back to the very pad it launched skyward from just a day earlier. SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth’s surface, marking the first time the company has recovered both parts of the massive rocket…",
-          "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-          "source": "Spaceflight Now",
-          "published": "2026-12-22T23:26:38+00:00"
+          "title": "Starship Flight 16 conducts first double catch mission",
+          "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23 and Ship 43 back at Starbase Pad 2 to mark the first time an entire orbital-class launch vehicle has been recovered at its launch site. Following Monday’s liftoff at 3:14 p.m. CST (21:14 UTC), Booster 23’s Pad 2 catch, and the deployment of all 24 Starlink V3 satellites, Ship 43 completed a ~21-hour orbital coast before returning to Pad 2’s chopsticks on Tuesday, Dec. 22, at 1:46 p.m. CST (19:46 UTC).",
+          "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+          "source": "NASASpaceflight",
+          "published": "2026-12-20T04:17:49+00:00"
+        },
+        {
+          "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+          "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in North America, Oceania, and Asia. Rocket Lab is flying from New Zealand, SpaceX is flying from California and Texas, and Chinese providers are launching from three sites in China. Russia is also scheduled to launch a Soyuz from the far-western Plesetsk Cosmodrome.",
+          "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+          "source": "NASASpaceflight",
+          "published": "2026-12-22T22:59:33+00:00"
         },
         {
           "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
@@ -32,6 +46,13 @@
           "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
           "source": "Ars Technica",
           "published": "2026-12-22T03:49:39+00:00"
+        },
+        {
+          "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+          "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship Flight 16 now fully stacked on Pad 2 at Starbase following the rollout and stacking of Ship 43, while Booster 24 has completed its first tanking test at Launch Complex 39A (LC-39A) in Florida. Booster 23 was lifted onto the Pad 2 launch mount overnight into Friday, and Ship 43 rolled out and was stacked atop the booster early Saturday morning.",
+          "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+          "source": "NASASpaceflight",
+          "published": "2026-12-19T06:01:22+00:00"
         },
         {
           "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
@@ -46,18 +67,18 @@
       "title": "Middelburg",
       "items": [
         {
-          "title": "Jaarwisseling verloopt grotendeels droog • Nog even het laatste rondje met de hond",
-          "summary": "De jaarwisseling in Zeeland 2026-2027: Hier houden we je op de hoogte van oudjaarsdag en de jaarwisseling. Het is voor het eerst verboden om vuurwerk af te steken…",
-          "link": "https://www.omroepzeeland.nl/nieuws/19073979/jaarwisseling-verloopt-grotendeels-droog-nog-even-het-laatste-rondje-met-de-hond",
+          "title": "Veel vuurwerk en vooral kleine buitenbrandjes, zo verliep de jaarwisseling in Zeeland",
+          "summary": "De jaarwisseling in Zeeland 2026-2027: Deze jaarwisseling was de eerste met een algeheel vuurwerkverbod. Veel vuurwerk ondanks verbod; brandweer druk met kleine buitenbrandjes.",
+          "link": "https://www.omroepzeeland.nl/nieuws/19073979/veel-vuurwerk-en-vooral-kleine-buitenbrandjes-zo-verliep-de-jaarwisseling-in-zeeland",
           "source": "Omroep Zeeland",
-          "published": "2026-12-31T21:00:00+00:00"
+          "published": "2027-01-01T02:57:00+00:00"
         },
         {
-          "title": "Het jaar van onze fotografen",
-          "summary": "Heel 2026 hebben de fotografen van de PZC hun lenzen gericht op het nieuws. Groot, klein, alledaags of heel indrukwekkend.",
-          "link": "https://www.pzc.nl/middelburg/het-jaar-van-onze-fotografen~aa600ccd/",
+          "title": "Mix van opklaringen en wolken in Middelburg in de nacht",
+          "summary": "Regen, regen en (natte) sneeuw in Middelburg. De maxima liggen rond 6 graden.",
+          "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
           "source": "PZC",
-          "published": "2026-12-31T17:00:30+00:00"
+          "published": "2027-01-01T00:04:00+00:00"
         },
         {
           "title": "Haal de zomer in huis tijdens Oud en Nieuw: heel de nacht Concert at SEA en Vestrock bij Omroep Zeeland",
@@ -67,11 +88,11 @@
           "published": "2026-12-31T16:03:32+00:00"
         },
         {
-          "title": "Weekendtips: deze dingen doe je in Vlissingen (1-3 januari)",
-          "summary": "Schaats of duik jij het nieuwe jaar in? In Vlissingen kan het dit weekend allebei.",
-          "link": "https://www.pzc.nl/vlissingen/weekendtips-deze-dingen-doe-je-in-vlissingen-1-3-januari~a7b7fef6/",
+          "title": "Het jaar van onze fotografen",
+          "summary": "Heel 2026 hebben de fotografen van de PZC hun lenzen gericht op het nieuws. Groot, klein, alledaags of heel indrukwekkend.",
+          "link": "https://www.pzc.nl/middelburg/het-jaar-van-onze-fotografen~aa600ccd/",
           "source": "PZC",
-          "published": "2026-12-31T16:30:08+00:00"
+          "published": "2026-12-31T17:00:30+00:00"
         },
         {
           "title": "Je hond of kat bang voor vuurwerk? Dit moet je vooral wel en niet doen",
@@ -81,11 +102,11 @@
           "published": "2026-12-31T15:19:12+00:00"
         },
         {
-          "title": "Handhavers nemen vuurwerk in beslag, brandjes in Arnemuiden en carbidschieten in Tholen",
-          "summary": "2026 zit er (bijna) op en we luiden met z’n allen het nieuwe jaar in. Dit jaar is vuurwerk tijdens de jaarwisseling voor het eerst verboden.",
-          "link": "https://www.pzc.nl/middelburg/handhavers-nemen-vuurwerk-in-beslag-brandjes-in-arnemuiden-en-carbidschieten-in-tholen~a672b3ea/",
+          "title": "Weekendtips: deze dingen doe je in Vlissingen (1-3 januari)",
+          "summary": "Schaats of duik jij het nieuwe jaar in? In Vlissingen kan het dit weekend allebei.",
+          "link": "https://www.pzc.nl/vlissingen/weekendtips-deze-dingen-doe-je-in-vlissingen-1-3-januari~a7b7fef6/",
           "source": "PZC",
-          "published": "2026-12-31T16:00:00+00:00"
+          "published": "2026-12-31T16:30:08+00:00"
         },
         {
           "title": "17-jarige jongen aangehouden voor schietincident op kerstavond",
@@ -95,11 +116,11 @@
           "published": "2026-12-31T15:01:12+00:00"
         },
         {
-          "title": "Geert-Jan Raateland beschikt over paarden met kwaliteit: ‘Iwan moet je stimuleren, Gladiator doet zijn naam eer aan’",
-          "summary": "Dressuurruiter Geert-Jan Raateland was tijdens het driedaagse Oudejaarsconcours in Nieuwland goed op dreef in de selectiewedstrijd kadervorming en uitzending.",
-          "link": "https://www.pzc.nl/sport-in-zeeland/geert-jan-raateland-beschikt-over-paarden-met-kwaliteit-iwan-moet-je-stimuleren-gladiator-doet-zijn-naam-eer-aan~ac022efa/",
+          "title": "Veel vuurwerk in Zeeland ondanks verbod, autobrand in Dreischor en caravan op het vuur in Krabbendijke",
+          "summary": "2026 zit erop en we luiden met z’n allen het nieuwe jaar in. Dit jaar is vuurwerk tijdens de jaarwisseling voor het eerst verboden.",
+          "link": "https://www.pzc.nl/middelburg/veel-vuurwerk-in-zeeland-ondanks-verbod-autobrand-in-dreischor-en-caravan-op-het-vuur-in-krabbendijke~a672b3ea/",
           "source": "PZC",
-          "published": "2026-12-31T15:56:32+00:00"
+          "published": "2026-12-31T16:00:00+00:00"
         },
         {
           "title": "Twee doden door geweld dit jaar: in Goes en Vlissingen",
@@ -109,11 +130,11 @@
           "published": "2026-12-31T13:46:22+00:00"
         },
         {
-          "title": "Jammer voor fatbike-bezitters: Harms Rijwielcentrale sluit",
-          "summary": "Sinds zijn pensioen zegt hij het elk jaar tegen zijn klanten, maar nu is het toch echt waar: Harm van Limbergen stopt met zijn Rijwielcentrale.",
-          "link": "https://www.pzc.nl/vlissingen/jammer-voor-fatbike-bezitters-harms-rijwielcentrale-sluit~a095e9c1/",
+          "title": "Geert-Jan Raateland beschikt over paarden met kwaliteit: ‘Iwan moet je stimuleren, Gladiator doet zijn naam eer aan’",
+          "summary": "Dressuurruiter Geert-Jan Raateland was tijdens het driedaagse Oudejaarsconcours in Nieuwland goed op dreef in de selectiewedstrijd kadervorming en uitzending.",
+          "link": "https://www.pzc.nl/sport-in-zeeland/geert-jan-raateland-beschikt-over-paarden-met-kwaliteit-iwan-moet-je-stimuleren-gladiator-doet-zijn-naam-eer-aan~ac022efa/",
           "source": "PZC",
-          "published": "2026-12-31T15:30:24+00:00"
+          "published": "2026-12-31T15:56:32+00:00"
         },
         {
           "title": "Huibregtse volgt zichzelf op in Tankloop, Cornelisse voert compleet nieuw podium aan",
@@ -123,11 +144,11 @@
           "published": "2026-12-31T13:46:04+00:00"
         },
         {
-          "title": "17-jarige aangehouden na schietincident in Vlissingen",
-          "summary": "De politie heeft een 17-jarige jongen uit Vlissingen aangehouden op verdenking van betrokkenheid bij een schietincident op kerstavond. Het onderzoek loopt nog.",
-          "link": "https://www.pzc.nl/vlissingen/17-jarige-aangehouden-na-schietincident-in-vlissingen~ad4048b1/",
+          "title": "Jammer voor fatbike-bezitters: Harms Rijwielcentrale sluit",
+          "summary": "Sinds zijn pensioen zegt hij het elk jaar tegen zijn klanten, maar nu is het toch echt waar: Harm van Limbergen stopt met zijn Rijwielcentrale.",
+          "link": "https://www.pzc.nl/vlissingen/jammer-voor-fatbike-bezitters-harms-rijwielcentrale-sluit~a095e9c1/",
           "source": "PZC",
-          "published": "2026-12-31T15:13:23+00:00"
+          "published": "2026-12-31T15:30:24+00:00"
         },
         {
           "title": "DELTA kampt met grote storing bij interactieve televisie, duizenden klanten ervaren problemen",
@@ -137,11 +158,11 @@
           "published": "2026-12-31T12:30:09+00:00"
         },
         {
-          "title": "Danny Huibregtse prolongeert zege in Tankloop, Simone Cornelisse pakt tweede overwinning in twee dagen",
-          "summary": "Danny Huibregtse won vorig jaar de Tankloop en deed dat donderdag opnieuw. Simone Cornelisse had na winst in de Snertloop in Arnemuiden twee dagen geleden nog voldoende energie over om in Westkapelle de Tankloop…",
-          "link": "https://www.pzc.nl/sport-in-zeeland/danny-huibregtse-prolongeert-zege-in-tankloop-simone-cornelisse-pakt-tweede-overwinning-in-twee-dagen~a70dfaaa/",
+          "title": "17-jarige aangehouden na schietincident in Vlissingen",
+          "summary": "De politie heeft een 17-jarige jongen uit Vlissingen aangehouden op verdenking van betrokkenheid bij een schietincident op kerstavond. Het onderzoek loopt nog.",
+          "link": "https://www.pzc.nl/vlissingen/17-jarige-aangehouden-na-schietincident-in-vlissingen~ad4048b1/",
           "source": "PZC",
-          "published": "2026-12-31T14:57:16+00:00"
+          "published": "2026-12-31T15:13:23+00:00"
         },
         {
           "title": "Gegevens van tientallen sollicitanten buitgemaakt bij datalek gemeente Veere",
@@ -151,11 +172,11 @@
           "published": "2026-12-31T12:01:42+00:00"
         },
         {
-          "title": "Leuntje zoekt namen bij oude Zeeuwse portretten: ‘Op Facebook dan maar, dacht ik’",
-          "summary": "Het roodfluwelen album had zomaar in de vuilcontainer kunnen belanden, maar Leuntje Aarnoutse redde het op het nippertje. De ruim tachtig portretten van onbekende Zeeuwen zijn prachtig…",
-          "link": "https://www.pzc.nl/veere/leuntje-zoekt-namen-bij-oude-zeeuwse-portretten-op-facebook-dan-maar-dacht-ik~a73246e7d/",
+          "title": "Danny Huibregtse prolongeert zege in Tankloop, Simone Cornelisse pakt tweede overwinning in twee dagen",
+          "summary": "Danny Huibregtse won vorig jaar de Tankloop en deed dat donderdag opnieuw. Simone Cornelisse had na winst in de Snertloop in Arnemuiden twee dagen geleden nog voldoende energie over om in Westkapelle de Tankloop…",
+          "link": "https://www.pzc.nl/sport-in-zeeland/danny-huibregtse-prolongeert-zege-in-tankloop-simone-cornelisse-pakt-tweede-overwinning-in-twee-dagen~a70dfaaa/",
           "source": "PZC",
-          "published": "2026-12-31T14:00:24+00:00"
+          "published": "2026-12-31T14:57:16+00:00"
         },
         {
           "title": "GOES-verdediger Alp Aslantas op stage bij betaald voetbalclub",
@@ -165,11 +186,11 @@
           "published": "2026-12-31T11:45:46+00:00"
         },
         {
-          "title": "Klok van stadhuis Middelburg blijft overdag stil tijdens restauratie",
-          "summary": "De klok van het stadhuis in Middelburg is vanaf 5 januari overdag niet meer te horen. Om 7.00 uur klinkt de laatste klokslag en vanaf 18.00 uur slaat de klok weer.",
-          "link": "https://www.pzc.nl/middelburg/klok-van-stadhuis-middelburg-blijft-overdag-stil-tijdens-restauratie~a8b1de1b/",
+          "title": "Leuntje zoekt namen bij oude Zeeuwse portretten: ‘Op Facebook dan maar, dacht ik’",
+          "summary": "Het roodfluwelen album had zomaar in de vuilcontainer kunnen belanden, maar Leuntje Aarnoutse redde het op het nippertje. De ruim tachtig portretten van onbekende Zeeuwen zijn prachtig…",
+          "link": "https://www.pzc.nl/veere/leuntje-zoekt-namen-bij-oude-zeeuwse-portretten-op-facebook-dan-maar-dacht-ik~a73246e7d/",
           "source": "PZC",
-          "published": "2026-12-31T12:20:59+00:00"
+          "published": "2026-12-31T14:00:24+00:00"
         },
         {
           "title": "Directeur Westerscheldetunnel over tunnelsluiting: 'We zijn op alle scenario's voorbereid'",
@@ -179,11 +200,11 @@
           "published": "2026-12-31T10:38:45+00:00"
         },
         {
-          "title": "Datalek treft gemeente Veere: gegevens van tachtig sollicitanten gestolen, mogelijk ook cv’s",
-          "summary": "Bij een datalek zijn de gegevens gestolen van tachtig mensen die gesolliciteerd hebben bij de gemeente Veere. Het gaat om persoons- en contactgegevens, maar ook om inhoudelijke gegevens over de sollicitatie.",
-          "link": "https://www.pzc.nl/veere/datalek-treft-gemeente-veere-gegevens-van-tachtig-sollicitanten-gestolen-mogelijk-ook-cvs~a4485518/",
+          "title": "Klok van stadhuis Middelburg blijft overdag stil tijdens restauratie",
+          "summary": "De klok van het stadhuis in Middelburg is vanaf 5 januari overdag niet meer te horen. Om 7.00 uur klinkt de laatste klokslag en vanaf 18.00 uur slaat de klok weer.",
+          "link": "https://www.pzc.nl/middelburg/klok-van-stadhuis-middelburg-blijft-overdag-stil-tijdens-restauratie~a8b1de1b/",
           "source": "PZC",
-          "published": "2026-12-31T11:04:00+00:00"
+          "published": "2026-12-31T12:20:59+00:00"
         },
         {
           "title": "Willem van Hanegem in top drie lijst favoriete eredivisiespelers",
@@ -193,11 +214,11 @@
           "published": "2026-12-31T10:12:56+00:00"
         },
         {
-          "title": "Dit hield Zeeland in zijn greep: de tien best gelezen verhalen van 2026",
-          "summary": "Welk nieuws werd in 2026 massaal gelezen en welke verhalen hielden Zeeland bezig? Van het indrukwekkende verkeersdrama bij Vogelwaarde tot een nachtelijke stunt in Domburg…",
-          "link": "https://www.pzc.nl/middelburg/dit-hield-zeeland-in-zijn-greep-de-tien-best-gelezen-verhalen-van-2026~a96de2e4/",
+          "title": "Datalek treft gemeente Veere: gegevens van tachtig sollicitanten gestolen, mogelijk ook cv’s",
+          "summary": "Bij een datalek zijn de gegevens gestolen van tachtig mensen die gesolliciteerd hebben bij de gemeente Veere. Het gaat om persoons- en contactgegevens, maar ook om inhoudelijke gegevens over de sollicitatie.",
+          "link": "https://www.pzc.nl/veere/datalek-treft-gemeente-veere-gegevens-van-tachtig-sollicitanten-gestolen-mogelijk-ook-cvs~a4485518/",
           "source": "PZC",
-          "published": "2026-12-31T11:00:00+00:00"
+          "published": "2026-12-31T11:04:00+00:00"
         },
         {
           "title": "Van slaapplek voor hippies tot poppodium: 55 jaar De Piek",
@@ -207,11 +228,11 @@
           "published": "2026-12-31T09:52:06+00:00"
         },
         {
-          "title": "Dit zijn de data van de schoolvakanties en vrije dagen in 2027 in Middelburg",
-          "summary": "Een nieuw jaar betekent nieuwe plannen, vakanties en vrije dagen! Benieuwd wanneer de schoolvakanties en feestdagen in 2027 vallen?",
-          "link": "https://www.pzc.nl/middelburg/vakantiedata-2027-middelburg~a4291112/",
+          "title": "Dit hield Zeeland in zijn greep: de tien best gelezen verhalen van 2026",
+          "summary": "Welk nieuws werd in 2026 massaal gelezen en welke verhalen hielden Zeeland bezig? Van het indrukwekkende verkeersdrama bij Vogelwaarde tot een nachtelijke stunt in Domburg…",
+          "link": "https://www.pzc.nl/middelburg/dit-hield-zeeland-in-zijn-greep-de-tien-best-gelezen-verhalen-van-2026~a96de2e4/",
           "source": "PZC",
-          "published": "2026-12-31T09:00:00+00:00"
+          "published": "2026-12-31T11:00:00+00:00"
         },
         {
           "title": "Dit was 2026: een jaar met een zwart randje, sportief succes voor Van Hecke en bezoek van Zelensky",
@@ -221,11 +242,11 @@
           "published": "2026-12-31T08:55:44+00:00"
         },
         {
-          "title": "16 jaar dakloos, maar geen jaar was zo krankzinnig als 2026",
-          "summary": "Van zijn hele leven is Dominique Schrooten al zestien jaar dakloos. Maar geen jaar was zo krankzinnig als het laatste.",
-          "link": "https://www.pzc.nl/vlissingen/16-jaar-dakloos-maar-geen-jaar-was-zo-krankzinnig-als-2026~ab755883/",
+          "title": "Dit zijn de data van de schoolvakanties en vrije dagen in 2027 in Middelburg",
+          "summary": "Een nieuw jaar betekent nieuwe plannen, vakanties en vrije dagen! Benieuwd wanneer de schoolvakanties en feestdagen in 2027 vallen?",
+          "link": "https://www.pzc.nl/middelburg/vakantiedata-2027-middelburg~a4291112/",
           "source": "PZC",
-          "published": "2026-12-31T08:00:00+00:00"
+          "published": "2026-12-31T09:00:00+00:00"
         },
         {
           "title": "Doe je mee aan de nieuwjaarsduik? Dan wil je dit bericht waarschijnlijk niet zien",
@@ -235,11 +256,11 @@
           "published": "2026-12-31T07:24:47+00:00"
         },
         {
-          "title": "Deze Zeeuwse stad pakt landelijk warmterecord én is opnieuw de allerzonnigste plek",
-          "summary": "Het weer heeft in 2026 opnieuw records gebroken. Vlissingen heeft zelfs het warmste jaar beleefd dat tot nu toe in Nederland is gemeten.",
-          "link": "https://www.pzc.nl/vlissingen/deze-zeeuwse-stad-pakt-landelijk-warmterecord-en-is-opnieuw-de-allerzonnigste-plek~ad2eb789/",
+          "title": "16 jaar dakloos, maar geen jaar was zo krankzinnig als 2026",
+          "summary": "Van zijn hele leven is Dominique Schrooten al zestien jaar dakloos. Maar geen jaar was zo krankzinnig als het laatste.",
+          "link": "https://www.pzc.nl/vlissingen/16-jaar-dakloos-maar-geen-jaar-was-zo-krankzinnig-als-2026~ab755883/",
           "source": "PZC",
-          "published": "2026-12-31T07:00:32+00:00"
+          "published": "2026-12-31T08:00:00+00:00"
         },
         {
           "title": "Sint Philipsland kan weer naar de kroeg, dankzij een rondje van het dorp",
@@ -249,11 +270,11 @@
           "published": "2026-12-31T05:26:48+00:00"
         },
         {
-          "title": "Zwaar bewolkt met weinig ruimte voor opklaringen in Middelburg in de avond",
-          "summary": "In Middelburg is het licht wisselvallig weer. De maximumtemperatuur ligt rond de 7 graden.",
-          "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
+          "title": "Deze Zeeuwse stad pakt landelijk warmterecord én is opnieuw de allerzonnigste plek",
+          "summary": "Het weer heeft in 2026 opnieuw records gebroken. Vlissingen heeft zelfs het warmste jaar beleefd dat tot nu toe in Nederland is gemeten.",
+          "link": "https://www.pzc.nl/vlissingen/deze-zeeuwse-stad-pakt-landelijk-warmterecord-en-is-opnieuw-de-allerzonnigste-plek~ad2eb789/",
           "source": "PZC",
-          "published": "2026-12-31T00:04:00+00:00"
+          "published": "2026-12-31T07:00:32+00:00"
         },
         {
           "title": "Goedemorgen! Carbidschieten, slabberjannen en nieuwe plek voor ambachtscentrum",
@@ -607,11 +628,11 @@
   },
   "displayed": [
     {
-      "title": "SpaceX achieves first full rocket recovery during Starship Flight 16",
-      "summary": "During Starship’s 16th test flight, SpaceX successfully recovered both the Super Heavy booster and the upper stage for the first time. The 407-foot rocket lifted off from Pad 2 in Texas on Monday, December 21, 2026. Booster 23 was caught by the launch tower arms about six and a half minutes later. After completing an orbital flight and deploying 24 Starlink satellites, upper stage Ship 43 was caught by the tower Tuesday afternoon. SpaceX plans to refly both recovered stages, though neither has been reflown yet.",
-      "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-      "source": "Spaceflight Now",
-      "published": "2026-12-22T23:26:38+00:00",
+      "title": "Starship Flight 16 Achieves First Double Catch at Starbase",
+      "summary": "SpaceX completed a landmark double catch mission during Starship Flight 16 on December 21 and 22, 2026. Following Monday’s liftoff from Pad 2, Super Heavy Booster 23 was caught by Mechazilla despite an engine-out during its landing burn. Ship 43 successfully deployed all 24 Starlink V3 satellites into orbit before completing a 21-hour coast phase. On Tuesday, Ship 43 returned to the launch site and was caught by the Pad 2 chopsticks, marking the first time an entire orbital-class vehicle was fully recovered at the launch pad.",
+      "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+      "source": "NASASpaceflight",
+      "published": "2026-12-20T04:17:49+00:00",
       "kind": "starship",
       "video": false,
       "briefing": "gemini-article-rss-content"
@@ -632,16 +653,16 @@
       "section": "starship",
       "name": "NASASpaceflight",
       "url": "https://www.nasaspaceflight.com/feed/",
-      "status": "FAILED: HTTP Error 403: Forbidden",
-      "kept": 0,
-      "filtered": 0
+      "status": "ok (10 items)",
+      "kept": 2,
+      "filtered": 8
     },
     {
       "section": "starship",
       "name": "NASASpaceflight",
       "url": "https://www.nasaspaceflight.com/tag/starship/feed/",
-      "status": "FAILED: HTTP Error 403: Forbidden",
-      "kept": 0,
+      "status": "ok (10 items)",
+      "kept": 4,
       "filtered": 0
     },
     {
