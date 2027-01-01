@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-01T07:09:41.073474+00:00",
-  "built_at_local": "2027-01-01T08:09:41.073474+01:00",
+  "built_at": "2027-01-01T08:11:53.376779+00:00",
+  "built_at_local": "2027-01-01T09:11:53.376779+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
@@ -25,13 +25,6 @@
           "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
           "source": "Ars Technica",
           "published": "2026-12-23T15:34:47+00:00"
-        },
-        {
-          "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
-          "summary": "STARBASE, Texas — Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to Florida, where the company's next megarocket is being prepared for its first Space Coast liftoff in early 2027. SpaceX launched Starship Flight 16 from Pad 2, here at Starbase, on Tuesday (Dec. 21), and pulled off a double tower catch that began with a recovery of the giant rocket's Super Heavy booster (minutes after liftoff) and ended with a similar feat less than 24…",
-          "link": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
-          "source": "Space.com",
-          "published": "2026-12-23T11:00:00+00:00"
         },
         {
           "title": "Starship Flight 16 conducts first double catch mission",
@@ -110,7 +103,7 @@
         },
         {
           "title": "Zwaar bewolkt met wat lichte regen in Middelburg in de ochtend",
-          "summary": "Het gaat regenen in Middelburg met lokaal wat winterse neerslag. De temperatuur ligt rond de 6 graden.",
+          "summary": "Regen, regen en (natte) sneeuw in Middelburg. De maximumtemperatuur ligt rond de 6 graden.",
           "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
           "source": "PZC",
           "published": "2027-01-01T00:04:00+00:00"
@@ -685,8 +678,8 @@
       "name": "Space.com",
       "url": "https://www.space.com/feeds/all",
       "status": "ok (50 items)",
-      "kept": 2,
-      "filtered": 48
+      "kept": 1,
+      "filtered": 49
     },
     {
       "section": "starship",
