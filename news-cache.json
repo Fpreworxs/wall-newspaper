@@ -108,6 +108,15 @@
    "source": "Space.com",
    "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026"
   },
+  "url:https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027": {
+   "briefing": "In 2027, SpaceX is planning its first orbital refueling demonstration between two Starship vehicles in low Earth orbit. This milestone builds on Starship's first successful orbital flight during Flight 14, which launched on September 28, 2026. The planned test will involve two Starship upper stages meeting and docking so that one vehicle can transfer cryogenic propellant to the other. This capability is a critical part of SpaceX's long-term plans for Starship, particularly its role in NASA's Artemis program.",
+   "created": "2027-01-01T16:09:09+00:00",
+   "headline": "SpaceX plans first Starship orbital refueling demonstration in 2027",
+   "method": "gemini-article-rss-content",
+   "model": "gemini-3.5-flash-lite",
+   "source": "Space.com",
+   "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027"
+  },
   "yt:IwYtjbOY2WQ": {
    "briefing": "SpaceX executed Starship Flight 16 on December 22, 2026, featuring the successful lift-off of Booster 23 and Ship 43 at 3:13 PM central time. The mission deployed 24 Starlink payloads after a nominal ascent using 33 engines and hot-staging separation. During the booster catch, Booster 23 experienced an issue where one center engine failed to start, but the vehicle automatically switched to and ignited alternative engines. Following atmospheric re-entry and a controlled descent, Ship 43 was successfully caught on the launch tower chopsticks. SpaceX plans for Starbase Pad 1 to become operational again in approximately six months.",
    "created": "2026-12-31T10:45:33+00:00",

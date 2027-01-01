@@ -1,10 +1,17 @@
 {
-  "built_at": "2027-01-01T15:08:13.546143+00:00",
-  "built_at_local": "2027-01-01T16:08:13.546143+01:00",
+  "built_at": "2027-01-01T16:09:09.340592+00:00",
+  "built_at_local": "2027-01-01T17:09:09.340592+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
       "items": [
+        {
+          "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+          "summary": "The coming year could bring some major milestones in space exploration, with new spacecraft heading to the moon and Mars, ambitious commercial spaceflight demonstrations and next-generation observatories preparing to open new windows on the universe. NASA's Artemis program will launch its next mission, while private companies such as SpaceX, Blue Origin and Sierra Space work to demonstrate technologies that could help make future missions beyond Earth orbit possible.",
+          "link": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+          "source": "Space.com",
+          "published": "2027-01-01T16:00:00+00:00"
+        },
         {
           "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
           "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed connectivity to the lunar surface and to crews traveling between Earth and the Moon, a vital step toward a permanent human presence there. The company announced the network on Tuesday, a day after filing an application with the Federal Communications Commission (FCC) to launch and operate it.",
@@ -208,7 +215,7 @@
         },
         {
           "title": "Zwaar bewolkt met lichte sneeuwval in Middelburg in de middag",
-          "summary": "Het is wisselvallig weer in Middelburg met van tijd tot tijd enkele (winterse) buien. Het wordt een graad of 6.",
+          "summary": "Het is regenachtig met lokaal wat winterse neerslag in Middelburg. De maximumtemperatuur ligt rond de 6 graden.",
           "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
           "source": "PZC",
           "published": "2027-01-01T00:04:00+00:00"
@@ -663,11 +670,11 @@
   },
   "displayed": [
     {
-      "title": "SpaceX proposes 605-satellite Lunarlink network for Moon and cislunar space",
-      "summary": "SpaceX unveiled Lunarlink, a planned constellation of up to 605 satellites to connect the lunar surface and spacecraft traveling between Earth and the Moon. The company filed an FCC application for the network, which includes up to 288 lunar satellites and 317 cislunar relays. Starship is slated to launch the 2,500-kg satellites, initially releasing them in low Earth orbit below 300 km. NASA also picked SpaceX for a 2028 demonstration mission where Starship will deploy Starlink satellites. The Lunarlink application does not provide specific launch dates or a deployment schedule.",
-      "link": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-      "source": "NASASpaceflight",
-      "published": "2026-12-29T22:41:56+00:00",
+      "title": "SpaceX plans first Starship orbital refueling demonstration in 2027",
+      "summary": "In 2027, SpaceX is planning its first orbital refueling demonstration between two Starship vehicles in low Earth orbit. This milestone builds on Starship's first successful orbital flight during Flight 14, which launched on September 28, 2026. The planned test will involve two Starship upper stages meeting and docking so that one vehicle can transfer cryogenic propellant to the other. This capability is a critical part of SpaceX's long-term plans for Starship, particularly its role in NASA's Artemis program.",
+      "link": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "source": "Space.com",
+      "published": "2027-01-01T16:00:00+00:00",
       "kind": "starship",
       "video": false,
       "briefing": "gemini-article-rss-content"
@@ -713,8 +720,8 @@
       "name": "Space.com",
       "url": "https://www.space.com/feeds/all",
       "status": "ok (50 items)",
-      "kept": 4,
-      "filtered": 46
+      "kept": 5,
+      "filtered": 45
     },
     {
       "section": "starship",
