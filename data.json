@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-02T17:06:43.101898+00:00",
-  "built_at_local": "2027-01-02T18:06:43.101898+01:00",
+  "built_at": "2027-01-02T18:09:21.439916+00:00",
+  "built_at_local": "2027-01-02T19:09:21.439916+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
@@ -172,7 +172,7 @@
           "published": "2027-01-01T17:30:02+00:00"
         },
         {
-          "title": "Zwaar bewolkt in Middelburg in de middag",
+          "title": "Zwaar bewolkt met wat lichte regen in Middelburg in de avond",
           "summary": "Het blijft het meest bewolkt met kans op een bui in Middelburg. Het wordt een graad of 6.",
           "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
           "source": "PZC",
