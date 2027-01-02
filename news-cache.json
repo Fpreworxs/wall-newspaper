@@ -108,6 +108,12 @@
    "source": "Omroep Zeeland",
    "title": "'On-Zeeuwse jaarwisseling': Inzet ME, twee agenten gewond, vier aanhoudingen en vernielingen door zwaar vuurwerk"
   },
+  "url:https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/": {
+   "error": "HTTP 503",
+   "failed_at": "2027-01-02T05:08:17+00:00",
+   "source": "PZC",
+   "title": "Veel ruimte voor opklaringen met een enkele wolk in Middelburg in de nacht"
+  },
   "url:https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026": {
    "briefing": "SpaceX made crucial breakthroughs with its Starship megarocket in late 2026, advancing toward full reusability. Flight 14 in September saw Starship enter orbit for the first time, and Flight 15 featured the first-ever catch of the upper stage. Flight 16 launched from Texas on Dec. 21, successfully catching the Super Heavy booster and snagging the upper stage a day later for the first full recovery of an orbital rocket. Next steps for Starship include proving reflight, demonstrating reliability and in-orbit propellant transfer, and ramping up the launch cadence. SpaceX also fueled a Super Heavy booster at NASA's Kennedy Space Center as part of its infrastructure expansion.",
    "created": "2026-12-31T10:58:22+00:00",
