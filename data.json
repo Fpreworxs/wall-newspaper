@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-02T07:08:26.980485+00:00",
-  "built_at_local": "2027-01-02T08:08:26.980485+01:00",
+  "built_at": "2027-01-02T08:10:16.017595+00:00",
+  "built_at_local": "2027-01-02T09:10:16.017595+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
@@ -116,8 +116,8 @@
           "published": "2027-01-01T16:55:04+00:00"
         },
         {
-          "title": "Mix van zon en wolken in Middelburg in de ochtend",
-          "summary": "Het is bewolkt en regenachtig in Middelburg. De maxima liggen rond 6 graden.",
+          "title": "Zwaar bewolkt met weinig ruimte voor de zon in Middelburg in de ochtend",
+          "summary": "Het is overwegend bewolkt in Middelburg en het regent af en toe. De maxima liggen rond 6 graden.",
           "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
           "source": "PZC",
           "published": "2027-01-02T00:04:00+00:00"
@@ -666,14 +666,14 @@
       "briefing": "gemini-article-rss-content"
     },
     {
-      "title": "Mix van zon en wolken in Middelburg in de ochtend",
-      "summary": "Het is bewolkt en regenachtig in Middelburg. De maxima liggen rond 6 graden.",
-      "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
-      "source": "PZC",
-      "published": "2027-01-02T00:04:00+00:00",
+      "title": "Twee aanhoudingen in Middelburg na onrustige jaarwisseling",
+      "summary": "Tijdens de jaarwisseling van 2027 is de politie in Middelburg overgegaan tot twee aanhoudingen. Op de Lange Geere hield de politie een 34-jarige Middelburger aan wegens belediging en het verstoren van de openbare orde. Daarnaast werd een 38-jarige man uit België opgepakt na een mishandeling. Verder was er in Middelburg een brand in een ondergrondse parkeergarage aan de Kalverstraat, waar een bakfiets en een accu vlam vatten. In de rest van Zeeland raakten tijdens de nacht twee agenten gewond en moesten onder meer de ME en een waterkanon ingrijpen.",
+      "link": "https://www.omroepzeeland.nl/nieuws/19079445/on-zeeuwse-jaarwisseling-inzet-me-twee-agenten-gewond-vier-aanhoudingen-en-vernielingen-door-zwaar-vuurwerk",
+      "source": "Omroep Zeeland",
+      "published": "2027-01-01T16:11:55+00:00",
       "kind": "local",
       "video": false,
-      "briefing": "description"
+      "briefing": "gemini-article-rss-content"
     }
   ],
   "feeds": [
