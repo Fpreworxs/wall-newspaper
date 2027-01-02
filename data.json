@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-02T05:08:17.790389+00:00",
-  "built_at_local": "2027-01-02T06:08:17.790389+01:00",
+  "built_at": "2027-01-02T06:13:00.953537+00:00",
+  "built_at_local": "2027-01-02T07:13:00.953537+01:00",
   "sections": {
     "starship": {
       "title": "Starship",
@@ -88,13 +88,6 @@
           "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
           "source": "Ars Technica",
           "published": "2026-12-22T03:49:39+00:00"
-        },
-        {
-          "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-          "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship Flight 16 now fully stacked on Pad 2 at Starbase following the rollout and stacking of Ship 43, while Booster 24 has completed its first tanking test at Launch Complex 39A (LC-39A) in Florida. Booster 23 was lifted onto the Pad 2 launch mount overnight into Friday, and Ship 43 rolled out and was stacked atop the booster early Saturday morning.",
-          "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-          "source": "NASASpaceflight",
-          "published": "2026-12-19T06:01:22+00:00"
         }
       ]
     },
@@ -124,7 +117,7 @@
         },
         {
           "title": "Veel ruimte voor opklaringen met een enkele wolk in Middelburg in de nacht",
-          "summary": "Het is wisselvallig weer in Middelburg: bewolkt met nu en dan (mot)regen. De maxima liggen rond 6 graden.",
+          "summary": "Het is overwegend bewolkt in Middelburg en het regent af en toe. De temperatuur ligt rond de 6 graden.",
           "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
           "source": "PZC",
           "published": "2027-01-02T00:04:00+00:00"
@@ -674,7 +667,7 @@
     },
     {
       "title": "Veel ruimte voor opklaringen met een enkele wolk in Middelburg in de nacht",
-      "summary": "Het is wisselvallig weer in Middelburg: bewolkt met nu en dan (mot)regen. De maxima liggen rond 6 graden.",
+      "summary": "Het is overwegend bewolkt in Middelburg en het regent af en toe. De temperatuur ligt rond de 6 graden.",
       "link": "https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/",
       "source": "PZC",
       "published": "2027-01-02T00:04:00+00:00",
@@ -697,7 +690,7 @@
       "name": "NASASpaceflight",
       "url": "https://www.nasaspaceflight.com/tag/starship/feed/",
       "status": "ok (10 items)",
-      "kept": 4,
+      "kept": 3,
       "filtered": 0
     },
     {
