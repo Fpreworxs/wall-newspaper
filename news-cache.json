@@ -108,6 +108,15 @@
    "source": "Omroep Zeeland",
    "title": "'On-Zeeuwse jaarwisseling': Inzet ME, twee agenten gewond, vier aanhoudingen en vernielingen door zwaar vuurwerk"
   },
+  "url:https://www.pzc.nl/middelburg/meteorenzwerm-bootiden-2027-middelburg~ae47738a/": {
+   "briefing": "Liefhebbers van sterrenkunde kunnen zich verheugen op een meteorenzwerm boven Middelburg. Met een beetje geluk zijn er tot wel honderd vallende sterren per uur te spotten. Dit natuurfenomeen biedt een unieke kans voor wie gek is op vallende sterren. De meteorenzwerm zorgt voor dit hoge aantal vallende sterren per uur in de regio. Verdere details over het exacte tijdstip of andere locaties op Walcheren worden niet vermeld.",
+   "created": "2027-01-02T09:08:33+00:00",
+   "headline": "Tot wel honderd vallende sterren per uur te zien boven Middelburg",
+   "method": "gemini-article-feed-summary",
+   "model": "gemini-3.5-flash-lite",
+   "source": "PZC",
+   "title": "Op deze dag zie je tot wel 100 vallende sterren per uur boven Middelburg"
+  },
   "url:https://www.pzc.nl/middelburg/weer-middelburg~a65e2c97/": {
    "error": "HTTP 503",
    "failed_at": "2027-01-02T05:08:17+00:00",
